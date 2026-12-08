@@ -4,9 +4,9 @@ export const DEFAULT_LANG: Lang = 'it';
 
 /** Nomi delle sezioni nell'URL, per lingua */
 export const ROUTES = {
-  it: { esperienze: 'esperienze', notizie: 'notizie', eventi: 'eventi', mercati: 'mercati', localita: 'localita', bike: 'in-bici', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'diventa-partner', chi: 'chi-siamo', privacy: 'privacy', crediti: 'crediti' },
-  de: { esperienze: 'erlebnisse', notizie: 'news', eventi: 'veranstaltungen', mercati: 'wochenmaerkte', localita: 'orte', bike: 'mit-dem-rad', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'partner-werden', chi: 'ueber-uns', privacy: 'datenschutz', crediti: 'bildnachweise' },
-  en: { esperienze: 'experiences', notizie: 'news', eventi: 'events', mercati: 'markets', localita: 'places', bike: 'by-bike', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'become-a-partner', chi: 'about', privacy: 'privacy', crediti: 'credits' },
+  it: { esperienze: 'esperienze', notizie: 'notizie', eventi: 'eventi', mercati: 'mercati', localita: 'localita', bike: 'in-bici', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'diventa-partner', chi: 'chi-siamo', privacy: 'privacy', crediti: 'crediti', network: 'il-network' },
+  de: { esperienze: 'erlebnisse', notizie: 'news', eventi: 'veranstaltungen', mercati: 'wochenmaerkte', localita: 'orte', bike: 'mit-dem-rad', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'partner-werden', chi: 'ueber-uns', privacy: 'datenschutz', crediti: 'bildnachweise', network: 'netzwerk' },
+  en: { esperienze: 'experiences', notizie: 'news', eventi: 'events', mercati: 'markets', localita: 'places', bike: 'by-bike', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'become-a-partner', chi: 'about', privacy: 'privacy', crediti: 'credits', network: 'network' },
 } as const;
 export type Section = keyof (typeof ROUTES)['it'];
 
@@ -413,9 +413,9 @@ export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
     en: { t: "Amalfi and the coast: what to see", d: "Amalfi, Positano, Ravello, Atrani, Maiori and Minori: what to see on the Amalfi Coast, with upcoming events." },
   },
   bike: {
-    it: { t: "In bici in Costiera Amalfitana", d: "Percorsi in bici in Costiera Amalfitana." },
-    de: { t: "Mit dem Rad an der Amalfiküste", d: "Radrouten an der Amalfiküste." },
-    en: { t: "Cycling on the Amalfi Coast", d: "Bike routes on the Amalfi Coast." },
+    it: { t: "Costiera Amalfitana in bici: percorsi, GPX e QR", d: "Amalfi-Positano, Maiori-Vietri, la salita a Ravello e il Valico di Chiunzi: percorsi in bici con tracciato, profilo e traccia GPX." },
+    de: { t: "Amalfiküste mit dem Rad: Routen, GPX und QR", d: "Amalfi-Positano, Maiori-Vietri, der Anstieg nach Ravello und der Chiunzi-Pass: Radrouten mit Verlauf, Profil und GPX-Track." },
+    en: { t: "Amalfi Coast by bike: routes, GPX and QR", d: "Amalfi to Positano, Maiori to Vietri, the climb to Ravello and the Chiunzi pass: bike routes with outline, profile and GPX track." },
   },
   partner: {
     it: { t: "Diventa partner di Loveamalfi", d: "Hotel, ristoranti, noleggi barca e operatori della Costiera: una scheda in tre lingue con link diretto alla vostra prenotazione, senza commissioni." },

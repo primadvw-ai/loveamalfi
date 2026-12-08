@@ -1,5 +1,5 @@
 {
- "_note": "Mercati da fonti pubbliche (hotels.com, guide locali), raccolti l'8 dicembre 2026: da verificare con i Comuni. Luci di Atrani da thewom.it.",
+ "_note": "Mercati da fonti pubbliche (hotels.com, guide locali), raccolti l'8 dicembre 2026: da verificare con i Comuni. Luci di Atrani da thewom.it. Aggiunti l’8/12/2026: Ravello (hotels.com), Cetara e Vietri sul Mare (eventiesagre.it).",
  "updated": "2026-12-08",
  "page": {
   "brand": "Loveamalfi",
@@ -60,12 +60,42 @@
   {
    "day": 5,
    "town": "Maiori",
-   "where": "Corso Reginna",
+   "where": "Via Pedamentina e Corso Reginna",
    "sponda": "maiori",
    "type": "settimanale",
    "weeks": null,
    "season": null,
    "hours": "7-13"
+  },
+  {
+   "day": 2,
+   "town": "Ravello",
+   "where": "Piazza Duomo",
+   "sponda": "ravello",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 2,
+   "town": "Cetara",
+   "where": "Corso Federici",
+   "sponda": "maiori",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 3,
+   "town": "Vietri sul Mare",
+   "where": "Centro",
+   "sponda": "maiori",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
   }
  ]
 }

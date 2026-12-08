@@ -1,7 +1,7 @@
 import type { Lang } from './i18n';
 import bikeData from '../data/bike.json';
 
-export type BikeCat = 'mare' | 'apuane';
+export type BikeCat = 'costiera' | 'monti';
 export type Diff = 'easy' | 'mid' | 'hard';
 export interface BikeRoute {
   cat: BikeCat; n: number; name: string; slug: string; diff: Diff; km: number; gain: number;
@@ -12,11 +12,11 @@ export interface BikeRoute {
   poly: [number, number][] | null; prof: [number, number][] | null;
 }
 export const routes = bikeData as unknown as BikeRoute[];
-export const CATS: BikeCat[] = ['mare', 'apuane'];
+export const CATS: BikeCat[] = ['costiera', 'monti'];
 
 export const CAT: Record<BikeCat, { label: Record<Lang, string>; claim: Record<Lang, string>; intro: Record<Lang, string>; map: string }> = {
-  mare: { label: { it: 'Lungomare', de: 'Uferpromenade', en: 'Seafront' }, claim: { it: 'La Costiera Amalfitana in piano, con il mare accanto', de: 'Die Costiera Amalfitana ganz flach, mit dem Meer daneben', en: 'Costiera Amalfitana on the flat, with the sea alongside' }, intro: { it: 'Il viale a mare verso Viareggio e Marina di Massa e la strada per Pietrasanta: percorsi pianeggianti, per tutti.', de: 'Die Promenade nach Viareggio und Marina di Massa und der Weg nach Pietrasanta: flache Strecken für alle.', en: 'The seafront to Viareggio and Marina di Massa and the road to Pietrasanta: flat routes for everyone.' }, map: '' },
-  apuane: { label: { it: 'Alpi Apuane', de: 'Apuanische Alpen', en: 'Apuan Alps' }, claim: { it: 'Le montagne del marmo, a mezz’ora dal mare', de: 'Die Marmorberge, eine halbe Stunde vom Meer', en: 'The marble mountains, half an hour from the sea' }, intro: { it: 'Le valli alle spalle di Seravezza, tra cave e borghi di montagna. Per ciclisti allenati o in e-bike.', de: 'Die Täler hinter Seravezza, zwischen Marmorbrüchen und Bergdörfern. Für Trainierte oder mit E-Bike.', en: 'The valleys behind Seravezza, among quarries and mountain villages. For fit riders or e-bikes.' }, map: '' },
+  costiera: { label: {"it": "La Statale Amalfitana", "de": "Die Amalfitana", "en": "The Amalfi Drive"}, claim: {"it": "La strada più bella del Mediterraneo", "de": "Die schönste Straße des Mittelmeers", "en": "The most beautiful road in the Mediterranean"}, intro: {"it": "Curve a picco sul mare tra Positano, Amalfi e Vietri: panorami unici, ma strada stretta e trafficata.", "de": "Kurven hoch über dem Meer zwischen Positano, Amalfi und Vietri: einzigartige Ausblicke, aber eine schmale, belebte Straße.", "en": "Bends high above the sea between Positano, Amalfi and Vietri: unique views, but a narrow, busy road."}, map: '' },
+  monti: { label: {"it": "Le salite", "de": "Die Anstiege", "en": "The climbs"}, claim: {"it": "Dal mare ai Monti Lattari", "de": "Vom Meer in die Lattari-Berge", "en": "From the sea to the Lattari Mountains"}, intro: {"it": "Ravello sopra Amalfi e il Valico di Chiunzi sopra Maiori, tra limoneti e boschi di castagni.", "de": "Ravello über Amalfi und der Chiunzi-Pass über Maiori, zwischen Zitronenhainen und Kastanienwäldern.", "en": "Ravello above Amalfi and the Chiunzi pass above Maiori, among lemon groves and chestnut woods."}, map: '' },
 };
 
 export const DIFF: Record<Diff, Record<Lang, string>> = {
@@ -26,10 +26,10 @@ export const DIFF: Record<Diff, Record<Lang, string>> = {
 };
 
 export const NOTES: Record<string, Record<Lang, string>> = {
-  viareggio: { it: 'Adatto a qualsiasi bicicletta, percorribile tutto l’anno. Sola andata; si torna sulla stessa strada o in treno da Viareggio.', de: 'Für jedes Rad geeignet, ganzjährig befahrbar. Einfache Strecke; zurück auf demselben Weg oder mit dem Zug ab Viareggio.', en: 'Suitable for any bike, rideable all year round. One way; return the same way or by train from Viareggio.' },
-  massa: { it: 'Sola andata, si torna sulla stessa strada. D’estate il lungomare è molto frequentato.', de: 'Einfache Strecke, zurück auf demselben Weg. Im Sommer ist die Promenade sehr belebt.', en: 'One way, back the same way. In summer the seafront is busy.' },
-  pietrasanta: { it: 'Adatto a tutti, con alcuni tratti su strade urbane aperte al traffico.', de: 'Für alle geeignet, mit einigen Abschnitten auf Stadtstraßen mit Verkehr.', en: 'Suitable for everyone, with some stretches on town roads open to traffic.' },
-  levigliani: { it: 'Strada di montagna aperta al traffico, anche dei mezzi pesanti delle cave: luci accese e attenzione. Per ciclisti allenati o in e-bike.', de: 'Bergstraße mit Verkehr, auch Lastwagen aus den Marmorbrüchen: Licht an und Vorsicht. Für Trainierte oder mit E-Bike.', en: 'A mountain road open to traffic, including quarry lorries: lights on and take care. For fit riders or e-bikes.' },
+  vietri: {"it": "Saliscendi continui sulla Statale 163. Sola andata; rientro in traghetto da Salerno o in autobus.", "de": "Ständiges Auf und Ab auf der SS163. Einfache Strecke; zurück mit der Fähre ab Salerno oder mit dem Bus.", "en": "Constant ups and downs on the SS163. One way; back by ferry from Salerno or by bus."},
+  positano: {"it": "Strada stretta e trafficata, con gallerie. Sola andata; rientro in traghetto.", "de": "Schmale, belebte Straße mit Tunneln. Einfache Strecke; Rückfahrt mit der Fähre.", "en": "A narrow, busy road with tunnels. One way; back by ferry."},
+  ravello: {"it": "Salita costante, con traffico di autobus turistici. Per ciclisti allenati o in e-bike.", "de": "Gleichmäßiger Anstieg mit Reisebusverkehr. Für Trainierte oder mit E-Bike.", "en": "A steady climb with tour-bus traffic. For fit riders or e-bikes."},
+  chiunzi: {"it": "Salita lunga su strada provinciale. Per ciclisti allenati o in e-bike.", "de": "Langer Anstieg auf der Provinzstraße. Für Trainierte oder mit E-Bike.", "en": "A long climb on the provincial road. For fit riders or e-bikes."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));
