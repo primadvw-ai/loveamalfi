@@ -1,4 +1,31 @@
 {
- "updated": null,
- "events": []
+ "updated": "2026-12-08T21:44:35.123Z",
+ "events": [
+  {
+   "id": "atrani-e-luce-2026-11-21",
+   "category": "cultura",
+   "title": "Atrani è Luce",
+   "start": "2026-11-21",
+   "end": "2027-01-15",
+   "town": "Atrani",
+   "place": "Borgo di Atrani",
+   "sponda": "amalfi",
+   "url": "https://travel.thewom.it/italia/campania/borgo-costiera-luci-natale.html",
+   "sourceName": "TheWom Travel",
+   "source": "redazione"
+  },
+  {
+   "id": "calata-della-stella-2026-12-24",
+   "category": "cultura",
+   "title": "Calata della Stella",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Atrani",
+   "place": "Collegiata di Santa Maria Maddalena",
+   "sponda": "amalfi",
+   "url": "https://siviaggia.it/notizie/natale-mare-italia-mercatini-eventi-2026/611307/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  }
+ ]
 }
