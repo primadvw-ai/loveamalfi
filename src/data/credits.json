@@ -1,0 +1,107 @@
+[
+ {
+  "file": "hero-1",
+  "title": "Panorama Amalfi.jpg",
+  "author": "ArsenG",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Panorama_Amalfi.jpg"
+ },
+ {
+  "file": "hero-2",
+  "title": "Positano panorama.jpg",
+  "author": "Nicola Cerroni",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Positano_panorama.jpg"
+ },
+ {
+  "file": "hero-3",
+  "title": "Villa Rufolo Ravello 20.JPG",
+  "author": "Mentnafunangann",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Villa_Rufolo_Ravello_20.JPG"
+ },
+ {
+  "file": "hero-4",
+  "title": "Atrani panorama.jpg",
+  "author": "Luca Aless",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Atrani_panorama.jpg"
+ },
+ {
+  "file": "loc-amalfi",
+  "title": "Amalfi - Piazza Sant'Andrea.jpg",
+  "author": "Luca Aless",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Amalfi_-_Piazza_Sant%27Andrea.jpg"
+ },
+ {
+  "file": "loc-ravello",
+  "title": "Ravello.png",
+  "author": "Nicola Cerroni",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ravello.png"
+ },
+ {
+  "file": "loc-maiori",
+  "title": "Minori - panoramio.jpg",
+  "author": "Daria",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Minori_-_panoramio.jpg"
+ },
+ {
+  "file": "xp-duomo",
+  "title": "Facciata Cattedrale Amalfi.jpg",
+  "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to us",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Facciata_Cattedrale_Amalfi.jpg"
+ },
+ {
+  "file": "xp-rufolo",
+  "title": "Villa Rufolo - terrace garden 4.JPG",
+  "author": "Derbrauni",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Villa_Rufolo_-_terrace_garden_4.JPG"
+ },
+ {
+  "file": "xp-sentiero",
+  "title": "Sentiero degli Dei 15 Campania.jpg",
+  "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to us",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sentiero_degli_Dei_15_Campania.jpg"
+ },
+ {
+  "file": "xp-grotta",
+  "title": "Grotta dello Smeraldo (2).jpg",
+  "author": "Derbrauni",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Grotta_dello_Smeraldo_(2).jpg"
+ },
+ {
+  "file": "art-natale",
+  "title": "Atrani coast by night.jpg",
+  "author": "Arnoldius",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Atrani_coast_by_night.jpg"
+ },
+ {
+  "file": "gyg-capri",
+  "title": "Faraglioni (52215154472).jpg",
+  "author": "Alessio Maffeis from Stockholm, Sweden",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Faraglioni_(52215154472).jpg"
+ },
+ {
+  "file": "gyg-pompei",
+  "title": "Forum (Pompeii) and the Vesuvio.jpg",
+  "author": "Commonists",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Forum_(Pompeii)_and_the_Vesuvio.jpg"
+ },
+ {
+  "file": "gyg-napoli",
+  "title": "Napoli vista dall'alto. 0009.jpg",
+  "author": "Giuseppe Guida",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Napoli_vista_dall%27alto._0009.jpg"
+ }
+]

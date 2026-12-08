@@ -1,0 +1,70 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | jsonld | manual | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Amalfi%22%20OR%20%22Positano%22%20OR%20%22Ravello%22%20OR%20%22Atrani%22%20OR%20%22Maiori%22%20when%3A7d&hl=it&gl=IT&ceid=IT:it"
+  }
+ ],
+ "events": [
+  {
+   "id": "redazione",
+   "name": "Redazione Loveamalfi",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Atrani è Luce",
+     "category": "cultura",
+     "start": "2026-11-21",
+     "end": "2027-01-15",
+     "town": "Atrani",
+     "place": "Borgo di Atrani",
+     "sponda": "amalfi",
+     "url": "https://travel.thewom.it/italia/campania/borgo-costiera-luci-natale.html",
+     "sourceName": "TheWom Travel"
+    },
+    {
+     "title": "Calata della Stella",
+     "category": "cultura",
+     "start": "2026-12-24",
+     "end": "2026-12-24",
+     "town": "Atrani",
+     "place": "Collegiata di Santa Maria Maddalena",
+     "sponda": "amalfi",
+     "url": "https://siviaggia.it/notizie/natale-mare-italia-mercatini-eventi-2026/611307/",
+     "sourceName": "SiViaggia"
+    }
+   ]
+  },
+  {
+   "id": "eventiesagre-sa",
+   "name": "Eventi e Sagre",
+   "type": "jsonld",
+   "url": [
+    "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Campania/SA/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Campania/SA/cit/rilib"
+   ],
+   "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
+   "lakeOnly": true,
+   "max": 80
+  }
+ ],
+ "weather": [
+  {
+   "id": "amalfi",
+   "name": "Amalfi",
+   "lat": 40.634,
+   "lon": 14.6027
+  },
+  {
+   "id": "positano",
+   "name": "Positano",
+   "lat": 40.6281,
+   "lon": 14.485
+  }
+ ]
+}

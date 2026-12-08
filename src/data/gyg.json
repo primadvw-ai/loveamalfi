@@ -1,0 +1,98 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Amalfi Coast",
+   "img": "/img/hero-1.jpg",
+   "cat": "barca",
+   "place": "Amalfi",
+   "t": {
+    "it": "Costiera Amalfitana, tour e attività",
+    "de": "Amalfiküste, Touren und Aktivitäten",
+    "en": "Amalfi Coast, tours and activities"
+   },
+   "s": {
+    "it": "Gite in barca, sentieri e degustazioni",
+    "de": "Bootsausflüge, Wanderungen und Verkostungen",
+    "en": "Boat trips, hikes and tastings"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "de": "1-8 Stunden",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Capri",
+   "img": "/img/gyg-capri.jpg",
+   "cat": "barca",
+   "place": "Capri",
+   "t": {
+    "it": "Capri e i Faraglioni",
+    "de": "Capri und die Faraglioni",
+    "en": "Capri and the Faraglioni"
+   },
+   "s": {
+    "it": "In barca dalla Costiera, con la Grotta Azzurra",
+    "de": "Mit dem Boot von der Küste, mit der Blauen Grotte",
+    "en": "By boat from the coast, with the Blue Grotto"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  },
+  {
+   "q": "Pompeii",
+   "img": "/img/gyg-pompei.jpg",
+   "cat": "cultura",
+   "place": "Pompei",
+   "t": {
+    "it": "Pompei ed Ercolano",
+    "de": "Pompeji und Herculaneum",
+    "en": "Pompeii and Herculaneum"
+   },
+   "s": {
+    "it": "Visite guidate e biglietti",
+    "de": "Führungen und Tickets",
+    "en": "Guided tours and tickets"
+   },
+   "dur": {
+    "it": "3-8 ore",
+    "de": "3-8 Stunden",
+    "en": "3-8 hours"
+   }
+  },
+  {
+   "q": "Naples",
+   "img": "/img/gyg-napoli.jpg",
+   "cat": "cultura",
+   "place": "Napoli",
+   "t": {
+    "it": "Napoli e il Vesuvio",
+    "de": "Neapel und der Vesuv",
+    "en": "Naples and Vesuvius"
+   },
+   "s": {
+    "it": "Centro storico, sotterranei e street food",
+    "de": "Altstadt, Unterwelt und Streetfood",
+    "en": "Old town, underground and street food"
+   },
+   "dur": {
+    "it": "2-8 ore",
+    "de": "2-8 Stunden",
+    "en": "2-8 hours"
+   }
+  }
+ ],
+ "places": {
+  "amalfi": "Amalfi",
+  "positano": "Positano",
+  "ravello": "Ravello",
+  "atrani": "Atrani",
+  "maiori-minori": "Maiori"
+ }
+}

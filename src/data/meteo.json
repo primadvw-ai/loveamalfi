@@ -1,0 +1,31 @@
+{
+ "updated": null,
+ "points": [
+  {
+   "id": "amalfi",
+   "name": "Amalfi",
+   "lat": 40.634,
+   "lon": 14.6027,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  },
+  {
+   "id": "positano",
+   "name": "Positano",
+   "lat": 40.6281,
+   "lon": 14.485,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  }
+ ]
+}

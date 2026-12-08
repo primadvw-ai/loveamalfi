@@ -1,0 +1,71 @@
+{
+ "_note": "Mercati da fonti pubbliche (hotels.com, guide locali), raccolti l'8 dicembre 2026: da verificare con i Comuni. Luci di Atrani da thewom.it.",
+ "updated": "2026-12-08",
+ "page": {
+  "brand": "Loveamalfi",
+  "email": "info@loveamalfi.eu",
+  "title": {
+   "it": "Mercati in Costiera.",
+   "de": "Märkte an der Amalfiküste.",
+   "en": "Markets on the Amalfi Coast."
+  },
+  "intro": {
+   "it": "I mercati settimanali di Amalfi, Minori e Maiori giorno per giorno, con le luci di Natale di Atrani.",
+   "de": "Die Wochenmärkte von Amalfi, Minori und Maiori Tag für Tag, dazu die Weihnachtslichter von Atrani.",
+   "en": "The weekly markets of Amalfi, Minori and Maiori day by day, with the Atrani Christmas lights."
+  },
+  "weeklyLater": {
+   "it": "I mercati di Positano, Ravello e Cetara arrivano qui a breve, verificati con i Comuni.",
+   "de": "Die Märkte von Positano, Ravello und Cetara folgen in Kürze, geprüft bei den Gemeinden.",
+   "en": "Markets in Positano, Ravello and Cetara are coming here soon, checked with the town councils."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Atrani è Luce",
+   "town": "Atrani",
+   "where": "Piazza Umberto I e borgo",
+   "sponda": "amalfi",
+   "from": "2026-11-21",
+   "to": "2027-01-15",
+   "text": {
+    "it": "Le luminarie artistiche accese ogni sera dalle 17 all’una, a ingresso libero. La notte di Natale la Calata della Stella scende dal Monte Aureo alla Collegiata.",
+    "de": "Die Lichtinstallationen leuchten jeden Abend von 17 bis 1 Uhr, Eintritt frei. In der Heiligen Nacht schwebt der Stern vom Monte Aureo zur Stiftskirche hinab.",
+    "en": "The light installations are on every evening from 5 pm to 1 am, free entry. On Christmas night the Calata della Stella descends from Monte Aureo to the collegiate church."
+   },
+   "url": "https://travel.thewom.it/italia/campania/borgo-costiera-luci-natale.html"
+  }
+ ],
+ "markets": [
+  {
+   "day": 3,
+   "town": "Amalfi",
+   "where": "Lungomare dei Cavalieri",
+   "sponda": "amalfi",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "7.30-13"
+  },
+  {
+   "day": 4,
+   "town": "Minori",
+   "where": "Via Maggiore Garofalo",
+   "sponda": "maiori",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 5,
+   "town": "Maiori",
+   "where": "Corso Reginna",
+   "sponda": "maiori",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "7-13"
+  }
+ ]
+}
