@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:35:45.741Z",
+ "updated": "2026-12-18T15:06:10.989Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -26,6 +26,19 @@
    "url": "https://siviaggia.it/notizie/natale-mare-italia-mercatini-eventi-2026/611307/",
    "sourceName": "SiViaggia",
    "source": "redazione"
+  },
+  {
+   "id": "tombolata-natalizia-2026-12-29",
+   "category": "altro",
+   "title": "Tombolata natalizia",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Maiori",
+   "place": "Chiesa di Santa Maria delle Grazie",
+   "sponda": "maiori",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc3E1RjFCTTlVRGpUbXZMZEtKaFFsRXE5eHRmbTZic2RGSFlpWDRaa0ZjTlMtWmVmYXZETl9pdFZrQ04tRjRPMGRVdDA2TE1GZG9yNTlJbmFVR04wM00wdllUWnVtQVd1eHdLcUhfdFliZ1F3YVF0QlJMN2pLLWw5ejVzaDNGTXZUaDFJbFJYVjVFc25fMFBfSWF3aW5faFZ2SlJVLVBTR05VNVpPOFBoSlN5VVhrTlEyTVlXdlE2ai1PVi1ha004T0MxdWg4WkhtTVBJ?oc=5",
+   "source": "notizie",
+   "sourceName": "Maiori News"
   }
  ]
 }
