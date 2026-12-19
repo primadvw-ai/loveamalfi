@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:36:42.121Z",
+ "updated": "2026-12-19T05:26:11.474Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -15,6 +15,19 @@
    "source": "redazione"
   },
   {
+   "id": "il-natale-ad-atrani-viaggio-per-immagini-2026-12-22",
+   "category": "cultura",
+   "title": "Il Natale ad Atrani, viaggio per immagini",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "town": "Atrani",
+   "place": "",
+   "sponda": "amalfi",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXR1cFdQV1V3eFJTLVBGTUpjQUpfdVROLXZQUWk2VEIwTHdlNlZheUZVenV0cnBySm1yNHFKbkQyYThGOER4Mnh1VzkxSkNsc2F2X1BWYVp3UUtMakRoenVFQndnT3pvVWZSWXl3d2xhOWFwME1fZlB2b1NHRlk3M3Y3a3lXVTdqcDg1UF9aWEF4alAxazFzakpqRU9jcWlnRGow?oc=5",
+   "source": "notizie",
+   "sourceName": "Gazzetta di Salerno"
+  },
+  {
    "id": "calata-della-stella-2026-12-24",
    "category": "cultura",
    "title": "Calata della Stella",
@@ -26,6 +39,19 @@
    "url": "https://siviaggia.it/notizie/natale-mare-italia-mercatini-eventi-2026/611307/",
    "sourceName": "SiViaggia",
    "source": "redazione"
+  },
+  {
+   "id": "maiori-xmas-cup-torneo-di-calcetto-per-giovani-2026-12-28",
+   "category": "sport",
+   "title": "Maiori Xmas Cup, torneo di calcetto per giovani",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "town": "Maiori",
+   "place": "",
+   "sponda": "maiori",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT1lsWEZpTjE0dHNyeEd0U1dtMGNFT0JVZDg4YU00cnZ5ZnZWNC1RZ0hZZjlFYnBuRVdmenJUbFFOa0RwYS1fUmJvZ2FROExicGczZWpJUXJPUVBLWkpYeC1qODllZ2ZjTy1EQW1ZMTloLUh5aTZjNDVkT3dSM090VkJDREF1TzJ5V2hUNllUQnFadFlFRVRZTXUxaVV2RVYxNF9vR2RfeUlTZ2ZURFZIcW9oTzdqM2JOWUZ2X2xlbTZpRXliNG92cTJlMnZzd1RJR0NfNW45VE1oMDFB?oc=5",
+   "source": "notizie",
+   "sourceName": "Maiori News"
   },
   {
    "id": "tombolata-natalizia-2026-12-29",
