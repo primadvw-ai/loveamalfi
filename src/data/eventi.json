@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:50:21.062Z",
+ "updated": "2026-12-22T15:57:13.725Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -67,6 +67,19 @@
    "sourceName": "Positano Notizie"
   },
   {
+   "id": "brindisi-di-fine-anno-sul-monte-cerreto-16-edizione-2026-12-29",
+   "category": "altro",
+   "title": "Brindisi di fine anno sul Monte Cerreto (16ª edizione)",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Ravello",
+   "place": "Vetta del Monte Cerreto",
+   "sponda": "ravello",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaXFBNXZZem9uVzdJUXFFaFIwN0E4ZElYY0dEaXNKUlpiNkMyUzlWS2U0ZGZZaDV4bnJVbnZVY1BJbnJrdFNWYU5iOXh4VUJBdEdFMHlxdjBFN185NFAzaFZQQ0U4WFBSLUdrQVF2Z2tDRGpBNk5HTGMxdHpjNFl4X2EzaUpoUGlrU2ZScDlpVHJ1TEVxSWRGeEhfbDR1RUQwMEpUSFg1Q3NoRkVlRjZqX2p6QXN2TkkteGtwZzZEYUYwZERBRHJvVHZoMzJlTUIzSVUtNjZIU2hlYXM0VnJrMl9yQ2d4c3c4?oc=5",
+   "source": "notizie",
+   "sourceName": "Il Vescovado"
+  },
+  {
    "id": "tombolata-natalizia-2026-12-29",
    "category": "altro",
    "title": "Tombolata natalizia",
@@ -78,6 +91,19 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc3E1RjFCTTlVRGpUbXZMZEtKaFFsRXE5eHRmbTZic2RGSFlpWDRaa0ZjTlMtWmVmYXZETl9pdFZrQ04tRjRPMGRVdDA2TE1GZG9yNTlJbmFVR04wM00wdllUWnVtQVd1eHdLcUhfdFliZ1F3YVF0QlJMN2pLLWw5ejVzaDNGTXZUaDFJbFJYVjVFc25fMFBfSWF3aW5faFZ2SlJVLVBTR05VNVpPOFBoSlN5VVhrTlEyTVlXdlE2ai1PVi1ha004T0MxdWg4WkhtTVBJ?oc=5",
    "source": "notizie",
    "sourceName": "Maiori News"
+  },
+  {
+   "id": "amalfi-urban-trail-2027-02-14",
+   "category": "sport",
+   "title": "Amalfi Urban Trail",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "town": "Amalfi",
+   "place": "",
+   "sponda": "amalfi",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdTJiZXJIaFhrUVJKc0pCVWRwbDVGLXhjQzRxazBkZ0tJd0VqWVNKcURjdE5PenZTQTU0TERkZUw4aEFzQndsSTZydjBWckk3czVJb1E5ZFZhZllLVmh0UXFIT0dERUtWaHE2WW9LVVpGRjdWRjhMMzN1clg5WGpFWUZxM0RBYjM4MUMzcGFGWlNrX2JCTGwxYUcxTW1XYmxZd2M2MkFGaVZUV1hNcWNuMFNYbFlGQVZ4NkZXSXBjOG9idjQtc3hTZW5sbkRWMWVEbzdlOElPLVk5TFlw?oc=5",
+   "source": "notizie",
+   "sourceName": "Amalfi News"
   }
  ]
 }
