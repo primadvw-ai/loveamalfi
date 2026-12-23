@@ -1805,6 +1805,24 @@
    "title": "EAV: attivato il nuovo parcheggio di interscambio Pompei Santuario",
    "day": "2026-12-22",
    "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOenJDdVdjeElDYy1UN2VqTjVNYVBObm5BblN3eDZVaFg0RHk1R25tUWZZVk9VRDBlMWQ2bDV4dW1kRl9VcHZxMXlWVEZsemI4cUNRbzhWZTE0OWNNbGN2OVJrMm9weXpoRWhzZVYzeHFGS0Q0YjQ4LTJvaGxDQmkwby1ZNVY4em5TY2NlelBZQ2VmNHBwckZxUHVaN3dFNUo0bTZjd3VCNjFvcEI5ZGlmVVNRQUMzdWdHbldBTmY1NGs1djdSN2o2YUVLLVhTcllCaDFDQnJJVjVYRVdTZVNZQ3JEbWZNQ2tYRnozWWxPa1U3b0FvakNHTF9ReXRlZ3plc3hUal95VQ?oc=5",
+   "title": "Malattie reumatologiche, all’Ospedale del Mare un percorso integrato tra innovazione e multidisciplinarietà",
+   "day": "2026-12-23",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmY3ZnZIWlloTU9hWHhSTzFvbTRkdUVDQ203TUV6eGliWFVmMHpaVWdBdm5NaFdnT2lGcHhKT1ZMTi1sTVVrWmplWF9aWTNVak9YN0RfWHk1d2VXT0JXNTJkZ0Zac3hmMnpHUzZmQ0JVZld0aVNLbTFNdEFPanJ2NWJjMHQxUXNwb2lOenBtdzJQX00xZ2VKYjVEZXJ3QW9EZjlWMDVyQ2Vub0ZJYlhwZEVxaU5KaHdlZ1BKNFM0YWxHa0lXaGhyWnhDQ2NGaEctTmdXTUVsUFVyMlZDWkhz?oc=5",
+   "title": "Maiori, aggiudicata alla Canottieri Partenio la palestra del porto turistico fino al 2029",
+   "day": "2026-12-23",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTTlZeGFhd1Zjd1pvcEI1VDNadFhDSnl1V0NlWEtkTVN2LUZQMGdvYlp3NlN5RkN6WnFaQkZ2S0J4RFo4TEdqakhlRWk2VWVZMy1CY0JkVVltLWp2QmwtRkFfd0VQRExma2pVU1ZIdm5oOUM4OGZvbFBubm9DTDBMcThqU2lMb21OZkdXSzBvZDRrbzFURkNPdEpnN1BoRlZaV2psZ2YzN1ZfWVpPRjEySVgzbnc1dUVMUk1Ta2JrMWswQkdLRWlHSlFJMjFHVHFORGRJZjMyZ0k?oc=5",
+   "title": "\"Ravello, la stagione più bella\", torna la rassegna dedicata a bambini e ragazzi",
+   "day": "2026-12-23",
+   "slug": "a-ravello-tornano-gli-appuntamenti-per-i-piu-giovani"
   }
  ],
  "events": [
@@ -1829,17 +1847,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc3E1RjFCTTlVRGpUbXZMZEtKaFFsRXE5eHRmbTZic2RGSFlpWDRaa0ZjTlMtWmVmYXZETl9pdFZrQ04tRjRPMGRVdDA2TE1GZG9yNTlJbmFVR04wM00wdllUWnVtQVd1eHdLcUhfdFliZ1F3YVF0QlJMN2pLLWw5ejVzaDNGTXZUaDFJbFJYVjVFc25fMFBfSWF3aW5faFZ2SlJVLVBTR05VNVpPOFBoSlN5VVhrTlEyTVlXdlE2ai1PVi1ha004T0MxdWg4WkhtTVBJ?oc=5",
    "source": "notizie",
    "sourceName": "Maiori News"
-  },
-  {
-   "title": "Il Natale ad Atrani, viaggio per immagini",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "town": "Atrani",
-   "place": "",
-   "sponda": "amalfi",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXR1cFdQV1V3eFJTLVBGTUpjQUpfdVROLXZQUWk2VEIwTHdlNlZheUZVenV0cnBySm1yNHFKbkQyYThGOER4Mnh1VzkxSkNsc2F2X1BWYVp3UUtMakRoenVFQndnT3pvVWZSWXl3d2xhOWFwME1fZlB2b1NHRlk3M3Y3a3lXVTdqcDg1UF9aWEF4alAxazFzakpqRU9jcWlnRGow?oc=5",
-   "source": "notizie",
-   "sourceName": "Gazzetta di Salerno"
   },
   {
    "title": "Maiori Xmas Cup, torneo di calcetto per giovani",
@@ -2074,6 +2081,10 @@
   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObU41UlF6MGxSVWlDaFZYVEFLbFRiZUE1TnlSX3lFNzFzRm1DRlpVUnYxRG5hU0plZElVQW1FaElMeGFMZXg5Mk8zT0VBVW9UWUplSTkyYkJFamdfTWtqdTMzS091R0NQQldPOGtKcGdWZmpHVE1FMURqMzZXT0ctN0tST3FMZmxWbDRPS3FUcTNUQXJMVjdHZHZpcFpZck1BS2dQcHJXME42RGVzQ1c0aXpja0ZiUm5yaEpsdHhpcjE4MUtIOVVneGEzM2hwZTNCRlBpa001ckJfdDZDaDVobDYxWjBlUQ?oc=5",
   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbnJaaFZFNExMQU9helRJT1o0WlhPS2FsSFJ5OGU4ZmVDelR3Uk5MWVhkZkxVMTdDNS1ZX0pzcW9GSW13M0J2enp5TU9PWUVyMFFneGRBNWV4RnRVbXNTc2RHM0F6VnZYTXFqNVRoLUFOZ0R5ZVd3alNBVEpPOGJ5SUc5SG91VE1iSXlVRloxam5SMmJnSGdSVktNc2pzUVBKTjVCOVBjbGNqS3RoRzBLWkhZeHJfOFBuTmtnalhCV0I5MF9SYkZ1S1VzVDM5MVd1c1lCT25oZjg1Qm9OeHRZQ0pqRDJMdUdESEFUd1dPOUZTa25UQ1p0R2V5aw?oc=5",
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHJlMnhUVG81Y21fbFJ5cHlZY0dxRl9QcE82MGFLT1A2VURmVXJyeHNMWDFUejVZVEdmQkcwMjA4a2JZVjJhNV9LWktnZmd4aHRNbkhKaUdsWFBfZlVEZVp4Uy0yTUUxcU41MGg2TXctckxQbFJsRHFIa25xQ1BMUWxfeGNzVUNI?oc=5",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX3hUdzdtTzhtOFJtdGNrU0VzYlQ2VTIwWDc1NlVCMl9OZWNUc1ljSEdWN3c1UWhBQTcweDA1dkZuYkhSYkk3WFJjTjUtRWd0akthODJkZWQ4U3lPOHZXQlRrV3ZrTjlNQ0Nmalgwb055NXBrUEx1X05IU0R1SHE3elpOX2szZWZJSFJ6VHFRWjdFcnZTM20xS3ZXYzJhVFM3SU9zWThETjRGODNGblF6aU1maExtV3hsbko3b2xWX18xVUxsREE?oc=5"
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX3hUdzdtTzhtOFJtdGNrU0VzYlQ2VTIwWDc1NlVCMl9OZWNUc1ljSEdWN3c1UWhBQTcweDA1dkZuYkhSYkk3WFJjTjUtRWd0akthODJkZWQ4U3lPOHZXQlRrV3ZrTjlNQ0Nmalgwb055NXBrUEx1X05IU0R1SHE3elpOX2szZWZJSFJ6VHFRWjdFcnZTM20xS3ZXYzJhVFM3SU9zWThETjRGODNGblF6aU1maExtV3hsbko3b2xWX18xVUxsREE?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcnI4OFd1VzU4LVEwa1BCQVhoMWxuOEQ5ZUhacXFQTENrblpOWHMwMDBBOEFBbHUtRzVBc1BSQUdyQktoS1hLazlaZzBxUTJBc1M0SlNjN285dU01ZXZjejZUcUVCaDkxREJ3Y3NVanJVTFFBd21teF84MUJ6YU01Z1ZtYUVWS0ZFN1NYeVBKYjNQOUVVdUc4aFlZN2lVZHBxdWVqVThxX0MxV2Y1bnByWHE0Rm4yT0N0QmQ5a3IwdUdGWjJfWEpkNk45YVcyR2NUdnc?oc=5",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTTlZeGFhd1Zjd1pvcEI1VDNadFhDSnl1V0NlWEtkTVN2LUZQMGdvYlp3NlN5RkN6WnFaQkZ2S0J4RFo4TEdqakhlRWk2VWVZMy1CY0JkVVltLWp2QmwtRkFfd0VQRExma2pVU1ZIdm5oOUM4OGZvbFBubm9DTDBMcThqU2lMb21OZkdXSzBvZDRrbzFURkNPdEpnN1BoRlZaV2psZ2YzN1ZfWVpPRjEySVgzbnc1dUVMUk1Ta2JrMWswQkdLRWlHSlFJMjFHVHFORGRJZjMyZ0k?oc=5",
+  "https://news.google.com/rss/articles/CBMihwJBVV95cUxOenJDdVdjeElDYy1UN2VqTjVNYVBObm5BblN3eDZVaFg0RHk1R25tUWZZVk9VRDBlMWQ2bDV4dW1kRl9VcHZxMXlWVEZsemI4cUNRbzhWZTE0OWNNbGN2OVJrMm9weXpoRWhzZVYzeHFGS0Q0YjQ4LTJvaGxDQmkwby1ZNVY4em5TY2NlelBZQ2VmNHBwckZxUHVaN3dFNUo0bTZjd3VCNjFvcEI5ZGlmVVNRQUMzdWdHbldBTmY1NGs1djdSN2o2YUVLLVhTcllCaDFDQnJJVjVYRVdTZVNZQ3JEbWZNQ2tYRnozWWxPa1U3b0FvakNHTF9ReXRlZ3plc3hUal95VQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmY3ZnZIWlloTU9hWHhSTzFvbTRkdUVDQ203TUV6eGliWFVmMHpaVWdBdm5NaFdnT2lGcHhKT1ZMTi1sTVVrWmplWF9aWTNVak9YN0RfWHk1d2VXT0JXNTJkZ0Zac3hmMnpHUzZmQ0JVZld0aVNLbTFNdEFPanJ2NWJjMHQxUXNwb2lOenBtdzJQX00xZ2VKYjVEZXJ3QW9EZjlWMDVyQ2Vub0ZJYlhwZEVxaU5KaHdlZ1BKNFM0YWxHa0lXaGhyWnhDQ2NGaEctTmdXTUVsUFVyMlZDWkhz?oc=5"
  ]
 }
