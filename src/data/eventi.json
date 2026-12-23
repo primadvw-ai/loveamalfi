@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:51:18.528Z",
+ "updated": "2026-12-23T21:23:07.655Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -78,6 +78,19 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc3E1RjFCTTlVRGpUbXZMZEtKaFFsRXE5eHRmbTZic2RGSFlpWDRaa0ZjTlMtWmVmYXZETl9pdFZrQ04tRjRPMGRVdDA2TE1GZG9yNTlJbmFVR04wM00wdllUWnVtQVd1eHdLcUhfdFliZ1F3YVF0QlJMN2pLLWw5ejVzaDNGTXZUaDFJbFJYVjVFc25fMFBfSWF3aW5faFZ2SlJVLVBTR05VNVpPOFBoSlN5VVhrTlEyTVlXdlE2ai1PVi1ha004T0MxdWg4WkhtTVBJ?oc=5",
    "source": "notizie",
    "sourceName": "Maiori News"
+  },
+  {
+   "id": "capodanno-in-piazza-marinella-con-radio-105-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno in Piazza Marinella con Radio 105",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Atrani",
+   "place": "Piazza Marinella",
+   "sponda": "amalfi",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORktZaTlnbHYtcG5iVmRWYUFlT1hueGpINmZEMThFdklSU3JmSEpSaXVVWm52enY3TWk2QTZrTGVHcklXbklFTHRzMVlEM3BVak1qUk5fTlJGSkN6N3JOcW9YTlNFcTdrSzduemRJSHJweUdBQXh4cFQtTFpMNzg0TWlJNEI5Z0d4eHNQMGg2bG40ZHJGdVo0a3MwWnBySWVOcHpGZm9QS2poWEZ5OEVpUnZuN29KMDJmeWFNMEFDTURLb2MtcHZrdEhMeUNmR2RKclZYNXlsUWc3eTBHVDdneGtGTWM5TUtaNTJjNjBsZng0VTZOVTFWeHY4VFNqeEhkc2Zz0gGIAkFVX3lxTE1vTE1DYmc4UGxqSGMyRGFmcjRkbW0xLUNoSjExSlNPOE43aklKbEkxUUhZVS1uRnV6a2doN3FvVDJIdEhra3l4cWJlaVFfc29PbmJ1WVNVdEtQRTc0WXRpaDloYmZYRkhaYzNEbGsyN3Vkd2NEVDRvSTh3RjhxRjYxQTN0Qy1Ea0NJdUNTWlhaMEhteHJ1NFdhOWhDNmhlWmN5NjNNejNTZEdRenlDN1VLVkM1VUlTZjJidzVDMUlOMDJNcUYzaFQwc09JSEllTUNzVDRUM1ZpUW5Mb09PSzVsaFBtUjV5cFAzTWJrbElMVl9MT09XRXU4RjNITWJXR1Bna0NDazFMVA?oc=5",
+   "source": "notizie",
+   "sourceName": "Grumo Nevano News"
   },
   {
    "id": "amalfi-urban-trail-2027-02-14",
