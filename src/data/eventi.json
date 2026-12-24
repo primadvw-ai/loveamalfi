@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:21:17.460Z",
+ "updated": "2026-12-24T15:45:18.653Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -26,6 +26,19 @@
    "url": "https://siviaggia.it/notizie/natale-mare-italia-mercatini-eventi-2026/611307/",
    "sourceName": "SiViaggia",
    "source": "redazione"
+  },
+  {
+   "id": "concerto-di-natale-della-banda-san-vito-2026-12-26",
+   "category": "cultura",
+   "title": "Concerto di Natale della Banda San Vito",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Positano",
+   "place": "Positano",
+   "sponda": "positano",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQUG1wZTFvejRwQ3d3NnozNzBBRjVrZVFOV3MwMll2MFBlMEVmX2kxckh1NDQxVjBKd2ktX09RQm5SaE5aTjNNMy1iMVZtcF9GTWh4bl91MEJCMWd0Wl9NNGdmbHNvekdDV3Fuay0tMm95bi13bThGTE1rOWFiazRqSjdGRmlxNVMwZmNVQl9jNUNPQlVZNjE1YktRYWJpYUtXbTZ5OFJrX1U1ZWMzVG16X2VPdkFSbmRFNUQzUDJqbXJyXzVFUm40UGs4aGlmeHhUdVJGcDJUTlJrTlR4ekdoek9VM1IwOWJ5ZjVnaEVFeGtiQkU4b1hqOWdScWdFa2t1Z2NPSk0taE41VEpBRU1Z?oc=5",
+   "source": "notizie",
+   "sourceName": "Positano Notizie"
   },
   {
    "id": "maiori-xmas-cup-torneo-di-calcetto-per-giovani-2026-12-28",
