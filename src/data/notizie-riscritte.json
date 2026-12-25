@@ -2003,20 +2003,15 @@
    "title": "La Superluna di Natale incanta Atrani: la magia negli scatti di Carlo de Felice e Deborah Iannicco",
    "day": "2026-12-24",
    "slug": "atrani-la-luna-di-natale-diventa-protagonista-in-fotografia"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUczaXBmeXlsZGRPUnVUb3ZtWjgwNG9wNGQ0RklYS3Q5WWFVVHVZSnVlMjFieHBXa21XWDZYM0h1bmFEMG1KNkNWZVdaWVlzbGxzSXZYSlNOamRIaDZIa3dCem1RWW9yVVFiVXg3NlFiM0tGUlFyb0J0aFdTbE40SXJCSjRwVG1sb0RrSEhPU3pjUk9ZSDJWeWJReVFqY2wtS3dPZWJnazFORXE5NUhyeldXaW4tRk5yMDVZbDl6ZkFVSVNkZWc?oc=5",
+   "title": "Positano piange Giulio Savino, per tutti il «Marchese»: aveva 68 anni",
+   "day": "2026-12-25",
+   "skipped": true
   }
  ],
  "events": [
-  {
-   "title": "Calata della Stella, 146ª edizione",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Atrani",
-   "place": "",
-   "sponda": "amalfi",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2V1OXFvaE1wLTZLX3BwcnNwbmxrR1c1Z0gwaFp5OFExYkFxc2p6cnhqSnY1Q0s2T3prSHlwNEV3Y2daVjNmcWstb2FzRTZ6MHk0VUZjOWNCNXFEQkF0OGRaWlhOMm4xX3dIRWdTNjcyYmdQOThnd01IY01nM1BLUl9HZ1pVQndQMDlQOG1OQ2dMU1RvdUFNVnZzSENBOVJSdGFmNjRrTlJZeUZ3Q0RLOFVJS3doUTBCb185cXlVejgzenUyZTRMSVVlSQ?oc=5",
-   "source": "notizie",
-   "sourceName": "Amalfi News"
-  },
   {
    "title": "Tombolata natalizia",
    "start": "2026-12-29",
@@ -2324,6 +2319,7 @@
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEh2RGR2UkZwTmxQa1hsTS1JVVV3a3NwMHJ4WnVqaVNQZmdpV2phZW9Wenk4SWJ4LUpLNnEwUk1NZ2FHMmJRYU5LS25YdUc3Q1llMDVmVjBFYVFEbGtZWEpkQThGQmZoRWdxSk1Xb18wT3RQUjZ6emhjand0TW1xX1pUQlo?oc=5",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWXFHbWtQdkxrUDIxVUVtb1UyUFlrdzJiY2VOekNPS01BcDNoTzVIZVJSbmJ6WnI3cUg0RXkteHN4Rm5CM2w0TFhMaS1GVE9OUjUtNlI0M1A5SzBRZHIwZWlhMTRXNmVhMjZmazFxZEV4RTdOa1BqVGdqTUozMXpta1hUdWNpdmt3eGtKaWVlQlRKd25PakNfai1ndUFZelVQemszVlRha0EyQXBHTlZVNzV0RkVJYVBMMU5mbk00UVlrSVBjVkNsSDNUZFMzWkt0bTUxX0l4dlBmQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PNkFqUXQtaHpZd3d2bTNnVFZPZkp0YndFeU9YQWxRVkhMWUU3T1M2S3JEb3oxUEZlOE1nLU9xM0U1MHRadzJJTzNyRlAzcGlMdmpfRQ?oc=5",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTJobXFod3BvZ1pHNHpGdndkVkJfVU5LZElCXzF2MGpwMFo1YUhpLURfeml5SDdLMHZ2SGV6eUtLY2xYbTJqallIZzdNY3V2WUFjbG5pNmJPY3FYVE9aREZGenVZcEU4UFhkZUZvdWRLZHFWSGxLdHFnUkUtbEhna0loZ1p6QUlLSWtudDlMR1p2Q1pacFE?oc=5"
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTJobXFod3BvZ1pHNHpGdndkVkJfVU5LZElCXzF2MGpwMFo1YUhpLURfeml5SDdLMHZ2SGV6eUtLY2xYbTJqallIZzdNY3V2WUFjbG5pNmJPY3FYVE9aREZGenVZcEU4UFhkZUZvdWRLZHFWSGxLdHFnUkUtbEhna0loZ1p6QUlLSWtudDlMR1p2Q1pacFE?oc=5",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUczaXBmeXlsZGRPUnVUb3ZtWjgwNG9wNGQ0RklYS3Q5WWFVVHVZSnVlMjFieHBXa21XWDZYM0h1bmFEMG1KNkNWZVdaWVlzbGxzSXZYSlNOamRIaDZIa3dCem1RWW9yVVFiVXg3NlFiM0tGUlFyb0J0aFdTbE40SXJCSjRwVG1sb0RrSEhPU3pjUk9ZSDJWeWJReVFqY2wtS3dPZWJnazFORXE5NUhyeldXaW4tRk5yMDVZbDl6ZkFVSVNkZWc?oc=5"
  ]
 }
