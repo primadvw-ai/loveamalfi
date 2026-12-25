@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:48:49.174Z",
+ "updated": "2026-12-25T21:22:18.385Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -13,6 +13,19 @@
    "url": "https://travel.thewom.it/italia/campania/borgo-costiera-luci-natale.html",
    "sourceName": "TheWom Travel",
    "source": "redazione"
+  },
+  {
+   "id": "natale-a-positano-calendario-di-eventi-2026-12-25",
+   "category": "cultura",
+   "title": "Natale a Positano: calendario di eventi",
+   "start": "2026-12-25",
+   "end": "2027-01-10",
+   "town": "Positano",
+   "place": "",
+   "sponda": "positano",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPREd3S0ZtTE85RGFkbWE4dHkwbmdJazFyVjJ0WUNfcFpVeXphSkNsbkFBaklKOWlHQ0xQX1B6LThCNG5lckZST0dEQ1Zvb0QwVG56ZFhTMDg0TFkxSndmUDUtSU4zYWZJcEl3WTBXVDJ4OEFaUjJxNnB1S0NmQkdxcnp0QVMySER2cERTTmVzNGNVT1pTVExwSW9UT2dXUDIwN2ZsLVdVUjQ5Sk9zbnV5SVFPSlRyZjItNEd6Y2htNzhqTllJSlppOFQzZ0gxWlZZblI0eUhzbmFsNy1vb0xUYk9aampCYVZN?oc=5",
+   "source": "notizie",
+   "sourceName": "Positano Notizie"
   },
   {
    "id": "concerto-di-natale-della-banda-san-vito-2026-12-26",
