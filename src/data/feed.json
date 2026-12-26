@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:22:18.385Z",
+  "updated": "2026-12-26T06:10:38.652Z",
   "items": [
     {
       "title": "Atrani, Zio Lello e la sua settantesima Stella: a 85 anni l'Ercole del borgo guida ancora la Calata",
@@ -603,10 +603,82 @@
     }
   ],
   "network": {
-    "updated": "2026-12-25T21:22:27.094Z",
+    "updated": "2026-12-26T06:10:47.197Z",
     "live": 23,
     "items": {
       "it": [
+        {
+          "p": "lovemaggiore",
+          "t": "Santo Stefano in festa tra Varesotto e Lago Maggiore",
+          "s": "Il 26 dicembre diversi paesi della provincia di Varese festeggiano Santo Stefano, in un territorio che va da Tradate fino al lago.",
+          "d": "2026-12-26",
+          "u": "https://lovemaggiore.eu/notizie/santo-stefano-in-festa-tra-varesotto-e-lago-maggiore/",
+          "i": "https://lovemaggiore.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveforte",
+          "t": "Più alberi a Forte dei Marmi: il verde comunale si allarga",
+          "s": "Per ogni albero tolto, il verde comunale ha ricevuto più di tre nuove piante.",
+          "d": "2026-12-26",
+          "u": "https://loveforte.eu/notizie/piu-alberi-a-forte-dei-marmi-il-verde-comunale-si-allarga/",
+          "i": "https://loveforte.eu/img/loc-forte.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Portofino in vetta: lo Splendido primo ai premi alberghieri del Telegraph",
+          "s": "Lo Splendido, A Belmond Hotel, ha conquistato il primo posto ai Telegraph Hotel Awards 2026. Un riconoscimento che porta il nome di Portofino in cima alla classifica.",
+          "d": "2026-12-26",
+          "u": "https://loveportofino.eu/notizie/portofino-in-vetta-lo-splendido-primo-ai-premi-alberghieri-del-telegra/",
+          "i": "https://loveportofino.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Lignano aspetta il 2027 insieme a Radio Company",
+          "s": "Il Capodanno 2027 a Lignano Sabbiadoro vedrà la partecipazione di Radio Company. Ecco cosa sapere e cosa controllare prima di muoversi.",
+          "d": "2026-12-26",
+          "u": "https://lovelignano.eu/notizie/lignano-aspetta-il-2027-insieme-a-radio-company/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri Boxing Cup, il pugilato olimpico debutta sull'isola",
+          "s": "Il 25 luglio è la data indicata per la prima edizione della Capri Boxing Cup, che porta la boxe olimpica sull'Isola Azzurra.",
+          "d": "2026-12-26",
+          "u": "https://lovecapri.eu/notizie/capri-boxing-cup-il-pugilato-olimpico-debutta-sull-isola/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "A Lecce il Natale passa dal banco contadino: c'è la spesa sospesa",
+          "s": "Nei mercati contadini di Campagna Amica a Lecce le feste si legano alla solidarietà con l'iniziativa della spesa sospesa.",
+          "d": "2026-12-26",
+          "u": "https://lovesalento.eu/notizie/a-lecce-il-natale-passa-dal-banco-contadino-c-e-la-spesa-sospesa/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Porto Cervo, la danza classica entra nei Mercatini",
+          "s": "Gli allievi dell'Arzachena Ballet School hanno portato Il lago dei cigni ai Mercatini di Porto Cervo.",
+          "d": "2026-12-26",
+          "u": "https://lovesmeralda.eu/notizie/porto-cervo-la-danza-classica-entra-nei-mercatini/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "La Rai accende i riflettori su Campiglio, Rendena e Chiese",
+          "s": "Madonna di Campiglio, Pinzolo, la Val Rendena e la Valle del Chiese trovano spazio sulla Rai, con un'attenzione che unisce località note e vallate del Trentino occidentale.",
+          "d": "2026-12-26",
+          "u": "https://lovecampiglio.eu/notizie/la-rai-accende-i-riflettori-su-campiglio-rendena-e-chiese/",
+          "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Giocattoli solidali, a Formentera l'iniziativa è alla sedicesima edizione",
+          "s": "Sull'isola c'è la XVI campagna solidale di raccolta giocattoli. Luoghi, scadenze e modalità vanno verificati prima di partecipare.",
+          "d": "2026-12-26",
+          "u": "https://loveformentera.eu/it/notizie/giocattoli-solidali-a-formentera-l-iniziativa-e-alla-sedicesima-edizio/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
+        },
         {
           "p": "lovegarda",
           "t": "Toscolano Maderno in 87 scatti: premiato il concorso fotografico",
@@ -614,6 +686,134 @@
           "d": "2026-12-25",
           "u": "https://lovegarda.eu/notizie/toscolano-maderno-in-87-scatti-premiato-il-concorso-fotografico/",
           "i": "https://lovegarda.eu/img/sp-salo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Bocelli a Como: il 18 giugno 2027 prove generali aperte ai residenti",
+          "s": "La serata di prova prima del concerto sarà a prezzo ridotto per chi abita a Como e gratuita per i giovani residenti e gli studenti di musica. Prenotazioni dal 28 gennaio 2027.",
+          "d": "2026-12-25",
+          "u": "https://lovecomo.eu/notizie/bocelli-a-como-il-18-giugno-2027-prove-generali-aperte-ai-residenti/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
+        },
+        {
+          "p": "lovesanremo",
+          "t": "Natale in musica guardando a Sanremo 2027: spuntano Annalisa e Achille Lauro",
+          "s": "Nel giorno di Natale l'attenzione va ai brani festivi dei Big, in un percorso che guarda a Sanremo 2027 e richiama anche Annalisa e Achille Lauro.",
+          "d": "2026-12-25",
+          "u": "https://lovesanremo.eu/notizie/natale-in-musica-guardando-a-sanremo-2027-spuntano-annalisa-e-achille/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Cattolica, nel Parco del Conca un percorso pensato per tutti",
+          "s": "Si chiama Conca Everybody il nuovo itinerario accessibile anche alle persone con disabilità, tra la natura del fiume e l'architettura vicino al mare.",
+          "d": "2026-12-25",
+          "u": "https://lovericcione.eu/notizie/cattolica-nel-parco-del-conca-un-percorso-pensato-per-tutti/",
+          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
+        },
+        {
+          "p": "lovejesolo",
+          "t": "Batticuore in musica: l'Aurora Wind Band il 28 dicembre al Vivaldi di Jesolo",
+          "s": "La formazione di fiati torna al Teatro Vivaldi di Jesolo lunedì 28 dicembre con un appuntamento intitolato «Batticuore».",
+          "d": "2026-12-25",
+          "u": "https://lovejesolo.eu/notizie/batticuore-in-musica-l-aurora-wind-band-il-28-dicembre-al-vivaldi-di-j/",
+          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Cucina siciliana premiata a Milazzo: riconoscimenti a D'Agostino e Bàtu",
+          "s": "Lo chef Pietro D'Agostino e il Ristorante Bàtu, con lo chef Luca Miuccio, figurano tra i premiati dei Tirrenico Awards 2026.",
+          "d": "2026-12-25",
+          "u": "https://lovetaormina.eu/notizie/cucina-siciliana-premiata-a-milazzo-riconoscimenti-a-d-agostino-e-batu/",
+          "i": "https://lovetaormina.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Occhiali di domani: a Pieve di Cadore la parola agli studenti",
+          "s": "Fino al 31 gennaio 2027 il Museo dell'Occhiale ospita una mostra gratuita con i lavori dei ragazzi della Scuola di Ottica.",
+          "d": "2026-12-25",
+          "u": "https://lovecortina.eu/notizie/occhiali-di-domani-a-pieve-di-cadore-la-parola-agli-studenti/",
+          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
+        },
+        {
+          "p": "lovelivigno",
+          "t": "Winter On The Road: giovani accanto alle divise tra Livigno e Bormio",
+          "s": "Parte l'iniziativa Winter On The Road: 15 ragazzi scendono in strada insieme alle Forze dell'Ordine a Bormio e Livigno.",
+          "d": "2026-12-25",
+          "u": "https://lovelivigno.eu/notizie/winter-on-the-road-giovani-accanto-alle-divise-tra-livigno-e-bormio/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Natale sugli sci a Courmayeur per Federica Brignone",
+          "s": "La campionessa azzurra è rientrata in Italia ed è tornata in pista ai piedi del Monte Bianco, fedele a un'abitudine delle feste.",
+          "d": "2026-12-25",
+          "u": "https://lovecourmayeur.eu/notizie/natale-sugli-sci-a-courmayeur-per-federica-brignone/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Tram di Tenerife: passeggeri da record, ma è un momento critico",
+          "s": "La domanda tocca livelli mai visti, con 26 milioni di viaggi e 95.000 spostamenti al giorno. Intanto il servizio vive la sua crisi più seria.",
+          "d": "2026-12-25",
+          "u": "https://lovetenerife.eu/it/notizie/tram-di-tenerife-passeggeri-da-record-ma-e-un-momento-critico/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Franciacorta, il segno lasciato da Maurizio Zanella",
+          "s": "Un ritratto pubblicato da Slow Food mette al centro Maurizio Zanella e il suo ruolo nel cambiamento della Franciacorta.",
+          "d": "2026-12-24",
+          "u": "https://loveiseo.eu/notizie/franciacorta-il-segno-lasciato-da-maurizio-zanella/",
+          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+        },
+        {
+          "p": "lovecervinia",
+          "t": "Natale ai piedi del Cervino: messe, cori e pane dolce in Valtournenche",
+          "s": "Dalle celebrazioni di Valtournenche ai cori di Antey, fino al forno di Chamois: gli appuntamenti delle feste in valle e qualche idea nel resto della regione.",
+          "d": "2026-12-24",
+          "u": "https://lovecervinia.eu/notizie/natale-ai-piedi-del-cervino-messe-cori-e-pane-dolce-in-valtournenche/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
+        },
+        {
+          "p": "lovemykonos",
+          "t": "Settant'anni con Petros, il pellicano simbolo di Mykonos",
+          "s": "Da sette decenni il nome di Petros il Pellicano è legato all'immagine dell'isola.",
+          "d": "2026-12-24",
+          "u": "https://lovemykonos.eu/it/notizie/settant-anni-con-petros-il-pellicano-simbolo-di-mykonos/",
+          "i": "https://lovemykonos.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovesantorini",
+          "t": "Impresa al tie-break: il volley femminile di Santorini batte l'Olympiacos",
+          "s": "L'AO Thiras vince 3-2 in trasferta dopo 133 minuti di gioco e chiude il 2026 con il quinto successo in campionato.",
+          "d": "2026-12-24",
+          "u": "https://lovesantorini.eu/it/notizie/impresa-al-tie-break-il-volley-femminile-di-santorini-batte-l-olympiac/",
+          "i": "https://lovesantorini.eu/img/loc-fira.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Strada per San Cataldo, la gestione va al Comune di Lecce",
+          "s": "Novità per il collegamento tra Lecce e la sua marina sull'Adriatico: la strada passa al Comune. Restano da conoscere tempi e dettagli.",
+          "d": "2026-12-26",
+          "u": "https://lovesalento.eu/notizie/strada-per-san-cataldo-la-gestione-va-al-comune-di-lecce/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Sanità a Formentera: per il nuovo poliambulatorio si guarda a fine 2028",
+          "s": "Il nuovo centro di salute dell'isola dovrebbe essere pronto dopo l'estate del 2028. Ecco cosa significa per residenti e visitatori.",
+          "d": "2026-12-26",
+          "u": "https://loveformentera.eu/it/notizie/sanita-a-formentera-per-il-nuovo-poliambulatorio-si-guarda-a-fine-2028/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovegarda",
+          "t": "Santo Stefano in auto sul Garda: dove trovare strade chiuse e sensi alternati",
+          "s": "Sabato 26 dicembre ci sono chiusure a Lonato del Garda e Dro. A Malcesine, invece, la Gardesana non ha il senso unico alternato.",
+          "d": "2026-12-25",
+          "u": "https://lovegarda.eu/notizie/santo-stefano-in-auto-sul-garda-dove-trovare-strade-chiuse-e-sensi-alt/",
+          "i": "https://lovegarda.eu/img/hero-3.jpg"
         },
         {
           "p": "lovecomo",
@@ -649,182 +849,6 @@
         },
         {
           "p": "lovesanremo",
-          "t": "Natale in musica guardando a Sanremo 2027: spuntano Annalisa e Achille Lauro",
-          "s": "Nel giorno di Natale l'attenzione va ai brani festivi dei Big, in un percorso che guarda a Sanremo 2027 e richiama anche Annalisa e Achille Lauro.",
-          "d": "2026-12-25",
-          "u": "https://lovesanremo.eu/notizie/natale-in-musica-guardando-a-sanremo-2027-spuntano-annalisa-e-achille/",
-          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Cattolica, nel Parco del Conca un percorso pensato per tutti",
-          "s": "Si chiama Conca Everybody il nuovo itinerario accessibile anche alle persone con disabilità, tra la natura del fiume e l'architettura vicino al mare.",
-          "d": "2026-12-25",
-          "u": "https://lovericcione.eu/notizie/cattolica-nel-parco-del-conca-un-percorso-pensato-per-tutti/",
-          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
-        },
-        {
-          "p": "lovejesolo",
-          "t": "Batticuore in musica: l'Aurora Wind Band il 28 dicembre al Vivaldi di Jesolo",
-          "s": "La formazione di fiati torna al Teatro Vivaldi di Jesolo lunedì 28 dicembre con un appuntamento intitolato «Batticuore».",
-          "d": "2026-12-25",
-          "u": "https://lovejesolo.eu/notizie/batticuore-in-musica-l-aurora-wind-band-il-28-dicembre-al-vivaldi-di-j/",
-          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Natale a Capri, una candela rossa richiama la Palestina",
-          "s": "La messa di Natale a Capri si lega a un pensiero per la Palestina, con il segno di una \"red candle\" associato a don Rito.",
-          "d": "2026-12-25",
-          "u": "https://lovecapri.eu/notizie/natale-a-capri-una-candela-rossa-richiama-la-palestina/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovesalento",
-          "t": "Artigiani salentini sotto i riflettori con TerrArte 2026",
-          "s": "La Claai di Lecce rende omaggio a sei eccellenze dell'artigianato del Salento con il Premio TerrArte 2026.",
-          "d": "2026-12-25",
-          "u": "https://lovesalento.eu/notizie/artigiani-salentini-sotto-i-riflettori-con-terrarte-2026/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Cucina siciliana premiata a Milazzo: riconoscimenti a D'Agostino e Bàtu",
-          "s": "Lo chef Pietro D'Agostino e il Ristorante Bàtu, con lo chef Luca Miuccio, figurano tra i premiati dei Tirrenico Awards 2026.",
-          "d": "2026-12-25",
-          "u": "https://lovetaormina.eu/notizie/cucina-siciliana-premiata-a-milazzo-riconoscimenti-a-d-agostino-e-batu/",
-          "i": "https://lovetaormina.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Festival Maddalenino, il Mercato Civico fa il pieno di pubblico",
-          "s": "A La Maddalena il Festival Maddalenino ha richiamato tanta gente negli spazi del Mercato Civico.",
-          "d": "2026-12-25",
-          "u": "https://lovesmeralda.eu/notizie/festival-maddalenino-il-mercato-civico-fa-il-pieno-di-pubblico/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Occhiali di domani: a Pieve di Cadore la parola agli studenti",
-          "s": "Fino al 31 gennaio 2027 il Museo dell'Occhiale ospita una mostra gratuita con i lavori dei ragazzi della Scuola di Ottica.",
-          "d": "2026-12-25",
-          "u": "https://lovecortina.eu/notizie/occhiali-di-domani-a-pieve-di-cadore-la-parola-agli-studenti/",
-          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Feste sulla neve: Campiglio e Val di Sole partono con il piede giusto",
-          "s": "Buone prenotazioni per Natale e Capodanno in Trentino. A Madonna di Campiglio la neve fresca ha riacceso l'entusiasmo, in Val di Sole cresce la redditività.",
-          "d": "2026-12-25",
-          "u": "https://lovecampiglio.eu/notizie/feste-sulla-neve-campiglio-e-val-di-sole-partono-con-il-piede-giusto/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
-        },
-        {
-          "p": "lovelivigno",
-          "t": "Winter On The Road: giovani accanto alle divise tra Livigno e Bormio",
-          "s": "Parte l'iniziativa Winter On The Road: 15 ragazzi scendono in strada insieme alle Forze dell'Ordine a Bormio e Livigno.",
-          "d": "2026-12-25",
-          "u": "https://lovelivigno.eu/notizie/winter-on-the-road-giovani-accanto-alle-divise-tra-livigno-e-bormio/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "Natale sugli sci a Courmayeur per Federica Brignone",
-          "s": "La campionessa azzurra è rientrata in Italia ed è tornata in pista ai piedi del Monte Bianco, fedele a un'abitudine delle feste.",
-          "d": "2026-12-25",
-          "u": "https://lovecourmayeur.eu/notizie/natale-sugli-sci-a-courmayeur-per-federica-brignone/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
-        },
-        {
-          "p": "lovetenerife",
-          "t": "Natale a Santa Cruz: cosa controllare prima di andare al mercatino",
-          "s": "La capitale di Tenerife ha il suo mercatino natalizio 2026. Prima di partire conviene verificare orari, posizione e ultimo giorno di apertura.",
-          "d": "2026-12-25",
-          "u": "https://lovetenerife.eu/it/notizie/natale-a-santa-cruz-cosa-controllare-prima-di-andare-al-mercatino/",
-          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Natale a Formentera, un regalo per ogni bambino: torna l'alleanza solidale",
-          "s": "Sa Unió e l'Associació Reis Mags collaborano di nuovo perché sull'isola nessun bambino resti senza un dono per le feste.",
-          "d": "2026-12-25",
-          "u": "https://loveformentera.eu/it/notizie/natale-a-formentera-un-regalo-per-ogni-bambino-torna-l-alleanza-solida/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Franciacorta, il segno lasciato da Maurizio Zanella",
-          "s": "Un ritratto pubblicato da Slow Food mette al centro Maurizio Zanella e il suo ruolo nel cambiamento della Franciacorta.",
-          "d": "2026-12-24",
-          "u": "https://loveiseo.eu/notizie/franciacorta-il-segno-lasciato-da-maurizio-zanella/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
-        },
-        {
-          "p": "lovecervinia",
-          "t": "Natale ai piedi del Cervino: messe, cori e pane dolce in Valtournenche",
-          "s": "Dalle celebrazioni di Valtournenche ai cori di Antey, fino al forno di Chamois: gli appuntamenti delle feste in valle e qualche idea nel resto della regione.",
-          "d": "2026-12-24",
-          "u": "https://lovecervinia.eu/notizie/natale-ai-piedi-del-cervino-messe-cori-e-pane-dolce-in-valtournenche/",
-          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Settant'anni con Petros, il pellicano simbolo di Mykonos",
-          "s": "Da sette decenni il nome di Petros il Pellicano è legato all'immagine dell'isola.",
-          "d": "2026-12-24",
-          "u": "https://lovemykonos.eu/it/notizie/settant-anni-con-petros-il-pellicano-simbolo-di-mykonos/",
-          "i": "https://lovemykonos.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovesantorini",
-          "t": "Impresa al tie-break: il volley femminile di Santorini batte l'Olympiacos",
-          "s": "L'AO Thiras vince 3-2 in trasferta dopo 133 minuti di gioco e chiude il 2026 con il quinto successo in campionato.",
-          "d": "2026-12-24",
-          "u": "https://lovesantorini.eu/it/notizie/impresa-al-tie-break-il-volley-femminile-di-santorini-batte-l-olympiac/",
-          "i": "https://lovesantorini.eu/img/loc-fira.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Lignano, Chiara Cesana sale sul podio del judo: è bronzo",
-          "s": "La judoka conquista il terzo posto agli Assoluti disputati a Lignano, con un risultato che ha sorpreso.",
-          "d": "2026-12-23",
-          "u": "https://lovelignano.eu/notizie/lignano-chiara-cesana-sale-sul-podio-del-judo-e-bronzo/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Santo Stefano in auto sul Garda: dove trovare strade chiuse e sensi alternati",
-          "s": "Sabato 26 dicembre ci sono chiusure a Lonato del Garda e Dro. A Malcesine, invece, la Gardesana non ha il senso unico alternato.",
-          "d": "2026-12-25",
-          "u": "https://lovegarda.eu/notizie/santo-stefano-in-auto-sul-garda-dove-trovare-strade-chiuse-e-sensi-alt/",
-          "i": "https://lovegarda.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "San Silvestro a Como tra danza classica e cena sul palco",
-          "s": "Il 31 dicembre il Teatro Sociale propone Lo Schiaccianoci alle 17.30 e, per chi vuole restare fino a mezzanotte, una cena di gala sul palcoscenico.",
-          "d": "2026-12-25",
-          "u": "https://lovecomo.eu/notizie/san-silvestro-a-como-tra-danza-classica-e-cena-sul-palco/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
-        },
-        {
-          "p": "lovemaggiore",
-          "t": "Vergantino, un lievitato che profuma di Lago Maggiore",
-          "s": "Si chiama Vergantino ed è un grande lievitato che vuole raccontare, attraverso i profumi, il territorio del Lago Maggiore.",
-          "d": "2026-12-25",
-          "u": "https://lovemaggiore.eu/notizie/vergantino-un-lievitato-che-profuma-di-lago-maggiore/",
-          "i": "https://lovemaggiore.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "loveportofino",
-          "t": "Da Rapallo a Montallegro: la salita comincia in funivia",
-          "s": "La funivia di Rapallo è il punto di partenza per scoprire Montallegro. Un'idea per chi vuole guardare il Tigullio oltre la costa.",
-          "d": "2026-12-25",
-          "u": "https://loveportofino.eu/notizie/da-rapallo-a-montallegro-la-salita-comincia-in-funivia/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
-        },
-        {
-          "p": "lovesanremo",
           "t": "Festival di Sanremo: i Santi Francesi tra ricordi e pronostici per il 2027",
           "s": "Il gruppo ripensa alla propria esperienza al Festival come a un vortice e guarda già all'edizione 2027, con una previsione sul vincitore.",
           "d": "2026-12-25",
@@ -848,12 +872,12 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Lecce, niente intesa con Bonucci: il suo futuro resta in azzurro",
-          "s": "Bonucci ha deciso di non accettare il Lecce e di continuare a lavorare nello staff della Nazionale.",
+          "p": "lovecapri",
+          "t": "Natale a Capri, una candela rossa richiama la Palestina",
+          "s": "La messa di Natale a Capri si lega a un pensiero per la Palestina, con il segno di una \"red candle\" associato a don Rito.",
           "d": "2026-12-25",
-          "u": "https://lovesalento.eu/notizie/lecce-niente-intesa-con-bonucci-il-suo-futuro-resta-in-azzurro/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+          "u": "https://lovecapri.eu/notizie/natale-a-capri-una-candela-rossa-richiama-la-palestina/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovetaormina",
@@ -862,6 +886,14 @@
           "d": "2026-12-25",
           "u": "https://lovetaormina.eu/notizie/baglioni-di-nuovo-dal-vivo-nel-2027-il-suo-grandtour-guarda-a-taormina/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Festival Maddalenino, il Mercato Civico fa il pieno di pubblico",
+          "s": "A La Maddalena il Festival Maddalenino ha richiamato tanta gente negli spazi del Mercato Civico.",
+          "d": "2026-12-25",
+          "u": "https://lovesmeralda.eu/notizie/festival-maddalenino-il-mercato-civico-fa-il-pieno-di-pubblico/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
@@ -873,11 +905,11 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "Alcol, la stretta a Pinzolo e Campiglio piace ai commercianti",
-          "s": "Per Valeria Alessio, rappresentante dei commercianti, lo stop agli alcolici era un intervento necessario e atteso da tempo.",
+          "t": "Feste sulla neve: Campiglio e Val di Sole partono con il piede giusto",
+          "s": "Buone prenotazioni per Natale e Capodanno in Trentino. A Madonna di Campiglio la neve fresca ha riacceso l'entusiasmo, in Val di Sole cresce la redditività.",
           "d": "2026-12-25",
-          "u": "https://lovecampiglio.eu/notizie/alcol-la-stretta-a-pinzolo-e-campiglio-piace-ai-commercianti/",
-          "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
+          "u": "https://lovecampiglio.eu/notizie/feste-sulla-neve-campiglio-e-val-di-sole-partono-con-il-piede-giusto/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovecourmayeur",
@@ -889,46 +921,86 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Natale a Tenerife: come organizzare la giornata del 25 dicembre",
-          "s": "Qualche consiglio per scegliere cosa fare sull'isola il giorno di Natale ed evitare imprevisti.",
+          "t": "Santa Cruz, Quevedo sarà tra gli artisti del Carnevale",
+          "s": "Il cantante Quevedo si esibirà al Carnevale di Santa Cruz de Tenerife. Restano da conoscere data, orario e luogo del concerto.",
           "d": "2026-12-25",
-          "u": "https://lovetenerife.eu/it/notizie/natale-a-tenerife-come-organizzare-la-giornata-del-25-dicembre/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Sant Francesc si veste a festa: luci, bancarelle e Mininadal",
-          "s": "Nel capoluogo di Formentera il Natale passa per un mercatino, le luminarie e l'appuntamento chiamato Mininadal.",
-          "d": "2026-12-25",
-          "u": "https://loveformentera.eu/it/notizie/sant-francesc-si-veste-a-festa-luci-bancarelle-e-mininadal/",
-          "i": "https://loveformentera.eu/img/loc-francesc.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Franciacorta, Eleonora Bianchi e la scelta del biologico con Terre d’Aenòr",
-          "s": "Il nome di Eleonora Bianchi e quello di Terre d’Aenòr si legano a una sfida precisa: puntare sul biologico in Franciacorta.",
-          "d": "2026-12-24",
-          "u": "https://loveiseo.eu/notizie/franciacorta-eleonora-bianchi-e-la-scelta-del-biologico-con-terre-d-ae/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
-        },
-        {
-          "p": "loveforte",
-          "t": "Natale in hotel: il Principe di Forte dei Marmi si fa notare",
-          "s": "L'hotel Principe Forte dei Marmi compare in una selezione dedicata ai migliori allestimenti natalizi 2026 degli alberghi.",
-          "d": "2026-12-24",
-          "u": "https://loveforte.eu/notizie/natale-in-hotel-il-principe-di-forte-dei-marmi-si-fa-notare/",
-          "i": "https://loveforte.eu/img/loc-forte.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Capri, Hollywood premia Marchetti e Marzotto per la produzione",
-          "s": "La rassegna cinematografica legata all'isola indica Marchetti e Marzotto come produttori dell'anno.",
-          "d": "2026-12-24",
-          "u": "https://lovecapri.eu/notizie/capri-hollywood-premia-marchetti-e-marzotto-per-la-produzione/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "u": "https://lovetenerife.eu/it/notizie/santa-cruz-quevedo-sara-tra-gli-artisti-del-carnevale/",
+          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
         }
       ],
       "de": [
+        {
+          "p": "lovemaggiore",
+          "t": "Stephanstag: Feststimmung zwischen Varese und dem Lago Maggiore",
+          "s": "Am 26. Dezember feiern mehrere Orte der Provinz Varese den heiligen Stephan, von Tradate bis zum Lago Maggiore.",
+          "d": "2026-12-26",
+          "u": "https://lovemaggiore.eu/de/news/santo-stefano-in-festa-tra-varesotto-e-lago-maggiore/",
+          "i": "https://lovemaggiore.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveforte",
+          "t": "Mehr Bäume für Forte dei Marmi: Das öffentliche Grün wächst",
+          "s": "Auf jeden entfernten Baum kommen im kommunalen Grün mehr als drei Neupflanzungen.",
+          "d": "2026-12-26",
+          "u": "https://loveforte.eu/de/news/piu-alberi-a-forte-dei-marmi-il-verde-comunale-si-allarga/",
+          "i": "https://loveforte.eu/img/loc-forte.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Spitzenplatz für Portofino: Hotel Splendido gewinnt beim Telegraph",
+          "s": "Das Splendido, A Belmond Hotel, hat bei den Telegraph Hotel Awards 2026 den ersten Platz erreicht. Damit steht Portofino ganz oben in der Wertung.",
+          "d": "2026-12-26",
+          "u": "https://loveportofino.eu/de/news/portofino-in-vetta-lo-splendido-primo-ai-premi-alberghieri-del-telegra/",
+          "i": "https://loveportofino.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Lignano begrüßt das Jahr 2027 mit Radio Company",
+          "s": "Beim Jahreswechsel 2027 in Lignano Sabbiadoro ist Radio Company dabei. Was bekannt ist und was Sie vor der Anreise prüfen sollten.",
+          "d": "2026-12-26",
+          "u": "https://lovelignano.eu/de/news/lignano-aspetta-il-2027-insieme-a-radio-company/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri Boxing Cup: Olympisches Boxen feiert Premiere auf der Insel",
+          "s": "Für den 25. Juli ist die erste Ausgabe des Capri Boxing Cup angekündigt, der das olympische Boxen auf die Insel bringt.",
+          "d": "2026-12-26",
+          "u": "https://lovecapri.eu/de/news/capri-boxing-cup-il-pugilato-olimpico-debutta-sull-isola/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Christmas giving in Lecce: shop at the farmers' market and help others",
+          "s": "Lecce's Campagna Amica farmers' markets are linking the holidays with solidarity through the \"suspended shopping\" initiative.",
+          "d": "2026-12-26",
+          "u": "https://lovesalento.eu/en/news/a-lecce-il-natale-passa-dal-banco-contadino-c-e-la-spesa-sospesa/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Ballett zwischen den Marktständen von Porto Cervo",
+          "s": "Die Arzachena Ballet School hat Schwanensee zu den Märkten von Porto Cervo gebracht.",
+          "d": "2026-12-26",
+          "u": "https://lovesmeralda.eu/de/news/porto-cervo-la-danza-classica-entra-nei-mercatini/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Campiglio und seine Nachbartäler im italienischen Fernsehen",
+          "s": "Madonna di Campiglio, Pinzolo, das Val Rendena und das Valle del Chiese sind Thema bei der Rai, dem öffentlich-rechtlichen Rundfunk Italiens.",
+          "d": "2026-12-26",
+          "u": "https://lovecampiglio.eu/de/news/la-rai-accende-i-riflettori-su-campiglio-rendena-e-chiese/",
+          "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Spielzeug für den guten Zweck: Formentera zählt die 16. Ausgabe",
+          "s": "Auf der Insel gibt es die 16. Solidaritätsaktion zum Sammeln von Spielzeug. Orte, Fristen und Bedingungen sollte man vor dem Mitmachen prüfen.",
+          "d": "2026-12-26",
+          "u": "https://loveformentera.eu/de/news/giocattoli-solidali-a-formentera-l-iniziativa-e-alla-sedicesima-edizio/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
+        },
         {
           "p": "lovegarda",
           "t": "87 Blicke auf Toscolano Maderno: Fotowettbewerb kürt seine Sieger",
@@ -936,6 +1008,134 @@
           "d": "2026-12-25",
           "u": "https://lovegarda.eu/de/news/toscolano-maderno-in-87-scatti-premiato-il-concorso-fotografico/",
           "i": "https://lovegarda.eu/img/sp-salo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Andrea Bocelli in Como: Generalprobe am 18. Juni 2027 für Einheimische",
+          "s": "Die Generalprobe zum Konzert gibt es für Einwohner von Como vergünstigt, für junge Einwohner und Musikstudierende sogar gratis. Reservierungen ab dem 28. Januar 2027.",
+          "d": "2026-12-25",
+          "u": "https://lovecomo.eu/de/news/bocelli-a-como-il-18-giugno-2027-prove-generali-aperte-ai-residenti/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
+        },
+        {
+          "p": "lovesanremo",
+          "t": "Christmas music on the road to Sanremo 2027, with Annalisa and Achille Lauro",
+          "s": "On Christmas Day the spotlight turns to festive songs by the \"Big\" artists, with an eye on Sanremo 2027 and names such as Annalisa and Achille Lauro.",
+          "d": "2026-12-25",
+          "u": "https://lovesanremo.eu/en/news/natale-in-musica-guardando-a-sanremo-2027-spuntano-annalisa-e-achille/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Cattolica: Natur erleben im Conca-Park, auch mit Behinderung",
+          "s": "Die neue Route Conca Everybody ist auch für Menschen mit Behinderung zugänglich und verbindet die Flusslandschaft mit Architektur nahe am Meer.",
+          "d": "2026-12-25",
+          "u": "https://lovericcione.eu/de/news/cattolica-nel-parco-del-conca-un-percorso-pensato-per-tutti/",
+          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
+        },
+        {
+          "p": "lovejesolo",
+          "t": "Herzklopfen mit Blasmusik: Aurora Wind Band am 28. Dezember in Jesolo",
+          "s": "Das Blasorchester kehrt am Montag, 28. Dezember, mit einem Abend namens „Batticuore“ ins Teatro Vivaldi in Jesolo zurück.",
+          "d": "2026-12-25",
+          "u": "https://lovejesolo.eu/de/news/batticuore-in-musica-l-aurora-wind-band-il-28-dicembre-al-vivaldi-di-j/",
+          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Sizilianische Küche in Milazzo geehrt: Auszeichnungen für D'Agostino und Bàtu",
+          "s": "Küchenchef Pietro D'Agostino und das Restaurant Bàtu mit Küchenchef Luca Miuccio gehören zu den Preisträgern der Tirrenico Awards 2026.",
+          "d": "2026-12-25",
+          "u": "https://lovetaormina.eu/de/news/cucina-siciliana-premiata-a-milazzo-riconoscimenti-a-d-agostino-e-batu/",
+          "i": "https://lovetaormina.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Die Brille von morgen: Nachwuchs stellt in Pieve di Cadore aus",
+          "s": "Bis zum 31. Januar 2027 zeigt das Brillenmuseum in einer kostenlosen Ausstellung Arbeiten von Schülern der örtlichen Optikschule.",
+          "d": "2026-12-25",
+          "u": "https://lovecortina.eu/de/news/occhiali-di-domani-a-pieve-di-cadore-la-parola-agli-studenti/",
+          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
+        },
+        {
+          "p": "lovelivigno",
+          "t": "Winter On The Road: Junge Leute begleiten Ordnungskräfte in Livigno und Bormio",
+          "s": "Die Initiative Winter On The Road startet: 15 junge Leute sind gemeinsam mit den Ordnungskräften in Bormio und Livigno unterwegs.",
+          "d": "2026-12-25",
+          "u": "https://lovelivigno.eu/de/news/winter-on-the-road-giovani-accanto-alle-divise-tra-livigno-e-bormio/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Weihnachten auf Skiern: Federica Brignone in Courmayeur",
+          "s": "Die italienische Skirennläuferin ist in ihre Heimat zurückgekehrt und steht am Fuß des Mont Blanc wieder auf der Piste, wie jedes Jahr zu Weihnachten.",
+          "d": "2026-12-25",
+          "u": "https://lovecourmayeur.eu/de/news/natale-sugli-sci-a-courmayeur-per-federica-brignone/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Straßenbahn auf Teneriffa: Rekordandrang in schwieriger Lage",
+          "s": "Die Nachfrage erreicht mit 26 Millionen Fahrten und 95.000 Fahrten pro Tag einen Höchststand. Gleichzeitig steckt die Bahn in ihrer schwersten Krise.",
+          "d": "2026-12-25",
+          "u": "https://lovetenerife.eu/de/news/tram-di-tenerife-passeggeri-da-record-ma-e-un-momento-critico/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Franciacorta: Wie Maurizio Zanella Spuren hinterließ",
+          "s": "Ein Porträt von Slow Food widmet sich Maurizio Zanella und seiner Rolle beim Wandel der Franciacorta.",
+          "d": "2026-12-24",
+          "u": "https://loveiseo.eu/de/news/franciacorta-il-segno-lasciato-da-maurizio-zanella/",
+          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+        },
+        {
+          "p": "lovecervinia",
+          "t": "Weihnachten am Fuß des Matterhorns: Messen, Chöre und süßes Brot",
+          "s": "Von den Gottesdiensten in Valtournenche über den Chorabend in Antey bis zum Backofen von Chamois: Termine für die Feiertage im Tal und in der Region.",
+          "d": "2026-12-24",
+          "u": "https://lovecervinia.eu/de/news/natale-ai-piedi-del-cervino-messe-cori-e-pane-dolce-in-valtournenche/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
+        },
+        {
+          "p": "lovemykonos",
+          "t": "Sieben Jahrzehnte Petros: der Pelikan, für den Mykonos bekannt ist",
+          "s": "Seit 70 Jahren gehört Petros der Pelikan zum Bild der griechischen Insel.",
+          "d": "2026-12-24",
+          "u": "https://lovemykonos.eu/de/news/settant-anni-con-petros-il-pellicano-simbolo-di-mykonos/",
+          "i": "https://lovemykonos.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovesantorini",
+          "t": "Krimi im Tiebreak: Santorinis Volleyballerinnen schlagen Olympiacos",
+          "s": "AO Thiras gewinnt auswärts nach 133 Minuten mit 3:2 und beendet das Jahr 2026 mit dem fünften Saisonsieg.",
+          "d": "2026-12-24",
+          "u": "https://lovesantorini.eu/de/news/impresa-al-tie-break-il-volley-femminile-di-santorini-batte-l-olympiac/",
+          "i": "https://lovesantorini.eu/img/loc-fira.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Lecce takes over the road to its seaside district, San Cataldo",
+          "s": "There is news about the link between Lecce and its Adriatic beach district: the road is passing to the city council. Timing and details are still to be clarified.",
+          "d": "2026-12-26",
+          "u": "https://lovesalento.eu/en/news/strada-per-san-cataldo-la-gestione-va-al-comune-di-lecce/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Formentera: Neues Gesundheitszentrum erst nach dem Sommer 2028",
+          "s": "Die neue Einrichtung für die medizinische Grundversorgung der Insel soll nach dem Sommer 2028 fertig sein. Was das für Einwohner und Gäste bedeutet.",
+          "d": "2026-12-26",
+          "u": "https://loveformentera.eu/de/news/sanita-a-formentera-per-il-nuovo-poliambulatorio-si-guarda-a-fine-2028/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovegarda",
+          "t": "Unterwegs am 26. Dezember: Wo am Gardasee Straßen gesperrt sind",
+          "s": "Am Samstag, 26. Dezember, gibt es Sperrungen in Lonato del Garda und Dro. In Malcesine läuft der Verkehr auf der Uferstraße ohne Wechselregelung.",
+          "d": "2026-12-25",
+          "u": "https://lovegarda.eu/de/news/santo-stefano-in-auto-sul-garda-dove-trovare-strade-chiuse-e-sensi-alt/",
+          "i": "https://lovegarda.eu/img/hero-3.jpg"
         },
         {
           "p": "lovecomo",
@@ -971,182 +1171,6 @@
         },
         {
           "p": "lovesanremo",
-          "t": "Christmas music on the road to Sanremo 2027, with Annalisa and Achille Lauro",
-          "s": "On Christmas Day the spotlight turns to festive songs by the \"Big\" artists, with an eye on Sanremo 2027 and names such as Annalisa and Achille Lauro.",
-          "d": "2026-12-25",
-          "u": "https://lovesanremo.eu/en/news/natale-in-musica-guardando-a-sanremo-2027-spuntano-annalisa-e-achille/",
-          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Cattolica: Natur erleben im Conca-Park, auch mit Behinderung",
-          "s": "Die neue Route Conca Everybody ist auch für Menschen mit Behinderung zugänglich und verbindet die Flusslandschaft mit Architektur nahe am Meer.",
-          "d": "2026-12-25",
-          "u": "https://lovericcione.eu/de/news/cattolica-nel-parco-del-conca-un-percorso-pensato-per-tutti/",
-          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
-        },
-        {
-          "p": "lovejesolo",
-          "t": "Herzklopfen mit Blasmusik: Aurora Wind Band am 28. Dezember in Jesolo",
-          "s": "Das Blasorchester kehrt am Montag, 28. Dezember, mit einem Abend namens „Batticuore“ ins Teatro Vivaldi in Jesolo zurück.",
-          "d": "2026-12-25",
-          "u": "https://lovejesolo.eu/de/news/batticuore-in-musica-l-aurora-wind-band-il-28-dicembre-al-vivaldi-di-j/",
-          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Weihnachten auf Capri: Eine rote Kerze erinnert an Palästina",
-          "s": "Die Weihnachtsmesse auf Capri verbindet sich mit einem Gedanken an Palästina. Das Zeichen der \"red candle\", einer roten Kerze, ist mit dem Geistlichen Don Rito verbunden.",
-          "d": "2026-12-25",
-          "u": "https://lovecapri.eu/de/news/natale-a-capri-una-candela-rossa-richiama-la-palestina/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovesalento",
-          "t": "TerrArte 2026 shines a light on Salento's artisans",
-          "s": "Claai Lecce, a craft trade association, honours six examples of artisan excellence from Salento with the TerrArte 2026 Award.",
-          "d": "2026-12-25",
-          "u": "https://lovesalento.eu/en/news/artigiani-salentini-sotto-i-riflettori-con-terrarte-2026/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Sizilianische Küche in Milazzo geehrt: Auszeichnungen für D'Agostino und Bàtu",
-          "s": "Küchenchef Pietro D'Agostino und das Restaurant Bàtu mit Küchenchef Luca Miuccio gehören zu den Preisträgern der Tirrenico Awards 2026.",
-          "d": "2026-12-25",
-          "u": "https://lovetaormina.eu/de/news/cucina-siciliana-premiata-a-milazzo-riconoscimenti-a-d-agostino-e-batu/",
-          "i": "https://lovetaormina.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Volles Haus in der Markthalle beim Festival Maddalenino",
-          "s": "In La Maddalena hat das Festival Maddalenino zahlreiche Menschen in die städtische Markthalle gelockt.",
-          "d": "2026-12-25",
-          "u": "https://lovesmeralda.eu/de/news/festival-maddalenino-il-mercato-civico-fa-il-pieno-di-pubblico/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Die Brille von morgen: Nachwuchs stellt in Pieve di Cadore aus",
-          "s": "Bis zum 31. Januar 2027 zeigt das Brillenmuseum in einer kostenlosen Ausstellung Arbeiten von Schülern der örtlichen Optikschule.",
-          "d": "2026-12-25",
-          "u": "https://lovecortina.eu/de/news/occhiali-di-domani-a-pieve-di-cadore-la-parola-agli-studenti/",
-          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Weihnachten im Schnee: Guter Winterstart in Campiglio und im Val di Sole",
-          "s": "Das Trentino erwartet starke Feiertage. In Madonna di Campiglio sorgt Neuschnee für Begeisterung, im Val di Sole steigt die Rentabilität.",
-          "d": "2026-12-25",
-          "u": "https://lovecampiglio.eu/de/news/feste-sulla-neve-campiglio-e-val-di-sole-partono-con-il-piede-giusto/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
-        },
-        {
-          "p": "lovelivigno",
-          "t": "Winter On The Road: Junge Leute begleiten Ordnungskräfte in Livigno und Bormio",
-          "s": "Die Initiative Winter On The Road startet: 15 junge Leute sind gemeinsam mit den Ordnungskräften in Bormio und Livigno unterwegs.",
-          "d": "2026-12-25",
-          "u": "https://lovelivigno.eu/de/news/winter-on-the-road-giovani-accanto-alle-divise-tra-livigno-e-bormio/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "Weihnachten auf Skiern: Federica Brignone in Courmayeur",
-          "s": "Die italienische Skirennläuferin ist in ihre Heimat zurückgekehrt und steht am Fuß des Mont Blanc wieder auf der Piste, wie jedes Jahr zu Weihnachten.",
-          "d": "2026-12-25",
-          "u": "https://lovecourmayeur.eu/de/news/natale-sugli-sci-a-courmayeur-per-federica-brignone/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
-        },
-        {
-          "p": "lovetenerife",
-          "t": "Weihnachten in Santa Cruz: Das sollten Sie vor dem Marktbesuch prüfen",
-          "s": "Teneriffas Hauptstadt hat 2026 ihren Weihnachtsmarkt. Prüfen Sie vorab Standort, Öffnungszeiten und den letzten Öffnungstag.",
-          "d": "2026-12-25",
-          "u": "https://lovetenerife.eu/de/news/natale-a-santa-cruz-cosa-controllare-prima-di-andare-al-mercatino/",
-          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Weihnachten auf Formentera: Gemeinsam für ein Geschenk für jedes Kind",
-          "s": "Sa Unió und der Verein Associació Reis Mags arbeiten erneut zusammen, damit auf der Insel kein Kind ohne Geschenk bleibt.",
-          "d": "2026-12-25",
-          "u": "https://loveformentera.eu/de/news/natale-a-formentera-un-regalo-per-ogni-bambino-torna-l-alleanza-solida/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Franciacorta: Wie Maurizio Zanella Spuren hinterließ",
-          "s": "Ein Porträt von Slow Food widmet sich Maurizio Zanella und seiner Rolle beim Wandel der Franciacorta.",
-          "d": "2026-12-24",
-          "u": "https://loveiseo.eu/de/news/franciacorta-il-segno-lasciato-da-maurizio-zanella/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
-        },
-        {
-          "p": "lovecervinia",
-          "t": "Weihnachten am Fuß des Matterhorns: Messen, Chöre und süßes Brot",
-          "s": "Von den Gottesdiensten in Valtournenche über den Chorabend in Antey bis zum Backofen von Chamois: Termine für die Feiertage im Tal und in der Region.",
-          "d": "2026-12-24",
-          "u": "https://lovecervinia.eu/de/news/natale-ai-piedi-del-cervino-messe-cori-e-pane-dolce-in-valtournenche/",
-          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Sieben Jahrzehnte Petros: der Pelikan, für den Mykonos bekannt ist",
-          "s": "Seit 70 Jahren gehört Petros der Pelikan zum Bild der griechischen Insel.",
-          "d": "2026-12-24",
-          "u": "https://lovemykonos.eu/de/news/settant-anni-con-petros-il-pellicano-simbolo-di-mykonos/",
-          "i": "https://lovemykonos.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovesantorini",
-          "t": "Krimi im Tiebreak: Santorinis Volleyballerinnen schlagen Olympiacos",
-          "s": "AO Thiras gewinnt auswärts nach 133 Minuten mit 3:2 und beendet das Jahr 2026 mit dem fünften Saisonsieg.",
-          "d": "2026-12-24",
-          "u": "https://lovesantorini.eu/de/news/impresa-al-tie-break-il-volley-femminile-di-santorini-batte-l-olympiac/",
-          "i": "https://lovesantorini.eu/img/loc-fira.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Judo in Lignano: Chiara Cesana erkämpft sich Bronze",
-          "s": "Die Judoka holt bei den Assoluti in Lignano überraschend den dritten Platz.",
-          "d": "2026-12-23",
-          "u": "https://lovelignano.eu/de/news/lignano-chiara-cesana-sale-sul-podio-del-judo-e-bronzo/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Unterwegs am 26. Dezember: Wo am Gardasee Straßen gesperrt sind",
-          "s": "Am Samstag, 26. Dezember, gibt es Sperrungen in Lonato del Garda und Dro. In Malcesine läuft der Verkehr auf der Uferstraße ohne Wechselregelung.",
-          "d": "2026-12-25",
-          "u": "https://lovegarda.eu/de/news/santo-stefano-in-auto-sul-garda-dove-trovare-strade-chiuse-e-sensi-alt/",
-          "i": "https://lovegarda.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "Silvester in Como: Ballett und Galadinner auf der Bühne",
-          "s": "Am 31. Dezember zeigt das Teatro Sociale um 17.30 Uhr den Nussknacker. Wer bis Mitternacht bleiben möchte, kann auf der Bühne festlich speisen.",
-          "d": "2026-12-25",
-          "u": "https://lovecomo.eu/de/news/san-silvestro-a-como-tra-danza-classica-e-cena-sul-palco/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
-        },
-        {
-          "p": "lovemaggiore",
-          "t": "Vergantino: Hefegebäck mit dem Duft des Lago Maggiore",
-          "s": "Der Vergantino ist ein großes Hefegebäck, das mit seinen Aromen von der Gegend am Lago Maggiore erzählen soll.",
-          "d": "2026-12-25",
-          "u": "https://lovemaggiore.eu/de/news/vergantino-un-lievitato-che-profuma-di-lago-maggiore/",
-          "i": "https://lovemaggiore.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "loveportofino",
-          "t": "Von Rapallo nach Montallegro: Der Ausflug beginnt mit der Seilbahn",
-          "s": "Die Seilbahn von Rapallo ist der Ausgangspunkt, um Montallegro zu entdecken. Eine Idee für alle, die den Golf von Tigullio auch abseits der Küste erleben möchten.",
-          "d": "2026-12-25",
-          "u": "https://loveportofino.eu/de/news/da-rapallo-a-montallegro-la-salita-comincia-in-funivia/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
-        },
-        {
-          "p": "lovesanremo",
           "t": "Sanremo Festival: Santi Francesi look back and make a call for 2027",
           "s": "The Italian act remembers its Festival experience as a whirlwind and is already looking to the 2027 edition, with a prediction about the winner.",
           "d": "2026-12-25",
@@ -1170,12 +1194,12 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Bonucci turns down Lecce to stay with the Italy setup",
-          "s": "Bonucci has said no to Lecce and will carry on working on the Italian national team's staff.",
+          "p": "lovecapri",
+          "t": "Weihnachten auf Capri: Eine rote Kerze erinnert an Palästina",
+          "s": "Die Weihnachtsmesse auf Capri verbindet sich mit einem Gedanken an Palästina. Das Zeichen der \"red candle\", einer roten Kerze, ist mit dem Geistlichen Don Rito verbunden.",
           "d": "2026-12-25",
-          "u": "https://lovesalento.eu/en/news/lecce-niente-intesa-con-bonucci-il-suo-futuro-resta-in-azzurro/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+          "u": "https://lovecapri.eu/de/news/natale-a-capri-una-candela-rossa-richiama-la-palestina/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovetaormina",
@@ -1184,6 +1208,14 @@
           "d": "2026-12-25",
           "u": "https://lovetaormina.eu/de/news/baglioni-di-nuovo-dal-vivo-nel-2027-il-suo-grandtour-guarda-a-taormina/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Volles Haus in der Markthalle beim Festival Maddalenino",
+          "s": "In La Maddalena hat das Festival Maddalenino zahlreiche Menschen in die städtische Markthalle gelockt.",
+          "d": "2026-12-25",
+          "u": "https://lovesmeralda.eu/de/news/festival-maddalenino-il-mercato-civico-fa-il-pieno-di-pubblico/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
@@ -1195,11 +1227,11 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "Alkoholstopp in Pinzolo und Campiglio: Zustimmung aus dem Handel",
-          "s": "Valeria Alessio, Vertreterin der Kaufleute, hält die Maßnahme für notwendig und lange erwartet.",
+          "t": "Weihnachten im Schnee: Guter Winterstart in Campiglio und im Val di Sole",
+          "s": "Das Trentino erwartet starke Feiertage. In Madonna di Campiglio sorgt Neuschnee für Begeisterung, im Val di Sole steigt die Rentabilität.",
           "d": "2026-12-25",
-          "u": "https://lovecampiglio.eu/de/news/alcol-la-stretta-a-pinzolo-e-campiglio-piace-ai-commercianti/",
-          "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
+          "u": "https://lovecampiglio.eu/de/news/feste-sulla-neve-campiglio-e-val-di-sole-partono-con-il-piede-giusto/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovecourmayeur",
@@ -1211,46 +1243,86 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Weihnachten auf Teneriffa: So planen Sie den 25. Dezember",
-          "s": "Ein paar Tipps, wie Sie den Weihnachtstag auf der Insel gestalten und Überraschungen vermeiden.",
+          "t": "Karneval in Santa Cruz: Sänger Quevedo tritt auf",
+          "s": "Quevedo wird beim Karneval von Santa Cruz de Tenerife auftreten. Datum, Uhrzeit und Ort des Konzerts sind noch offen.",
           "d": "2026-12-25",
-          "u": "https://lovetenerife.eu/de/news/natale-a-tenerife-come-organizzare-la-giornata-del-25-dicembre/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Festlaune in Sant Francesc: Lichter, Markt und Mininadal",
-          "s": "Im Hauptort von Formentera gehören ein Weihnachtsmarkt, die Festbeleuchtung und der Mininadal zu den Feiertagen.",
-          "d": "2026-12-25",
-          "u": "https://loveformentera.eu/de/news/sant-francesc-si-veste-a-festa-luci-bancarelle-e-mininadal/",
-          "i": "https://loveformentera.eu/img/loc-francesc.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Bio in der Franciacorta: Eleonora Bianchi und Terre d’Aenòr",
-          "s": "Eleonora Bianchi und Terre d’Aenòr stehen für ein klares Vorhaben: in der Weinregion Franciacorta auf Bio zu setzen.",
-          "d": "2026-12-24",
-          "u": "https://loveiseo.eu/de/news/franciacorta-eleonora-bianchi-e-la-scelta-del-biologico-con-terre-d-ae/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
-        },
-        {
-          "p": "loveforte",
-          "t": "Weihnachten im Hotel: Das Principe in Forte dei Marmi fällt auf",
-          "s": "Das Hotel Principe Forte dei Marmi gehört zu einer Auswahl der schönsten weihnachtlichen Hoteldekorationen 2026.",
-          "d": "2026-12-24",
-          "u": "https://loveforte.eu/de/news/natale-in-hotel-il-principe-di-forte-dei-marmi-si-fa-notare/",
-          "i": "https://loveforte.eu/img/loc-forte.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Capri, Hollywood ehrt Marchetti und Marzotto für ihre Produzentenarbeit",
-          "s": "Die mit der Insel verbundene Filmveranstaltung kürt Marchetti und Marzotto zu den Produzenten des Jahres.",
-          "d": "2026-12-24",
-          "u": "https://lovecapri.eu/de/news/capri-hollywood-premia-marchetti-e-marzotto-per-la-produzione/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "u": "https://lovetenerife.eu/de/news/santa-cruz-quevedo-sara-tra-gli-artisti-del-carnevale/",
+          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
         }
       ],
       "en": [
+        {
+          "p": "lovemaggiore",
+          "t": "St Stephen's Day celebrations from Varese province to Lake Maggiore",
+          "s": "On 26 December several towns in the province of Varese celebrate St Stephen, in an area stretching from Tradate to the lake.",
+          "d": "2026-12-26",
+          "u": "https://lovemaggiore.eu/en/news/santo-stefano-in-festa-tra-varesotto-e-lago-maggiore/",
+          "i": "https://lovemaggiore.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveforte",
+          "t": "More trees for Forte dei Marmi as public greenery grows",
+          "s": "The town has planted more than three new plants for every tree removed from its public green areas.",
+          "d": "2026-12-26",
+          "u": "https://loveforte.eu/en/news/piu-alberi-a-forte-dei-marmi-il-verde-comunale-si-allarga/",
+          "i": "https://loveforte.eu/img/loc-forte.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Portofino on top: Splendido takes first place in Telegraph hotel awards",
+          "s": "Splendido, A Belmond Hotel, has been ranked first in the Telegraph Hotel Awards 2026. The result puts Portofino at the top of the list.",
+          "d": "2026-12-26",
+          "u": "https://loveportofino.eu/en/news/portofino-in-vetta-lo-splendido-primo-ai-premi-alberghieri-del-telegra/",
+          "i": "https://loveportofino.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Lignano to welcome 2027 with Radio Company",
+          "s": "Radio Company is part of the 2027 New Year celebration in Lignano Sabbiadoro. Here is what we know and what to check before you go.",
+          "d": "2026-12-26",
+          "u": "https://lovelignano.eu/en/news/lignano-aspetta-il-2027-insieme-a-radio-company/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri Boxing Cup brings Olympic-style boxing to the island",
+          "s": "The first edition of the Capri Boxing Cup is announced for 25 July, bringing Olympic boxing to the island.",
+          "d": "2026-12-26",
+          "u": "https://lovecapri.eu/en/news/capri-boxing-cup-il-pugilato-olimpico-debutta-sull-isola/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Christmas giving in Lecce: shop at the farmers' market and help others",
+          "s": "Lecce's Campagna Amica farmers' markets are linking the holidays with solidarity through the \"suspended shopping\" initiative.",
+          "d": "2026-12-26",
+          "u": "https://lovesalento.eu/en/news/a-lecce-il-natale-passa-dal-banco-contadino-c-e-la-spesa-sospesa/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Ballet takes over the Porto Cervo markets",
+          "s": "The Arzachena Ballet School brought Swan Lake to the markets in Porto Cervo.",
+          "d": "2026-12-26",
+          "u": "https://lovesmeralda.eu/en/news/porto-cervo-la-danza-classica-entra-nei-mercatini/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Italian television turns to Campiglio and its neighbouring valleys",
+          "s": "Madonna di Campiglio, Pinzolo, Val Rendena and Valle del Chiese are featured by Rai, Italy's public broadcaster.",
+          "d": "2026-12-26",
+          "u": "https://lovecampiglio.eu/en/news/la-rai-accende-i-riflettori-su-campiglio-rendena-e-chiese/",
+          "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Toys for a good cause: Formentera reaches its 16th collection drive",
+          "s": "The island has its 16th charity toy collection campaign. Check drop-off points, deadlines and conditions before taking part.",
+          "d": "2026-12-26",
+          "u": "https://loveformentera.eu/news/giocattoli-solidali-a-formentera-l-iniziativa-e-alla-sedicesima-edizio/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
+        },
         {
           "p": "lovegarda",
           "t": "Toscolano Maderno in 87 pictures: photo contest names its winners",
@@ -1258,6 +1330,134 @@
           "d": "2026-12-25",
           "u": "https://lovegarda.eu/en/news/toscolano-maderno-in-87-scatti-premiato-il-concorso-fotografico/",
           "i": "https://lovegarda.eu/img/sp-salo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Andrea Bocelli in Como: locals invited to the 18 June 2027 dress rehearsal",
+          "s": "Como residents can attend the concert rehearsal at a reduced price, while young residents and music students get in free. Booking opens on 28 January 2027.",
+          "d": "2026-12-25",
+          "u": "https://lovecomo.eu/en/news/bocelli-a-como-il-18-giugno-2027-prove-generali-aperte-ai-residenti/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
+        },
+        {
+          "p": "lovesanremo",
+          "t": "Christmas music on the road to Sanremo 2027, with Annalisa and Achille Lauro",
+          "s": "On Christmas Day the spotlight turns to festive songs by the \"Big\" artists, with an eye on Sanremo 2027 and names such as Annalisa and Achille Lauro.",
+          "d": "2026-12-25",
+          "u": "https://lovesanremo.eu/en/news/natale-in-musica-guardando-a-sanremo-2027-spuntano-annalisa-e-achille/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Cattolica opens an accessible trail in the Conca River Park",
+          "s": "Conca Everybody is a new route that people with disabilities can also enjoy, linking river scenery with architecture near the sea.",
+          "d": "2026-12-25",
+          "u": "https://lovericcione.eu/en/news/cattolica-nel-parco-del-conca-un-percorso-pensato-per-tutti/",
+          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
+        },
+        {
+          "p": "lovejesolo",
+          "t": "Heartbeats and wind music: Aurora Wind Band plays Jesolo on 28 December",
+          "s": "The wind ensemble returns to Jesolo's Teatro Vivaldi on Monday 28 December with an evening called \"Batticuore\".",
+          "d": "2026-12-25",
+          "u": "https://lovejesolo.eu/en/news/batticuore-in-musica-l-aurora-wind-band-il-28-dicembre-al-vivaldi-di-j/",
+          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Sicilian cooking honoured in Milazzo: awards for D'Agostino and Bàtu",
+          "s": "Chef Pietro D'Agostino and Ristorante Bàtu, with chef Luca Miuccio, are among the winners of the 2026 Tirrenico Awards.",
+          "d": "2026-12-25",
+          "u": "https://lovetaormina.eu/en/news/cucina-siciliana-premiata-a-milazzo-riconoscimenti-a-d-agostino-e-batu/",
+          "i": "https://lovetaormina.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Tomorrow's eyewear: students take the spotlight in Pieve di Cadore",
+          "s": "Until 31 January 2027, the Eyewear Museum is hosting a free exhibition of work by students from the local School of Optics.",
+          "d": "2026-12-25",
+          "u": "https://lovecortina.eu/en/news/occhiali-di-domani-a-pieve-di-cadore-la-parola-agli-studenti/",
+          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
+        },
+        {
+          "p": "lovelivigno",
+          "t": "Winter On The Road: young people join officers in Livigno and Bormio",
+          "s": "The Winter On The Road initiative gets under way, with 15 young people joining law enforcement on the streets of Bormio and Livigno.",
+          "d": "2026-12-25",
+          "u": "https://lovelivigno.eu/en/news/winter-on-the-road-giovani-accanto-alle-divise-tra-livigno-e-bormio/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Federica Brignone spends Christmas on skis in Courmayeur",
+          "s": "The Italian ski champion is back home and on the slopes at the foot of Mont Blanc, keeping up her yearly Christmas habit.",
+          "d": "2026-12-25",
+          "u": "https://lovecourmayeur.eu/en/news/natale-sugli-sci-a-courmayeur-per-federica-brignone/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Record ridership, tough times: Tenerife's tram under strain",
+          "s": "Demand has hit a new high, with 26 million trips and 95,000 journeys a day. At the same time, the tram is going through its worst crisis.",
+          "d": "2026-12-25",
+          "u": "https://lovetenerife.eu/news/tram-di-tenerife-passeggeri-da-record-ma-e-un-momento-critico/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Franciacorta and the mark left by Maurizio Zanella",
+          "s": "A Slow Food profile focuses on Maurizio Zanella and his part in changing Franciacorta.",
+          "d": "2026-12-24",
+          "u": "https://loveiseo.eu/en/news/franciacorta-il-segno-lasciato-da-maurizio-zanella/",
+          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+        },
+        {
+          "p": "lovecervinia",
+          "t": "Christmas below the Matterhorn: church services, choirs and sweet bread",
+          "s": "From Mass in Valtournenche to choirs in Antey and a village bread oven in Chamois: festive dates in the valley, plus a few ideas elsewhere in the region.",
+          "d": "2026-12-24",
+          "u": "https://lovecervinia.eu/en/news/natale-ai-piedi-del-cervino-messe-cori-e-pane-dolce-in-valtournenche/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
+        },
+        {
+          "p": "lovemykonos",
+          "t": "Seven decades of Petros, the pelican that stands for Mykonos",
+          "s": "For 70 years, Petros the Pelican has been part of the island's image.",
+          "d": "2026-12-24",
+          "u": "https://lovemykonos.eu/news/settant-anni-con-petros-il-pellicano-simbolo-di-mykonos/",
+          "i": "https://lovemykonos.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovesantorini",
+          "t": "Tie-break thriller: Santorini's women stun Olympiacos on the road",
+          "s": "AO Thiras won 3-2 away after 133 minutes of play, closing 2026 with their fifth league victory of the season.",
+          "d": "2026-12-24",
+          "u": "https://lovesantorini.eu/news/impresa-al-tie-break-il-volley-femminile-di-santorini-batte-l-olympiac/",
+          "i": "https://lovesantorini.eu/img/loc-fira.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Lecce takes over the road to its seaside district, San Cataldo",
+          "s": "There is news about the link between Lecce and its Adriatic beach district: the road is passing to the city council. Timing and details are still to be clarified.",
+          "d": "2026-12-26",
+          "u": "https://lovesalento.eu/en/news/strada-per-san-cataldo-la-gestione-va-al-comune-di-lecce/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Formentera's new health centre expected after summer 2028",
+          "s": "The island's new primary care facility should be ready once the 2028 summer is over. Here is what that means for residents and visitors.",
+          "d": "2026-12-26",
+          "u": "https://loveformentera.eu/news/sanita-a-formentera-per-il-nuovo-poliambulatorio-si-guarda-a-fine-2028/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovegarda",
+          "t": "Driving around Lake Garda on 26 December: closures and one-lane sections",
+          "s": "On Saturday 26 December there are road closures in Lonato del Garda and Dro. In Malcesine, the lakeside road has no alternating traffic that day.",
+          "d": "2026-12-25",
+          "u": "https://lovegarda.eu/en/news/santo-stefano-in-auto-sul-garda-dove-trovare-strade-chiuse-e-sensi-alt/",
+          "i": "https://lovegarda.eu/img/hero-3.jpg"
         },
         {
           "p": "lovecomo",
@@ -1293,182 +1493,6 @@
         },
         {
           "p": "lovesanremo",
-          "t": "Christmas music on the road to Sanremo 2027, with Annalisa and Achille Lauro",
-          "s": "On Christmas Day the spotlight turns to festive songs by the \"Big\" artists, with an eye on Sanremo 2027 and names such as Annalisa and Achille Lauro.",
-          "d": "2026-12-25",
-          "u": "https://lovesanremo.eu/en/news/natale-in-musica-guardando-a-sanremo-2027-spuntano-annalisa-e-achille/",
-          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Cattolica opens an accessible trail in the Conca River Park",
-          "s": "Conca Everybody is a new route that people with disabilities can also enjoy, linking river scenery with architecture near the sea.",
-          "d": "2026-12-25",
-          "u": "https://lovericcione.eu/en/news/cattolica-nel-parco-del-conca-un-percorso-pensato-per-tutti/",
-          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
-        },
-        {
-          "p": "lovejesolo",
-          "t": "Heartbeats and wind music: Aurora Wind Band plays Jesolo on 28 December",
-          "s": "The wind ensemble returns to Jesolo's Teatro Vivaldi on Monday 28 December with an evening called \"Batticuore\".",
-          "d": "2026-12-25",
-          "u": "https://lovejesolo.eu/en/news/batticuore-in-musica-l-aurora-wind-band-il-28-dicembre-al-vivaldi-di-j/",
-          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Christmas on Capri: a red candle turns thoughts to Palestine",
-          "s": "Christmas Mass on Capri carries a thought for Palestine, with the sign of a \"red candle\" linked to the priest Don Rito.",
-          "d": "2026-12-25",
-          "u": "https://lovecapri.eu/en/news/natale-a-capri-una-candela-rossa-richiama-la-palestina/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovesalento",
-          "t": "TerrArte 2026 shines a light on Salento's artisans",
-          "s": "Claai Lecce, a craft trade association, honours six examples of artisan excellence from Salento with the TerrArte 2026 Award.",
-          "d": "2026-12-25",
-          "u": "https://lovesalento.eu/en/news/artigiani-salentini-sotto-i-riflettori-con-terrarte-2026/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Sicilian cooking honoured in Milazzo: awards for D'Agostino and Bàtu",
-          "s": "Chef Pietro D'Agostino and Ristorante Bàtu, with chef Luca Miuccio, are among the winners of the 2026 Tirrenico Awards.",
-          "d": "2026-12-25",
-          "u": "https://lovetaormina.eu/en/news/cucina-siciliana-premiata-a-milazzo-riconoscimenti-a-d-agostino-e-batu/",
-          "i": "https://lovetaormina.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Crowds fill the town market for the Festival Maddalenino",
-          "s": "The Festival Maddalenino drew a large crowd to the Mercato Civico, the municipal market of La Maddalena.",
-          "d": "2026-12-25",
-          "u": "https://lovesmeralda.eu/en/news/festival-maddalenino-il-mercato-civico-fa-il-pieno-di-pubblico/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Tomorrow's eyewear: students take the spotlight in Pieve di Cadore",
-          "s": "Until 31 January 2027, the Eyewear Museum is hosting a free exhibition of work by students from the local School of Optics.",
-          "d": "2026-12-25",
-          "u": "https://lovecortina.eu/en/news/occhiali-di-domani-a-pieve-di-cadore-la-parola-agli-studenti/",
-          "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Festive season off to a snowy start in Campiglio and Val di Sole",
-          "s": "Trentino expects a strong Christmas and New Year. Fresh snow has lifted spirits in Madonna di Campiglio, while Val di Sole reports rising profitability.",
-          "d": "2026-12-25",
-          "u": "https://lovecampiglio.eu/en/news/feste-sulla-neve-campiglio-e-val-di-sole-partono-con-il-piede-giusto/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
-        },
-        {
-          "p": "lovelivigno",
-          "t": "Winter On The Road: young people join officers in Livigno and Bormio",
-          "s": "The Winter On The Road initiative gets under way, with 15 young people joining law enforcement on the streets of Bormio and Livigno.",
-          "d": "2026-12-25",
-          "u": "https://lovelivigno.eu/en/news/winter-on-the-road-giovani-accanto-alle-divise-tra-livigno-e-bormio/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "Federica Brignone spends Christmas on skis in Courmayeur",
-          "s": "The Italian ski champion is back home and on the slopes at the foot of Mont Blanc, keeping up her yearly Christmas habit.",
-          "d": "2026-12-25",
-          "u": "https://lovecourmayeur.eu/en/news/natale-sugli-sci-a-courmayeur-per-federica-brignone/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
-        },
-        {
-          "p": "lovetenerife",
-          "t": "Christmas in Santa Cruz: what to check before visiting the market",
-          "s": "Tenerife's capital has its 2026 Christmas market. Check the location, opening hours and closing date before you set off.",
-          "d": "2026-12-25",
-          "u": "https://lovetenerife.eu/news/natale-a-santa-cruz-cosa-controllare-prima-di-andare-al-mercatino/",
-          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Christmas in Formentera: teaming up so every child gets a present",
-          "s": "Sa Unió and the Associació Reis Mags are working together again so that no child on the island goes without a gift.",
-          "d": "2026-12-25",
-          "u": "https://loveformentera.eu/news/natale-a-formentera-un-regalo-per-ogni-bambino-torna-l-alleanza-solida/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Franciacorta and the mark left by Maurizio Zanella",
-          "s": "A Slow Food profile focuses on Maurizio Zanella and his part in changing Franciacorta.",
-          "d": "2026-12-24",
-          "u": "https://loveiseo.eu/en/news/franciacorta-il-segno-lasciato-da-maurizio-zanella/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
-        },
-        {
-          "p": "lovecervinia",
-          "t": "Christmas below the Matterhorn: church services, choirs and sweet bread",
-          "s": "From Mass in Valtournenche to choirs in Antey and a village bread oven in Chamois: festive dates in the valley, plus a few ideas elsewhere in the region.",
-          "d": "2026-12-24",
-          "u": "https://lovecervinia.eu/en/news/natale-ai-piedi-del-cervino-messe-cori-e-pane-dolce-in-valtournenche/",
-          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Seven decades of Petros, the pelican that stands for Mykonos",
-          "s": "For 70 years, Petros the Pelican has been part of the island's image.",
-          "d": "2026-12-24",
-          "u": "https://lovemykonos.eu/news/settant-anni-con-petros-il-pellicano-simbolo-di-mykonos/",
-          "i": "https://lovemykonos.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovesantorini",
-          "t": "Tie-break thriller: Santorini's women stun Olympiacos on the road",
-          "s": "AO Thiras won 3-2 away after 133 minutes of play, closing 2026 with their fifth league victory of the season.",
-          "d": "2026-12-24",
-          "u": "https://lovesantorini.eu/news/impresa-al-tie-break-il-volley-femminile-di-santorini-batte-l-olympiac/",
-          "i": "https://lovesantorini.eu/img/loc-fira.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Chiara Cesana takes judo bronze in Lignano",
-          "s": "The judoka claimed a surprise third place at the Assoluti championships held in Lignano.",
-          "d": "2026-12-23",
-          "u": "https://lovelignano.eu/en/news/lignano-chiara-cesana-sale-sul-podio-del-judo-e-bronzo/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Driving around Lake Garda on 26 December: closures and one-lane sections",
-          "s": "On Saturday 26 December there are road closures in Lonato del Garda and Dro. In Malcesine, the lakeside road has no alternating traffic that day.",
-          "d": "2026-12-25",
-          "u": "https://lovegarda.eu/en/news/santo-stefano-in-auto-sul-garda-dove-trovare-strade-chiuse-e-sensi-alt/",
-          "i": "https://lovegarda.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "New Year's Eve in Como: ballet and a gala dinner on stage",
-          "s": "On 31 December the Teatro Sociale presents The Nutcracker at 5.30 pm, followed by an optional gala dinner on the stage until midnight.",
-          "d": "2026-12-25",
-          "u": "https://lovecomo.eu/en/news/san-silvestro-a-como-tra-danza-classica-e-cena-sul-palco/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
-        },
-        {
-          "p": "lovemaggiore",
-          "t": "Vergantino, a festive-style bake scented by Lake Maggiore",
-          "s": "Vergantino is a large leavened cake designed to tell the story of Lake Maggiore through its aromas.",
-          "d": "2026-12-25",
-          "u": "https://lovemaggiore.eu/en/news/vergantino-un-lievitato-che-profuma-di-lago-maggiore/",
-          "i": "https://lovemaggiore.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "loveportofino",
-          "t": "From Rapallo to Montallegro: the trip starts with a cable car",
-          "s": "Rapallo's cable car is the starting point for discovering Montallegro. An idea for anyone who wants to see the Tigullio Gulf beyond the shoreline.",
-          "d": "2026-12-25",
-          "u": "https://loveportofino.eu/en/news/da-rapallo-a-montallegro-la-salita-comincia-in-funivia/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
-        },
-        {
-          "p": "lovesanremo",
           "t": "Sanremo Festival: Santi Francesi look back and make a call for 2027",
           "s": "The Italian act remembers its Festival experience as a whirlwind and is already looking to the 2027 edition, with a prediction about the winner.",
           "d": "2026-12-25",
@@ -1492,12 +1516,12 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Bonucci turns down Lecce to stay with the Italy setup",
-          "s": "Bonucci has said no to Lecce and will carry on working on the Italian national team's staff.",
+          "p": "lovecapri",
+          "t": "Christmas on Capri: a red candle turns thoughts to Palestine",
+          "s": "Christmas Mass on Capri carries a thought for Palestine, with the sign of a \"red candle\" linked to the priest Don Rito.",
           "d": "2026-12-25",
-          "u": "https://lovesalento.eu/en/news/lecce-niente-intesa-con-bonucci-il-suo-futuro-resta-in-azzurro/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+          "u": "https://lovecapri.eu/en/news/natale-a-capri-una-candela-rossa-richiama-la-palestina/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovetaormina",
@@ -1506,6 +1530,14 @@
           "d": "2026-12-25",
           "u": "https://lovetaormina.eu/en/news/baglioni-di-nuovo-dal-vivo-nel-2027-il-suo-grandtour-guarda-a-taormina/",
           "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Crowds fill the town market for the Festival Maddalenino",
+          "s": "The Festival Maddalenino drew a large crowd to the Mercato Civico, the municipal market of La Maddalena.",
+          "d": "2026-12-25",
+          "u": "https://lovesmeralda.eu/en/news/festival-maddalenino-il-mercato-civico-fa-il-pieno-di-pubblico/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
@@ -1517,11 +1549,11 @@
         },
         {
           "p": "lovecampiglio",
-          "t": "Retailers' representative backs alcohol curb in Pinzolo and Campiglio",
-          "s": "Valeria Alessio, who represents local shopkeepers, says the measure is needed and long overdue.",
+          "t": "Festive season off to a snowy start in Campiglio and Val di Sole",
+          "s": "Trentino expects a strong Christmas and New Year. Fresh snow has lifted spirits in Madonna di Campiglio, while Val di Sole reports rising profitability.",
           "d": "2026-12-25",
-          "u": "https://lovecampiglio.eu/en/news/alcol-la-stretta-a-pinzolo-e-campiglio-piace-ai-commercianti/",
-          "i": "https://lovecampiglio.eu/img/loc-pinzolo.jpg"
+          "u": "https://lovecampiglio.eu/en/news/feste-sulla-neve-campiglio-e-val-di-sole-partono-con-il-piede-giusto/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovecourmayeur",
@@ -1533,43 +1565,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Christmas Day in Tenerife: how to plan your 25 December",
-          "s": "A few tips for choosing what to do on the island on Christmas Day and avoiding surprises.",
+          "t": "Quevedo joins the music line at Santa Cruz Carnival",
+          "s": "Singer Quevedo will perform at the Carnival of Santa Cruz de Tenerife. The date, time and venue of the show are still to be confirmed.",
           "d": "2026-12-25",
-          "u": "https://lovetenerife.eu/news/natale-a-tenerife-come-organizzare-la-giornata-del-25-dicembre/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Festive Sant Francesc: lights, market stalls and Mininadal",
-          "s": "In Formentera's main town, the holidays bring a Christmas market, festive lights and an event called Mininadal.",
-          "d": "2026-12-25",
-          "u": "https://loveformentera.eu/news/sant-francesc-si-veste-a-festa-luci-bancarelle-e-mininadal/",
-          "i": "https://loveformentera.eu/img/loc-francesc.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Going organic in Franciacorta: Eleonora Bianchi and Terre d’Aenòr",
-          "s": "Eleonora Bianchi and Terre d’Aenòr are linked to a clear challenge: betting on organic in the Franciacorta wine area.",
-          "d": "2026-12-24",
-          "u": "https://loveiseo.eu/en/news/franciacorta-eleonora-bianchi-e-la-scelta-del-biologico-con-terre-d-ae/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
-        },
-        {
-          "p": "loveforte",
-          "t": "Christmas at the hotel: Forte dei Marmi's Principe stands out",
-          "s": "Hotel Principe Forte dei Marmi features in a selection of the best hotel Christmas displays of 2026.",
-          "d": "2026-12-24",
-          "u": "https://loveforte.eu/en/news/natale-in-hotel-il-principe-di-forte-dei-marmi-si-fa-notare/",
-          "i": "https://loveforte.eu/img/loc-forte.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Capri, Hollywood honours Marchetti and Marzotto for film producing",
-          "s": "The film event linked to the island has named Marchetti and Marzotto producers of the year.",
-          "d": "2026-12-24",
-          "u": "https://lovecapri.eu/en/news/capri-hollywood-premia-marchetti-e-marzotto-per-la-produzione/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "u": "https://lovetenerife.eu/news/santa-cruz-quevedo-sara-tra-gli-artisti-del-carnevale/",
+          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
         }
       ]
     }
