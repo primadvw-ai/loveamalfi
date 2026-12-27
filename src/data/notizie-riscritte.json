@@ -2081,6 +2081,12 @@
    "title": "Maiori, forti raffiche di vento: distacco di intonaco da un palazzo lungo Corso Reginna",
    "day": "2026-12-26",
    "slug": "vento-forte-a-maiori-cade-intonaco-da-un-edificio-in-corso-reginna"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQmNDN09nTzdobXVQVWtSMzBydVBsdUlxOXllUVI2UC01cl9BTS1oM01iZC1KdmoyZlp3dWFMV2NVeWxLT3pmaHppOFl5bWFvc0lxcFJ5WjFXOTBpS3YxWGZrMHd1MzRaWVdkZXhtRWllQkdzdmxwN1RSeWRaTDdzUXBQdVJTMEh6eXptZGh5NG9GNmJTSnF0U0ZsalktT2V5X05CcGZDTFM1V250amRYaXg3LTVVamYwUUgwcTdXTTRYRm5rQTU1bTBrVVk3a0dub3FwN204SU52cy0zcUE?oc=5",
+   "title": "Ravello in lutto nel giorno di Natale: addio ad Aniello Lucibello, per tutti Mast’Aniello",
+   "day": "2026-12-27",
+   "skipped": true
   }
  ],
  "events": [
@@ -2149,17 +2155,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORktZaTlnbHYtcG5iVmRWYUFlT1hueGpINmZEMThFdklSU3JmSEpSaXVVWm52enY3TWk2QTZrTGVHcklXbklFTHRzMVlEM3BVak1qUk5fTlJGSkN6N3JOcW9YTlNFcTdrSzduemRJSHJweUdBQXh4cFQtTFpMNzg0TWlJNEI5Z0d4eHNQMGg2bG40ZHJGdVo0a3MwWnBySWVOcHpGZm9QS2poWEZ5OEVpUnZuN29KMDJmeWFNMEFDTURLb2MtcHZrdEhMeUNmR2RKclZYNXlsUWc3eTBHVDdneGtGTWM5TUtaNTJjNjBsZng0VTZOVTFWeHY4VFNqeEhkc2Zz0gGIAkFVX3lxTE1vTE1DYmc4UGxqSGMyRGFmcjRkbW0xLUNoSjExSlNPOE43aklKbEkxUUhZVS1uRnV6a2doN3FvVDJIdEhra3l4cWJlaVFfc29PbmJ1WVNVdEtQRTc0WXRpaDloYmZYRkhaYzNEbGsyN3Vkd2NEVDRvSTh3RjhxRjYxQTN0Qy1Ea0NJdUNTWlhaMEhteHJ1NFdhOWhDNmhlWmN5NjNNejNTZEdRenlDN1VLVkM1VUlTZjJidzVDMUlOMDJNcUYzaFQwc09JSEllTUNzVDRUM1ZpUW5Mb09PSzVsaFBtUjV5cFAzTWJrbElMVl9MT09XRXU4RjNITWJXR1Bna0NDazFMVA?oc=5",
    "source": "notizie",
    "sourceName": "Grumo Nevano News"
-  },
-  {
-   "title": "Concerto di Natale della Banda San Vito",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Positano",
-   "place": "Positano",
-   "sponda": "positano",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQUG1wZTFvejRwQ3d3NnozNzBBRjVrZVFOV3MwMll2MFBlMEVmX2kxckh1NDQxVjBKd2ktX09RQm5SaE5aTjNNMy1iMVZtcF9GTWh4bl91MEJCMWd0Wl9NNGdmbHNvekdDV3Fuay0tMm95bi13bThGTE1rOWFiazRqSjdGRmlxNVMwZmNVQl9jNUNPQlVZNjE1YktRYWJpYUtXbTZ5OFJrX1U1ZWMzVG16X2VPdkFSbmRFNUQzUDJqbXJyXzVFUm40UGs4aGlmeHhUdVJGcDJUTlJrTlR4ekdoek9VM1IwOWJ5ZjVnaEVFeGtiQkU4b1hqOWdScWdFa2t1Z2NPSk0taE41VEpBRU1Z?oc=5",
-   "source": "notizie",
-   "sourceName": "Positano Notizie"
   },
   {
    "title": "Natale a Positano: calendario di eventi",
@@ -2421,6 +2416,7 @@
   "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2YUM2UzVHSHJGQTJnMEZRaGFZeXNHOW8yTDBpYkFUaVMxX1NMeG9xMHFSNTZzZUE2TEJ2Z0hFT0lIdF9IUlVuUTRWaXY2bENXSl9BZ2luV1RRamE4WE5CSTAtNjByV2FvNGRXNXZDQ3hvbjJPM1N1VzIzUU83QzA?oc=5",
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRmJvbEc4S3h6anl4SFhYVHdIN2Qxd19QS3ZENEc2NGN5ck1pcmdualJUZVBKLTl2SmRFTERqOTk3QkN4VXFGMlFmd0FNWFB3S0hqTWF3WkJfTnhjNnZNYUJkQ1dVWDVNUEZDVTVDN3pkZm83anpYbGFtUFEzWGlhSlJvX2RqdXVoRmstdlhTdWNwdWMwb1ROZTM5ZXR4X2lxUFdMQ2NXQjJUM3NibldMSTlRbDZxeE15OTZQNFdmN1ZvUVZ2MWpvMGktekhfaG9RNURuemcyaw?oc=5",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSG9DRkhfS21vbVB4UWxURGt0QjM5SUh0Z0liNU9lTmVRZExuOGpydmhUb1VFdmRFYlVnMnQzbE9LNTNhc2M1VnFxR1dwNGJWUGUyYmhQOHRJVjh1REpPRHRqdWdYbXpQdThyUEtKVW5NRW42bW1DbEpVWXg1dlJNSFB3OEg2b21ORkUwZl9hZlowVEQ1R3VkUTVqaDE2cVF1ME8tUlRBbTNUUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEZUcy1ETFo4a0lFeFpWTnk5bUhUWDBhOG8wZ1lzYlVuZU5JS0lKYkZYYUswdDRrVUNaUDFuSGNKWXhfdzQ4WTR5aFo5cEotZm5USjJRLVM2Rk45ZkJ4SnJWVVJYNE5IQTRJOFVoRzRCWVQxcG5nMDdWUEpVcGZrbmo0dVFOVExTOWRfNEpISQ?oc=5"
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEZUcy1ETFo4a0lFeFpWTnk5bUhUWDBhOG8wZ1lzYlVuZU5JS0lKYkZYYUswdDRrVUNaUDFuSGNKWXhfdzQ4WTR5aFo5cEotZm5USjJRLVM2Rk45ZkJ4SnJWVVJYNE5IQTRJOFVoRzRCWVQxcG5nMDdWUEpVcGZrbmo0dVFOVExTOWRfNEpISQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQmNDN09nTzdobXVQVWtSMzBydVBsdUlxOXllUVI2UC01cl9BTS1oM01iZC1KdmoyZlp3dWFMV2NVeWxLT3pmaHppOFl5bWFvc0lxcFJ5WjFXOTBpS3YxWGZrMHd1MzRaWVdkZXhtRWllQkdzdmxwN1RSeWRaTDdzUXBQdVJTMEh6eXptZGh5NG9GNmJTSnF0U0ZsalktT2V5X05CcGZDTFM1V250amRYaXg3LTVVamYwUUgwcTdXTTRYRm5rQTU1bTBrVVk3a0dub3FwN204SU52cy0zcUE?oc=5"
  ]
 }
