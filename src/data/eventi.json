@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:58:24.665Z",
+ "updated": "2026-12-27T15:26:52.960Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -78,6 +78,19 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc3E1RjFCTTlVRGpUbXZMZEtKaFFsRXE5eHRmbTZic2RGSFlpWDRaa0ZjTlMtWmVmYXZETl9pdFZrQ04tRjRPMGRVdDA2TE1GZG9yNTlJbmFVR04wM00wdllUWnVtQVd1eHdLcUhfdFliZ1F3YVF0QlJMN2pLLWw5ejVzaDNGTXZUaDFJbFJYVjVFc25fMFBfSWF3aW5faFZ2SlJVLVBTR05VNVpPOFBoSlN5VVhrTlEyTVlXdlE2ai1PVi1ha004T0MxdWg4WkhtTVBJ?oc=5",
    "source": "notizie",
    "sourceName": "Maiori News"
+  },
+  {
+   "id": "capodanno-ad-amalfi-con-bianca-atzei-e-fuochi-d-artificio-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno ad Amalfi con Bianca Atzei e fuochi d'artificio",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Amalfi",
+   "place": "",
+   "sponda": "amalfi",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84ai1rU0JfZzRxMlBYMjNhX3lsY01GTERrREI4aFFDUFNkYVJxSFAybVdtOFF0WVZDX2F1UzdnZ2ZFcTdtMEQ2TGF6cXZrMmZZNWRneTQxdFBxMGNzTy1lSTNPUDktbk5XUlNhSl82Wlo?oc=5",
+   "source": "notizie",
+   "sourceName": "Napoli da Vivere"
   },
   {
    "id": "capodanno-in-piazza-marinella-con-radio-105-2026-12-31",
