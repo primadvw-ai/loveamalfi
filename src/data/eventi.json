@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:26:52.960Z",
+ "updated": "2026-12-27T20:45:21.396Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -78,6 +78,19 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc3E1RjFCTTlVRGpUbXZMZEtKaFFsRXE5eHRmbTZic2RGSFlpWDRaa0ZjTlMtWmVmYXZETl9pdFZrQ04tRjRPMGRVdDA2TE1GZG9yNTlJbmFVR04wM00wdllUWnVtQVd1eHdLcUhfdFliZ1F3YVF0QlJMN2pLLWw5ejVzaDNGTXZUaDFJbFJYVjVFc25fMFBfSWF3aW5faFZ2SlJVLVBTR05VNVpPOFBoSlN5VVhrTlEyTVlXdlE2ai1PVi1ha004T0MxdWg4WkhtTVBJ?oc=5",
    "source": "notizie",
    "sourceName": "Maiori News"
+  },
+  {
+   "id": "capodanno-2027-ad-atrani-con-radio-105-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno 2027 ad Atrani con Radio 105",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Atrani",
+   "place": "Piazza Marinella",
+   "sponda": "amalfi",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EcWZLN2VSel9fbWxUN2g1M2hyODJ4N0lCaFJrX1FUNE9Wd0oxVno1d1pIRGZjRHlhSWxGcXNvaEtvYjdYalZyQW1hQVJnS3JRU256RA?oc=5",
+   "source": "notizie",
+   "sourceName": "Gazzetta di Salerno"
   },
   {
    "id": "capodanno-ad-amalfi-con-bianca-atzei-e-fuochi-d-artificio-2026-12-31",
