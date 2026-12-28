@@ -1,1 +1,184 @@
-[]
+[
+ {
+  "slug": "le-sirenuse-positano",
+  "name": "Le Sirenuse",
+  "kind": "location",
+  "town": "Positano",
+  "group": "positano",
+  "site": "https://www.sirenuse.it",
+  "desc": {
+   "it": "Il grande albergo di Positano, con 58 camere tutte con terrazza sul mare, piscina e spa, nel cuore del paese.",
+   "de": "Das große Hotel von Positano mit 58 Zimmern, alle mit Meerblick-Terrasse, Pool und Spa, mitten im Ort.",
+   "en": "Positano's grand hotel, with 58 rooms all with sea-view terraces, a pool and spa, in the heart of the village."
+  }
+ },
+ {
+  "slug": "villa-oliviero-positano",
+  "name": "Villa Oliviero",
+  "kind": "location",
+  "town": "Positano",
+  "group": "positano",
+  "site": "https://www.villaoliviero.it",
+  "desc": {
+   "it": "Villa privata su tre livelli con sei camere vista mare e piscina panoramica, per matrimoni fino a 150 invitati in esclusiva.",
+   "de": "Private Villa auf drei Ebenen mit sechs Zimmern mit Meerblick und Panoramapool, für Hochzeiten bis 150 Gäste in Exklusivnutzung.",
+   "en": "A private villa on three levels with six sea-view bedrooms and a panoramic pool, for exclusive-use weddings of up to 150 guests."
+  }
+ },
+ {
+  "slug": "villa-treville-positano",
+  "name": "Villa Treville",
+  "kind": "location",
+  "town": "Positano",
+  "group": "positano",
+  "site": "https://villatreville.com",
+  "desc": {
+   "it": "Villa sulla scogliera con terrazze e giardini affacciati su Positano, dove Franco Zeffirelli ha trascorso le vacanze per 35 anni; oggi è un piccolo hotel di lusso.",
+   "de": "Villa auf der Klippe mit Terrassen und Gärten über Positano, in der Franco Zeffirelli 35 Jahre lang seine Ferien verbrachte; heute ein kleines Luxushotel.",
+   "en": "A cliffside villa with terraced gardens facing Positano, where Franco Zeffirelli holidayed for 35 years; today a small luxury hotel."
+  }
+ },
+ {
+  "slug": "positano-terrazza-comune-rito-civile",
+  "name": "Terrazza del Comune di Positano",
+  "kind": "civile",
+  "town": "Positano",
+  "group": "positano",
+  "site": "https://www.comune.positano.sa.it",
+  "desc": {
+   "it": "Il Comune di Positano celebra i matrimoni civili sulla terrazza del municipio affacciata sul mare.",
+   "de": "Die Gemeinde Positano vollzieht standesamtliche Trauungen auf der Rathausterrasse mit Blick aufs Meer.",
+   "en": "The town of Positano holds civil weddings on the town hall terrace overlooking the sea."
+  }
+ },
+ {
+  "slug": "casa-angelina-praiano",
+  "name": "Casa Angelina",
+  "kind": "location",
+  "town": "Praiano",
+  "group": "positano",
+  "site": "https://www.casangelina.com",
+  "desc": {
+   "it": "Boutique hotel solo per adulti a Praiano, 44 camere vista mare e il ristorante Un Piano nel Cielo: adatto a matrimoni intimi fino a 25 invitati.",
+   "de": "Boutiquehotel nur für Erwachsene in Praiano, 44 Zimmer mit Meerblick und das Restaurant Un Piano nel Cielo: ideal für kleine Hochzeiten bis 25 Gäste.",
+   "en": "An adults-only boutique hotel in Praiano with 44 sea-view rooms and the Un Piano nel Cielo restaurant: suited to intimate weddings of up to 25 guests."
+  }
+ },
+ {
+  "slug": "anantara-convento-di-amalfi",
+  "name": "Anantara Convento di Amalfi",
+  "kind": "location",
+  "town": "Amalfi",
+  "group": "amalfi",
+  "site": "https://www.anantara.com/en/convento-di-amalfi",
+  "desc": {
+   "it": "Antico monastero scavato nella roccia sopra Amalfi, oggi hotel di lusso: si celebra nella cappella o nel chiostro, con ricevimenti fino a 60 invitati.",
+   "de": "Ein altes, in den Fels gebautes Kloster über Amalfi, heute ein Luxushotel: Getraut wird in der Kapelle oder im Kreuzgang, Empfänge bis 60 Gäste.",
+   "en": "An ancient monastery built into the cliff above Amalfi, now a luxury hotel: ceremonies in the chapel or cloister, receptions for up to 60 guests."
+  }
+ },
+ {
+  "slug": "hotel-santa-caterina-amalfi",
+  "name": "Hotel Santa Caterina",
+  "kind": "location",
+  "town": "Amalfi",
+  "group": "amalfi",
+  "site": "https://www.hotelsantacaterina.it",
+  "desc": {
+   "it": "Cinque stelle a picco sul mare, con giardino, terrazze, piscina di acqua salata e beach club, per ricevimenti fino a 100 invitati.",
+   "de": "Fünf-Sterne-Hotel direkt über dem Meer, mit Garten, Terrassen, Salzwasserpool und Beachclub, für Empfänge bis 100 Gäste.",
+   "en": "A five-star hotel above the sea with a garden, terraces, saltwater pool and beach club, for receptions of up to 100 guests."
+  }
+ },
+ {
+  "slug": "le-nereidi-amalfi",
+  "name": "Le Nereidi",
+  "kind": "location",
+  "town": "Amalfi",
+  "group": "amalfi",
+  "site": "https://www.amalfilenereidi.it",
+  "desc": {
+   "it": "Villa con giardini, piscina e terrazza panoramica sul golfo, per matrimoni fino a 180 invitati.",
+   "de": "Villa mit Gärten, Pool und Panoramaterrasse über dem Golf, für Hochzeiten bis 180 Gäste.",
+   "en": "A villa with gardens, a pool and a panoramic terrace over the gulf, for weddings of up to 180 guests."
+  }
+ },
+ {
+  "slug": "maiori-sala-degli-affreschi-rito-civile",
+  "name": "Sala degli Affreschi, Comune di Maiori",
+  "kind": "civile",
+  "town": "Maiori",
+  "group": "amalfi",
+  "site": "https://www.comune.maiori.sa.it",
+  "desc": {
+   "it": "A Maiori il matrimonio civile si celebra nella sala affrescata del municipio.",
+   "de": "In Maiori findet die standesamtliche Trauung im freskierten Saal des Rathauses statt.",
+   "en": "In Maiori civil weddings are held in the frescoed hall of the town hall."
+  }
+ },
+ {
+  "slug": "giardini-del-fuenti-vietri",
+  "name": "Giardini del Fuenti",
+  "kind": "location",
+  "town": "Vietri sul Mare",
+  "group": "amalfi",
+  "site": "https://www.giardinidelfuenti.com",
+  "desc": {
+   "it": "Giardini a terrazze sul mare con limonaia e spiaggia privata, all'inizio della Costiera verso Salerno.",
+   "de": "Terrassengärten über dem Meer mit Zitronenhaus und Privatstrand, am Beginn der Küste Richtung Salerno.",
+   "en": "Terraced gardens above the sea with a lemon house and private beach, at the start of the coast towards Salerno."
+  }
+ },
+ {
+  "slug": "hotel-villa-cimbrone-ravello",
+  "name": "Villa Cimbrone",
+  "kind": "location",
+  "town": "Ravello",
+  "group": "ravello",
+  "site": "https://www.hotelvillacimbrone.com",
+  "desc": {
+   "it": "Dimora storica di Ravello con i celebri giardini e la Terrazza dell'Infinito, oggi hotel di 19 camere, per matrimoni fino a 150 invitati.",
+   "de": "Historischer Sitz in Ravello mit den berühmten Gärten und der Terrazza dell'Infinito, heute ein Hotel mit 19 Zimmern, für Hochzeiten bis 150 Gäste.",
+   "en": "A historic Ravello residence with its famous gardens and the Terrace of Infinity, now a 19-room hotel, for weddings of up to 150 guests."
+  }
+ },
+ {
+  "slug": "belmond-hotel-caruso-ravello",
+  "name": "Caruso, A Belmond Hotel",
+  "kind": "location",
+  "town": "Ravello",
+  "group": "ravello",
+  "site": "https://www.belmond.com/en/hotels/europe/italy/caruso-amalfi-coast",
+  "desc": {
+   "it": "Palazzo dell'XI secolo sopra la costa, con i giardini e la piscina a sfioro sospesa sul mare, per ricevimenti fino a 150 invitati.",
+   "de": "Ein Palast aus dem 11. Jahrhundert hoch über der Küste, mit Gärten und Infinity-Pool über dem Meer, für Empfänge bis 150 Gäste.",
+   "en": "An 11th-century palace high above the coast, with gardens and an infinity pool over the sea, for receptions of up to 150 guests."
+  }
+ },
+ {
+  "slug": "palazzo-avino-ravello",
+  "name": "Palazzo Avino",
+  "kind": "location",
+  "town": "Ravello",
+  "group": "ravello",
+  "site": "https://www.palazzoavino.com",
+  "desc": {
+   "it": "Hotel cinque stelle in una villa del XII secolo a 350 metri sul mare, con ristorante stellato Michelin, per matrimoni intimi fino a 40 invitati.",
+   "de": "Fünf-Sterne-Hotel in einer Villa aus dem 12. Jahrhundert, 350 Meter über dem Meer, mit Michelin-Sterne-Restaurant, für kleine Hochzeiten bis 40 Gäste.",
+   "en": "A five-star hotel in a 12th-century villa 350 metres above the sea, with a Michelin-starred restaurant, for intimate weddings of up to 40 guests."
+  }
+ },
+ {
+  "slug": "villa-eva-ravello",
+  "name": "Villa Eva",
+  "kind": "location",
+  "town": "Ravello",
+  "group": "ravello",
+  "site": "https://www.villa-eva.it",
+  "desc": {
+   "it": "Villa Liberty con un parco di 3.000 metri quadrati e un tetto panoramico con vista a 360 gradi sulla costa, per matrimoni fino a 130 invitati.",
+   "de": "Jugendstilvilla mit 3.000 Quadratmetern Park und einer Dachterrasse mit Rundumblick auf die Küste, für Hochzeiten bis 130 Gäste.",
+   "en": "An Art Nouveau villa with a 3,000 square metre park and a rooftop with 360-degree views of the coast, for weddings of up to 130 guests."
+  }
+ }
+]

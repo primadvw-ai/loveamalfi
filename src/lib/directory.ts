@@ -28,6 +28,9 @@ export interface DirConfig {
 }
 
 const zone = (g: string): L3 => ({
+  positano: { it: "Positano e Praiano", de: "Positano und Praiano", en: "Positano and Praiano" },
+  amalfi: { it: "Amalfi e Costiera", de: "Amalfi und die Küste", en: "Amalfi and the coast" },
+  ravello: { it: "Ravello", de: "Ravello", en: "Ravello" },
   piste: { it: 'Sulle piste', de: 'Auf der Piste', en: 'On the slopes' },
   centro: { it: 'In paese', de: 'Im Ort', en: 'In town' },
 }[g] ?? { it: g, de: g, en: g });
@@ -36,12 +39,12 @@ export const zoneLabel = (g: string, lang: Lang) => zone(g)[lang];
 export const DIR: Record<DirKey, DirConfig> = {
   wedding: {
     items: wedding as DirItem[],
-    eyebrow: { it: 'Wedding sul Lago di Garda', de: 'Wedding am Gardasee', en: 'Wedding on Lake Garda' },
-    title: { it: 'Sposarsi sul Garda, dalle ville sul lago alle cantine in collina.', de: 'Heiraten am Gardasee, von Villen am See bis zu Weingütern in den Hügeln.', en: 'Getting married on Lake Garda, from lakeside villas to hillside wineries.' },
+    eyebrow: { it: 'Wedding in Costiera Amalfitana', de: 'Wedding an der Amalfiküste', en: 'Wedding on the Amalfi Coast' },
+    title: {it: "Sposarsi in Costiera Amalfitana, tra terrazze sul mare e giardini sospesi.", de: "Heiraten an der Amalfiküste, zwischen Terrassen über dem Meer und hängenden Gärten.", en: "Getting married on the Amalfi Coast, among terraces over the sea and hanging gardens."},
     intro: (n) => ({
-      it: `${n} indirizzi tra ville storiche, castelli, hotel sul lago, sedi comunali per il rito civile e wedding planner che lavorano sul Garda in italiano, tedesco e inglese. Per ognuno trovi dove si trova, cosa offre e il collegamento diretto al sito.`,
-      de: `${n} Adressen: historische Villen, Burgen, Hotels am See, Orte für die standesamtliche Trauung und Hochzeitsplaner, die am Gardasee auf Deutsch, Italienisch und Englisch arbeiten. Zu jeder Adresse gibt es Lage, Angebot und den direkten Link zur Website.`,
-      en: `${n} addresses across historic villas, castles, lakeside hotels, town hall venues for civil ceremonies and wedding planners who work on Lake Garda in English, Italian and German. For each you'll find where it is, what it offers and a direct link to its website.`,
+      it: `${n} indirizzi tra Positano, Praiano, Amalfi, Ravello e Vietri: grandi alberghi, ville storiche, giardini e le sedi comunali per il rito civile. Per ognuno trovi dove si trova, quanti invitati accoglie e il collegamento diretto al sito.`,
+      de: `${n} Adressen zwischen Positano, Praiano, Amalfi, Ravello und Vietri: Grandhotels, historische Villen, Gärten und die Orte der standesamtlichen Trauung. Zu jeder Adresse gibt es Lage, Gästezahl und den direkten Link zur Website.`,
+      en: `${n} addresses across Positano, Praiano, Amalfi, Ravello and Vietri: grand hotels, historic villas, gardens and the town hall venues for civil ceremonies. For each you'll find where it is, how many guests it takes and a direct link to its website.`,
     }),
     kinds: {
       location: { it: 'Location', de: 'Location', en: 'Venue' },
@@ -49,14 +52,14 @@ export const DIR: Record<DirKey, DirConfig> = {
       planner: { it: 'Wedding planner', de: 'Hochzeitsplaner', en: 'Wedding planner' },
     },
     blocks: [
-      ...['bresciana', 'veronese', 'trentina', 'entroterra'].map((g) => ({ key: g, label: zone(g), match: (i: DirItem) => i.kind !== 'planner' && i.group === g })),
+      ...['positano', 'amalfi', 'ravello'].map((g) => ({ key: g, label: zone(g), match: (i: DirItem) => i.kind !== 'planner' && i.group === g })),
       { key: 'planner', label: { it: 'Wedding planner', de: 'Hochzeitsplaner', en: 'Wedding planners' }, match: (i: DirItem) => i.kind === 'planner' },
     ],
-    image: '/img/og.jpg',
+    image: '/img/loc-ravello.jpg',
     seo: {
-      it: { t: 'Matrimonio sul Lago di Garda: location e wedding planner', d: 'Ville storiche, castelli, hotel sul lago, riti civili e wedding planner per sposarsi sul Lago di Garda, sulla sponda bresciana, veronese e trentina.' },
-      de: { t: 'Heiraten am Gardasee: Locations und Hochzeitsplaner', d: 'Historische Villen, Burgen, Hotels am See, standesamtliche Trauorte und Hochzeitsplaner für die Hochzeit am Gardasee, an allen drei Ufern.' },
-      en: { t: 'Lake Garda weddings: venues and wedding planners', d: 'Historic villas, castles, lakeside hotels, civil ceremony venues and wedding planners for getting married on Lake Garda, on all three shores.' },
+      it: { t: "Matrimonio in Costiera Amalfitana: ville, hotel e rito civile", d: "Ville, grandi alberghi, giardini e rito civile per sposarsi in Costiera Amalfitana: Positano, Praiano, Amalfi, Ravello, Maiori e Vietri sul Mare." },
+      de: { t: "Heiraten an der Amalfiküste: Villen, Hotels und Standesamt", d: "Villen, Grandhotels, Gärten und standesamtliche Trauung für die Hochzeit an der Amalfiküste: Positano, Praiano, Amalfi, Ravello, Maiori und Vietri sul Mare." },
+      en: { t: "Amalfi Coast weddings: villas, hotels and civil ceremonies", d: "Villas, grand hotels, gardens and civil ceremonies for getting married on the Amalfi Coast: Positano, Praiano, Amalfi, Ravello, Maiori and Vietri sul Mare." },
     },
     itemTitle: (i, k) => ({
       it: `${i.name}, ${k.toLowerCase()} per matrimoni a ${i.town}`,
@@ -70,8 +73,8 @@ export const DIR: Record<DirKey, DirConfig> = {
       de: 'Die Einträge auf dieser Seite hat die Redaktion aus öffentlichen Informationen erstellt. Wenn Sie Ihren Eintrag vervollständigen, kommen Fotos, eigene Texte auf Deutsch, Italienisch und Englisch, Kapazität, Pakete und Anfragen hinzu, die direkt bei Ihnen ankommen, ohne Provision.',
       en: 'The listings on this page are compiled by our editors from public information. By completing your listing you add photos, your own texts in English, Italian and German, capacity, packages and availability requests that come straight to you, commission-free.',
     },
-    verify: { it: 'Disponibilità, capienze e condizioni cambiano di anno in anno: verificale sempre direttamente con la location o la planner.', de: 'Verfügbarkeit, Kapazitäten und Bedingungen ändern sich von Jahr zu Jahr: immer direkt bei der Location oder Planerin prüfen.', en: 'Availability, capacity and terms change from year to year: always check directly with the venue or planner.' },
-    more: { it: 'Altri indirizzi per sposarsi sul Garda', de: 'Weitere Hochzeitsadressen am Gardasee', en: 'More Lake Garda wedding addresses' },
+    verify: { it: 'Disponibilità, capienze, riti ammessi e condizioni cambiano di anno in anno: verificali sempre direttamente con la location, il Comune o la planner.', de: 'Verfügbarkeit, Kapazitäten, mögliche Trauungsformen und Bedingungen ändern sich von Jahr zu Jahr: immer direkt bei der Location, der Gemeinde oder der Planerin prüfen.', en: 'Availability, capacity, permitted ceremonies and terms change from year to year: always check directly with the venue, the town hall or the planner.' },
+    more: {it: "Altri indirizzi per sposarsi in Costiera", de: "Weitere Hochzeitsadressen an der Amalfiküste", en: "More Amalfi Coast wedding addresses"},
   },
   nightlife: {
     items: nightlife as DirItem[],

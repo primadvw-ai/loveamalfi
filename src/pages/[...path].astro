@@ -31,10 +31,11 @@ export async function getStaticPaths() {
   const alt = (section?: Section, slug?: string) => Object.fromEntries(LANGS.map((l) => [l, url(l, section, slug)])) as Record<Lang, string>;
   for (const lang of LANGS) {
     paths.push({ params: { path: strip(url(lang)) }, props: { view: 'home', lang, alternates: alt() } });
-    for (const s of ['esperienze', 'notizie', 'eventi', 'mercati', 'localita', 'bike', 'partner', 'chi', 'privacy', 'crediti', 'network'] as Section[]) {
+    for (const s of ['esperienze', 'notizie', 'eventi', 'mercati', 'localita', 'bike', 'wedding', 'partner', 'chi', 'privacy', 'crediti', 'network'] as Section[]) {
       paths.push({ params: { path: strip(url(lang, s)) }, props: { view: s, lang, alternates: alt(s) } });
     }
     for (const r of bike as any[]) paths.push({ params: { path: strip(url(lang, 'bike', r.slug)) }, props: { view: 'bikeroute', lang, entry: r, alternates: alt('bike', r.slug) } });
+    for (const i of DIR.wedding.items) paths.push({ params: { path: strip(url(lang, 'wedding', i.slug)) }, props: { view: 'diritem', lang, d: 'wedding', entry: i, alternates: alt('wedding', i.slug) } });
     for (const xp of await getExperiences(lang)) paths.push({ params: { path: strip(url(lang, 'esperienze', xp.slug)) }, props: { view: 'xp', lang, entry: xp, alternates: alt('esperienze', xp.slug) } });
     for (const a of await getArticles(lang)) paths.push({ params: { path: strip(url(lang, 'notizie', a.slug)) }, props: { view: 'article', lang, entry: a, alternates: alt('notizie', a.slug) } });
     for (const p of await getPlaces(lang)) paths.push({ params: { path: strip(url(lang, 'localita', p.slug)) }, props: { view: 'place', lang, entry: p, alternates: alt('localita', p.slug) } });
