@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:21:54.952Z",
+ "updated": "2026-12-29T16:37:02.097Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -93,6 +93,19 @@
    "sourceName": "Gazzetta di Salerno"
   },
   {
+   "id": "capodanno-a-positano-sulla-spiaggia-grande-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno a Positano sulla Spiaggia Grande",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Positano",
+   "place": "Spiaggia Grande",
+   "sponda": "positano",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM1c1SlpmYkVDNjcxb3NScEdhTkJQOWFjOElKTDlwMlp4RS10em5MbjE5VUh3aUFMQUx6X21TcXhBMUFqOFFfRG9EaXJUbl9fSTUwRmJqTkRaVUUyRElaU2RHZ0JkamVjMnVxMVBRQzlRQnF3ak5ROVNLN2ZXay13RXR1ZjdhWHRySklDUzA1ZlVZQTdxSkQ3MGVSVXozR0JCbFRFUHdINEg5Z3N0cHAwbW5uNjFxTmhUdHNnNTh3TU9wV1dqNWRPUGpKbFdaOVBKQnpkVWVWeWd6YmZSZ0x5ejIwcDhXcm8?oc=5",
+   "source": "notizie",
+   "sourceName": "Il Vescovado"
+  },
+  {
    "id": "capodanno-ad-amalfi-con-bianca-atzei-e-fuochi-d-artificio-2026-12-31",
    "category": "cultura",
    "title": "Capodanno ad Amalfi con Bianca Atzei e fuochi d'artificio",
@@ -117,6 +130,19 @@
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORktZaTlnbHYtcG5iVmRWYUFlT1hueGpINmZEMThFdklSU3JmSEpSaXVVWm52enY3TWk2QTZrTGVHcklXbklFTHRzMVlEM3BVak1qUk5fTlJGSkN6N3JOcW9YTlNFcTdrSzduemRJSHJweUdBQXh4cFQtTFpMNzg0TWlJNEI5Z0d4eHNQMGg2bG40ZHJGdVo0a3MwWnBySWVOcHpGZm9QS2poWEZ5OEVpUnZuN29KMDJmeWFNMEFDTURLb2MtcHZrdEhMeUNmR2RKclZYNXlsUWc3eTBHVDdneGtGTWM5TUtaNTJjNjBsZng0VTZOVTFWeHY4VFNqeEhkc2Zz0gGIAkFVX3lxTE1vTE1DYmc4UGxqSGMyRGFmcjRkbW0xLUNoSjExSlNPOE43aklKbEkxUUhZVS1uRnV6a2doN3FvVDJIdEhra3l4cWJlaVFfc29PbmJ1WVNVdEtQRTc0WXRpaDloYmZYRkhaYzNEbGsyN3Vkd2NEVDRvSTh3RjhxRjYxQTN0Qy1Ea0NJdUNTWlhaMEhteHJ1NFdhOWhDNmhlWmN5NjNNejNTZEdRenlDN1VLVkM1VUlTZjJidzVDMUlOMDJNcUYzaFQwc09JSEllTUNzVDRUM1ZpUW5Mb09PSzVsaFBtUjV5cFAzTWJrbElMVl9MT09XRXU4RjNITWJXR1Bna0NDazFMVA?oc=5",
    "source": "notizie",
    "sourceName": "Grumo Nevano News"
+  },
+  {
+   "id": "amalfi-ricorda-il-fotografo-nicola-gambardella-2027-01-04",
+   "category": "altro",
+   "title": "Amalfi ricorda il fotografo Nicola Gambardella",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "town": "Amalfi",
+   "place": "",
+   "sponda": "amalfi",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQmEwU1hCNmJkc3lQbkVBek1rYjdSOEw0TDk2M2NpSXhib09ubENCRDlVR2x4SGNwS0RkUVhRN1NmWTRHcjJJYkRQcTMzdVlIVWYtLXRiUTRSaDJFTXRhaG9iWWhSZTZCenlhcXVnQllRQ1NpaVdzeGVHYmVoTVRPdmlTQkQtZDdHTFNqX1g3TGJiR0dSYlBPbmxua3RRV3NqeDd3U2R2UEo1eDhnN0FVNXp6STVyZ1dZN2NPRm9QR1dQV05qQ2Q2NnZyZkNNcllwNEkxMjI5ZmN4ZjFxelowY1FoOVh4bXVsU1F4MzJlVmNKc1ppbDhkT3I3c3Z6VURPZXdjV1lueFBzOVU4YnB3MGxFRmllbWlCQUdfYg?oc=5",
+   "source": "notizie",
+   "sourceName": "Amalfi News"
   },
   {
    "id": "amalfi-urban-trail-2027-02-14",
