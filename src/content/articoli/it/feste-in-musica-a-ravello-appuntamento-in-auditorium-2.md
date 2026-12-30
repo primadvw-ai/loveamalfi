@@ -8,6 +8,7 @@ image: "/img/loc-ravello.jpg"
 source: "la Repubblica"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSG9DRkhfS21vbVB4UWxURGt0QjM5SUh0Z0liNU9lTmVRZExuOGpydmhUb1VFdmRFYlVnMnQzbE9LNTNhc2M1VnFxR1dwNGJWUGUyYmhQOHRJVjh1REpPRHRqdWdYbXpQdThyUEtKVW5NRW42bW1DbEpVWXg1dlJNSFB3OEg2b21ORkUwZl9hZlowVEQ1R3VkUTVqaDE2cVF1ME8tUlRBbTNUUQ?oc=5"
 news: true
+draft: true
 ---
 A Ravello le feste passano anche dalla musica. L'Auditorium della cittadina, in Costiera Amalfitana, è il luogo scelto per dei concerti dedicati a questo periodo dell'anno.
 

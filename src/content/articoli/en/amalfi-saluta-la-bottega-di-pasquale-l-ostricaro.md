@@ -8,6 +8,7 @@ image: "/img/loc-amalfi.jpg"
 source: "Amalfi News"
 sourceUrl: "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNGstcXR5d2pKeXdWZjdzRFQzalhvVkxrN0I4Qi1YUWQ1MlNYRFg1d1dheWF3SFAxdlAtZXVnQzNWUGt3NVlSRDlkUGtVVEQ0dGJqUEkzWUI4UUJ5WW8tZDdKX2cwanJCMFozRFBmRWJPM3VrVm9QNVFteEduQWU5S05ZQjZFSjlCWHROVWlocktqYjVJa3FPenR0SjB4VENNdW4zVW9UczFNODlzMWhvXzkyUE1SbmNsVnZmNUp4anhQcjVxcGZWS2pCYlN4TUdZUGhMSjR3QnFBMmZxQ2ludWVJOTJyWjktc1lRcnpZcHctcGoxc1E?oc=5"
 news: true
+draft: true
 ---
 Amalfi is losing one of its historic shops. The business run by Pasquale is closing. He is known by the nickname l'Ostricaro, which roughly means the oyster seller.
 

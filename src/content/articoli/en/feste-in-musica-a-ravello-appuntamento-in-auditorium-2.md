@@ -8,6 +8,7 @@ image: "/img/loc-ravello.jpg"
 source: "la Repubblica"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSG9DRkhfS21vbVB4UWxURGt0QjM5SUh0Z0liNU9lTmVRZExuOGpydmhUb1VFdmRFYlVnMnQzbE9LNTNhc2M1VnFxR1dwNGJWUGUyYmhQOHRJVjh1REpPRHRqdWdYbXpQdThyUEtKVW5NRW42bW1DbEpVWXg1dlJNSFB3OEg2b21ORkUwZl9hZlowVEQ1R3VkUTVqaDE2cVF1ME8tUlRBbTNUUQ?oc=5"
 news: true
+draft: true
 ---
 Music is part of the holiday season in Ravello. The Auditorium in this Amalfi Coast town is the setting for concerts dedicated to this time of year.
 

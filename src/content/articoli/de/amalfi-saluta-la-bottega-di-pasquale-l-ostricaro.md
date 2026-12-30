@@ -8,6 +8,7 @@ image: "/img/loc-amalfi.jpg"
 source: "Amalfi News"
 sourceUrl: "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNGstcXR5d2pKeXdWZjdzRFQzalhvVkxrN0I4Qi1YUWQ1MlNYRFg1d1dheWF3SFAxdlAtZXVnQzNWUGt3NVlSRDlkUGtVVEQ0dGJqUEkzWUI4UUJ5WW8tZDdKX2cwanJCMFozRFBmRWJPM3VrVm9QNVFteEduQWU5S05ZQjZFSjlCWHROVWlocktqYjVJa3FPenR0SjB4VENNdW4zVW9UczFNODlzMWhvXzkyUE1SbmNsVnZmNUp4anhQcjVxcGZWS2pCYlN4TUdZUGhMSjR3QnFBMmZxQ2ludWVJOTJyWjktc1lRcnpZcHctcGoxc1E?oc=5"
 news: true
+draft: true
 ---
 Amalfi verliert eines seiner traditionsreichen Geschäfte. Der Laden von Pasquale schließt. In der Stadt kennt man ihn unter dem Spitznamen l'Ostricaro, auf Deutsch etwa der Austernhändler.
 
