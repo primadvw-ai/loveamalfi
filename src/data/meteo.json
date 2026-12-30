@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-30T16:16:17.753Z",
+ "updated": "2026-12-30T22:15:02.707Z",
  "points": [
   {
    "id": "amalfi",
    "name": "Amalfi",
    "lat": 40.634,
    "lon": 14.6027,
-   "temp": 12.6,
-   "code": 2,
-   "wind": 6.1,
-   "gust": 14.8,
-   "dir": 135,
-   "dirName": "SE",
-   "time": "2026-12-30T17:15"
+   "temp": 11.7,
+   "code": 3,
+   "wind": 3.7,
+   "gust": 11.9,
+   "dir": 169,
+   "dirName": "S",
+   "time": "2026-12-30T23:15"
   },
   {
    "id": "positano",
    "name": "Positano",
    "lat": 40.6281,
    "lon": 14.485,
-   "temp": 13.2,
+   "temp": 13.5,
    "code": 2,
-   "wind": 3.9,
-   "gust": 8.3,
-   "dir": 158,
-   "dirName": "S",
-   "time": "2026-12-30T17:15"
+   "wind": 5.8,
+   "gust": 13.3,
+   "dir": 210,
+   "dirName": "SO",
+   "time": "2026-12-30T23:15"
   }
  ]
 }
