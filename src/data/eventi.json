@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:15:02.707Z",
+ "updated": "2026-12-31T06:45:31.890Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -26,19 +26,6 @@
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPREd3S0ZtTE85RGFkbWE4dHkwbmdJazFyVjJ0WUNfcFpVeXphSkNsbkFBaklKOWlHQ0xQX1B6LThCNG5lckZST0dEQ1Zvb0QwVG56ZFhTMDg0TFkxSndmUDUtSU4zYWZJcEl3WTBXVDJ4OEFaUjJxNnB1S0NmQkdxcnp0QVMySER2cERTTmVzNGNVT1pTVExwSW9UT2dXUDIwN2ZsLVdVUjQ5Sk9zbnV5SVFPSlRyZjItNEd6Y2htNzhqTllJSlppOFQzZ0gxWlZZblI0eUhzbmFsNy1vb0xUYk9aampCYVZN?oc=5",
    "source": "notizie",
    "sourceName": "Positano Notizie"
-  },
-  {
-   "id": "maiori-xmas-cup-torneo-di-calcetto-per-giovani-2026-12-28",
-   "category": "sport",
-   "title": "Maiori Xmas Cup, torneo di calcetto per giovani",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "town": "Maiori",
-   "place": "",
-   "sponda": "maiori",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT1lsWEZpTjE0dHNyeEd0U1dtMGNFT0JVZDg4YU00cnZ5ZnZWNC1RZ0hZZjlFYnBuRVdmenJUbFFOa0RwYS1fUmJvZ2FROExicGczZWpJUXJPUVBLWkpYeC1qODllZ2ZjTy1EQW1ZMTloLUh5aTZjNDVkT3dSM090VkJDREF1TzJ5V2hUNllUQnFadFlFRVRZTXUxaVV2RVYxNF9vR2RfeUlTZ2ZURFZIcW9oTzdqM2JOWUZ2X2xlbTZpRXliNG92cTJlMnZzd1RJR0NfNW45VE1oMDFB?oc=5",
-   "source": "notizie",
-   "sourceName": "Maiori News"
   },
   {
    "id": "capodanno-2027-ad-atrani-con-radio-105-2026-12-31",
@@ -91,6 +78,19 @@
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORktZaTlnbHYtcG5iVmRWYUFlT1hueGpINmZEMThFdklSU3JmSEpSaXVVWm52enY3TWk2QTZrTGVHcklXbklFTHRzMVlEM3BVak1qUk5fTlJGSkN6N3JOcW9YTlNFcTdrSzduemRJSHJweUdBQXh4cFQtTFpMNzg0TWlJNEI5Z0d4eHNQMGg2bG40ZHJGdVo0a3MwWnBySWVOcHpGZm9QS2poWEZ5OEVpUnZuN29KMDJmeWFNMEFDTURLb2MtcHZrdEhMeUNmR2RKclZYNXlsUWc3eTBHVDdneGtGTWM5TUtaNTJjNjBsZng0VTZOVTFWeHY4VFNqeEhkc2Zz0gGIAkFVX3lxTE1vTE1DYmc4UGxqSGMyRGFmcjRkbW0xLUNoSjExSlNPOE43aklKbEkxUUhZVS1uRnV6a2doN3FvVDJIdEhra3l4cWJlaVFfc29PbmJ1WVNVdEtQRTc0WXRpaDloYmZYRkhaYzNEbGsyN3Vkd2NEVDRvSTh3RjhxRjYxQTN0Qy1Ea0NJdUNTWlhaMEhteHJ1NFdhOWhDNmhlWmN5NjNNejNTZEdRenlDN1VLVkM1VUlTZjJidzVDMUlOMDJNcUYzaFQwc09JSEllTUNzVDRUM1ZpUW5Mb09PSzVsaFBtUjV5cFAzTWJrbElMVl9MT09XRXU4RjNITWJXR1Bna0NDazFMVA?oc=5",
    "source": "notizie",
    "sourceName": "Grumo Nevano News"
+  },
+  {
+   "id": "sfilata-di-capodanno-della-banda-citta-di-vico-equense-2027-01-01",
+   "category": "cultura",
+   "title": "Sfilata di Capodanno della banda Città di Vico Equense",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Positano",
+   "place": "Positano",
+   "sponda": "positano",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQakEzR3dBZFJYTXRWbjV1N3NVVEY0SmVUTGRQR0lQbFp4bS03Z0FSb0dqTEVwbGFBemxEWHpMQkpxWGU1T3ZiMThtNmFFM05OWDRhTU9BX0t6UTZVU1dpSXI1aDlvSjZCYmlBOHdweU5kOUhxSFBwenlyYzRURWNYV2N5eDdCWTRSN2tYUm5CTElORF9aLWVEMzd3RTNUMHh3TU5HeFN1Ynl5MURCbDdyNXRxZV8xSWxkdzlZRjhTYmV2aF83Y1ktYks1ckpuc3pVVXV5c3F4X0owZmVOOFNqMVlhZC04YjJRN0ozelVwN1hmSy1P?oc=5",
+   "source": "notizie",
+   "sourceName": "Positano Notizie"
   },
   {
    "id": "amalfi-ricorda-il-fotografo-nicola-gambardella-2027-01-04",
