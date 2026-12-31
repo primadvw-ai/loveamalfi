@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:09:42.773Z",
+  "updated": "2026-12-31T11:36:46.669Z",
   "items": [
     {
       "title": "Maiori piange Salvatore Lucibello, stimato e conosciuto pescatore",
@@ -603,7 +603,7 @@
     }
   ],
   "network": {
-    "updated": "2026-12-31T11:09:51.923Z",
+    "updated": "2026-12-31T11:36:59.482Z",
     "live": 23,
     "items": {
       "it": [
@@ -617,11 +617,11 @@
         },
         {
           "p": "loveiseo",
-          "t": "Cologne e il Monte Orfano: una gita tra storia e sentieri in Franciacorta",
-          "s": "Palazzo Martinelli, la piazza con la parrocchiale e i percorsi panoramici sul Monte Orfano: cosa vedere a Cologne.",
+          "t": "Iseo, l'Istituto Antonietti si aggiudica il Premio Mattei",
+          "s": "La scuola di Iseo è la vincitrice del Premio Mattei: un riconoscimento che porta il nome della cittadina sul Sebino nelle notizie dal mondo dell'istruzione.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/notizie/cologne-e-il-monte-orfano-una-gita-tra-storia-e-sentieri-in-franciacor/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "u": "https://loveiseo.eu/notizie/iseo-l-istituto-antonietti-si-aggiudica-il-premio-mattei/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
         },
         {
           "p": "lovecomo",
@@ -688,6 +688,14 @@
           "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
         },
         {
+          "p": "lovecapri",
+          "t": "San Silvestro a Capri, si fermano i mezzi veloci via mare",
+          "s": "Il 31 dicembre è segnato dallo stop ai collegamenti veloci per Capri. Chi deve viaggiare farebbe bene a controllare la propria corsa prima di muoversi.",
+          "d": "2026-12-31",
+          "u": "https://lovecapri.eu/notizie/san-silvestro-a-capri-si-fermano-i-mezzi-veloci-via-mare/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
           "p": "lovesalento",
           "t": "Dormire tra i trulli e mangiare dall'orto: un indirizzo nella campagna salentina",
           "s": "Nove trulli immersi nel verde e un ristorante che porta in cucina i prodotti coltivati in proprio: un modo di vivere il Salento rurale.",
@@ -697,11 +705,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Risate a La Maddalena con la serata “Un 30 da ridere”",
-          "s": "La comicità è protagonista a La Maddalena con un appuntamento serale intitolato “Un 30 da ridere”.",
+          "t": "Il gallurese e i suoi ricordi: ad Arzachena c'è la «Chintina»",
+          "s": "Ad Arzachena la memoria della lingua gallurese torna viva attraverso la «Chintina».",
           "d": "2026-12-31",
-          "u": "https://lovesmeralda.eu/notizie/risate-a-la-maddalena-con-la-serata-un-30-da-ridere/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+          "u": "https://lovesmeralda.eu/notizie/il-gallurese-e-i-suoi-ricordi-ad-arzachena-c-e-la-chintina/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -745,11 +753,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Autostrada del Nord, al via gli scavi per la terza corsia",
-          "s": "A Tenerife sono cominciati i movimenti di terra per aggiungere una terza corsia all'autostrada del Nord, la TF-5.",
+          "t": "Tenerife risponde numerosa al passaggio di \"Reyes del Mundo\"",
+          "s": "La visita di \"Reyes del Mundo\" sull'isola si è chiusa con una buona partecipazione.",
           "d": "2026-12-31",
-          "u": "https://lovetenerife.eu/it/notizie/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/it/notizie/tenerife-risponde-numerosa-al-passaggio-di-reyes-del-mundo/",
+          "i": "https://lovetenerife.eu/img/hero-2.jpg"
         },
         {
           "p": "loveformentera",
@@ -758,14 +766,6 @@
           "d": "2026-12-31",
           "u": "https://loveformentera.eu/it/notizie/sant-ferran-sportello-per-i-cittadini-chiuso-per-problemi-di-umidita/",
           "i": "https://loveformentera.eu/img/loc-francesc.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Malkovich e Jeon Do-yeon, i premi di Capri nel segno del talento",
-          "s": "L'isola rende omaggio ai due interpreti. Riotta mette l'accento sul valore del talento umano di fronte all'intelligenza artificiale.",
-          "d": "2026-12-30",
-          "u": "https://lovecapri.eu/notizie/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovetaormina",
@@ -801,11 +801,11 @@
         },
         {
           "p": "loveiseo",
-          "t": "Bornato, organo, tromba e voci liriche nel primo weekend del 2027",
-          "s": "Domenica 3 gennaio alle 15:30 la chiesa di San Bartolomeo a Bornato ospita un concerto gratuito della rassegna Voci dalle Pievi.",
+          "t": "Iseo, storie e creatività per i più piccoli nel segno del Natale",
+          "s": "A Iseo una proposta natalizia per bambini unisce letture e un laboratorio. Ecco cosa verificare prima di partecipare.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/notizie/bornato-organo-tromba-e-voci-liriche-nel-primo-weekend-del-2027/",
-          "i": "https://loveiseo.eu/img/xp-cantine.jpg"
+          "u": "https://loveiseo.eu/notizie/iseo-storie-e-creativita-per-i-piu-piccoli-nel-segno-del-natale/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
         },
         {
           "p": "lovecomo",
@@ -856,6 +856,14 @@
           "i": "https://lovesalento.eu/img/loc-otranto.jpg"
         },
         {
+          "p": "lovesmeralda",
+          "t": "Parco di La Maddalena, tra il bilancio di un anno e le attese per il 2027",
+          "s": "A fine dicembre Rosanna Giudice ripercorre il 2026 del Parco Nazionale di La Maddalena e rivolge lo sguardo all'anno che sta per iniziare.",
+          "d": "2026-12-31",
+          "u": "https://lovesmeralda.eu/notizie/parco-di-la-maddalena-tra-il-bilancio-di-un-anno-e-le-attese-per-il-20/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+        },
+        {
           "p": "lovecortina",
           "t": "Traffico e parcheggi a Cortina: le feste accendono il confronto",
           "s": "Code e auto in sosta ovunque nei giorni di grande affluenza. L'opposizione critica la programmazione, il Comune non vede criticità particolari.",
@@ -870,6 +878,14 @@
           "d": "2026-12-31",
           "u": "https://lovecampiglio.eu/notizie/folgarida-e-daolasa-i-due-indirizzi-del-noleggio-promescaiol/",
           "i": "https://lovecampiglio.eu/img/loc-folgarida.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Autostrada del Nord, al via gli scavi per la terza corsia",
+          "s": "A Tenerife sono cominciati i movimenti di terra per aggiungere una terza corsia all'autostrada del Nord, la TF-5.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/it/notizie/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         },
         {
           "p": "loveformentera",
@@ -905,27 +921,11 @@
         },
         {
           "p": "lovecapri",
-          "t": "Capodanno di cinema a Capri: Assayas premiato da Martone, Venier assente",
-          "s": "Mara Venier dà forfait a Capri Hollywood a causa della febbre. Il 1° gennaio Mario Martone premierà Olivier Assayas.",
+          "t": "Malkovich e Jeon Do-yeon, i premi di Capri nel segno del talento",
+          "s": "L'isola rende omaggio ai due interpreti. Riotta mette l'accento sul valore del talento umano di fronte all'intelligenza artificiale.",
           "d": "2026-12-30",
-          "u": "https://lovecapri.eu/notizie/capodanno-di-cinema-a-capri-assayas-premiato-da-martone-venier-assente/",
+          "u": "https://lovecapri.eu/notizie/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Musica e solidarietà a Taormina: la banda di Mazzeo suona per l'Unicef",
-          "s": "Al Palazzo dei Congressi il concerto di fine anno della banda di Mazzeo, un appuntamento che sostiene l'Unicef.",
-          "d": "2026-12-30",
-          "u": "https://lovetaormina.eu/notizie/musica-e-solidarieta-a-taormina-la-banda-di-mazzeo-suona-per-l-unicef/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Befana a Porto Cervo tra le note dei Beatles e i burattini",
-          "s": "Per la festa dell'Epifania Porto Cervo accosta il nome dei Beatles ai burattini di Nadia Imperio.",
-          "d": "2026-12-30",
-          "u": "https://lovesmeralda.eu/notizie/befana-a-porto-cervo-tra-le-note-dei-beatles-e-i-burattini/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         }
       ],
       "de": [
@@ -939,11 +939,11 @@
         },
         {
           "p": "loveiseo",
-          "t": "Cologne und der Monte Orfano: Geschichte und Wanderwege in der Franciacorta",
-          "s": "Ein Adelspalast, die Piazza mit der Pfarrkirche und Panoramawege auf dem Monte Orfano: Das gibt es in Cologne zu sehen.",
+          "t": "Auszeichnung für eine Schule in Iseo: Istituto Antonietti gewinnt den Premio Mattei",
+          "s": "Das Istituto Antonietti, eine Schule in Iseo, hat den Premio Mattei gewonnen. Eine gute Nachricht aus der Bildungswelt am Iseosee.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/de/news/cologne-e-il-monte-orfano-una-gita-tra-storia-e-sentieri-in-franciacor/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "u": "https://loveiseo.eu/de/news/iseo-l-istituto-antonietti-si-aggiudica-il-premio-mattei/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
         },
         {
           "p": "lovecomo",
@@ -1010,6 +1010,14 @@
           "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
         },
         {
+          "p": "lovecapri",
+          "t": "Silvester auf Capri: Schnellverbindungen übers Meer fallen aus",
+          "s": "Am 31. Dezember sind die schnellen Schiffsverbindungen von und nach Capri eingestellt. Wer reisen muss, sollte seine Fahrt vorab prüfen.",
+          "d": "2026-12-31",
+          "u": "https://lovecapri.eu/de/news/san-silvestro-a-capri-si-fermano-i-mezzi-veloci-via-mare/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
           "p": "lovesalento",
           "t": "Trulli and homegrown food: a countryside address in Salento",
           "s": "Nine trulli among the fields and a restaurant cooking what it grows: a different way to experience rural Salento.",
@@ -1019,11 +1027,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Comedy-Abend auf La Maddalena: „Un 30 da ridere“",
-          "s": "Auf La Maddalena steht ein Abend im Zeichen des Humors unter dem Titel „Un 30 da ridere“.",
+          "t": "Gallurese: In Arzachena lebt mit der «Chintina» eine Spracherinnerung auf",
+          "s": "In Arzachena wird die Erinnerung an die Sprache der Gallura durch die «Chintina» wieder lebendig.",
           "d": "2026-12-31",
-          "u": "https://lovesmeralda.eu/de/news/risate-a-la-maddalena-con-la-serata-un-30-da-ridere/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+          "u": "https://lovesmeralda.eu/de/news/il-gallurese-e-i-suoi-ricordi-ad-arzachena-c-e-la-chintina/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -1067,11 +1075,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Nordautobahn: Erdarbeiten für dritte Spur haben begonnen",
-          "s": "Auf Teneriffa haben die Erdbewegungen für eine dritte Fahrspur auf der Nordautobahn TF-5 begonnen.",
+          "t": "Großer Zuspruch für \"Reyes del Mundo\" auf Teneriffa",
+          "s": "Der Besuch von \"Reyes del Mundo\" auf der Insel stieß auf rege Beteiligung.",
           "d": "2026-12-31",
-          "u": "https://lovetenerife.eu/de/news/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/de/news/tenerife-risponde-numerosa-al-passaggio-di-reyes-del-mundo/",
+          "i": "https://lovetenerife.eu/img/hero-2.jpg"
         },
         {
           "p": "loveformentera",
@@ -1080,14 +1088,6 @@
           "d": "2026-12-31",
           "u": "https://loveformentera.eu/de/news/sant-ferran-sportello-per-i-cittadini-chiuso-per-problemi-di-umidita/",
           "i": "https://loveformentera.eu/img/loc-francesc.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Capri ehrt Malkovich und Jeon Do-yeon: Talent im Mittelpunkt",
-          "s": "Die Insel würdigt den US-Schauspieler und die südkoreanische Schauspielerin. Riotta betont den Wert menschlichen Talents gegenüber künstlicher Intelligenz.",
-          "d": "2026-12-30",
-          "u": "https://lovecapri.eu/de/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovetaormina",
@@ -1123,11 +1123,11 @@
         },
         {
           "p": "loveiseo",
-          "t": "Orgel, Trompete und Operngesang: Gratiskonzert in Bornato",
-          "s": "Am Sonntag, 3. Januar, um 15:30 Uhr erklingt in der Kirche San Bartolomeo in Bornato ein Konzert der Reihe Voci dalle Pievi bei freiem Eintritt.",
+          "t": "Iseo: Geschichten und Kreatives für Kinder zur Weihnachtszeit",
+          "s": "In Iseo verbindet ein weihnachtliches Angebot für Kinder Lesungen mit einem Workshop. Das sollten Sie vor dem Besuch prüfen.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/de/news/bornato-organo-tromba-e-voci-liriche-nel-primo-weekend-del-2027/",
-          "i": "https://loveiseo.eu/img/xp-cantine.jpg"
+          "u": "https://loveiseo.eu/de/news/iseo-storie-e-creativita-per-i-piu-piccoli-nel-segno-del-natale/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
         },
         {
           "p": "lovecomo",
@@ -1178,6 +1178,14 @@
           "i": "https://lovesalento.eu/img/loc-otranto.jpg"
         },
         {
+          "p": "lovesmeralda",
+          "t": "Nationalpark La Maddalena: Rückblick zum Jahresende und Blick auf 2027",
+          "s": "Ende Dezember zieht Rosanna Giudice Bilanz über das Jahr 2026 im Nationalpark La Maddalena und blickt auf das kommende Jahr.",
+          "d": "2026-12-31",
+          "u": "https://lovesmeralda.eu/de/news/parco-di-la-maddalena-tra-il-bilancio-di-un-anno-e-le-attese-per-il-20/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+        },
+        {
           "p": "lovecortina",
           "t": "Staus und Parkplatznot: Streit um den Verkehr in Cortina",
           "s": "Zu den Feiertagen wird es eng auf den Straßen. Die Opposition bemängelt die Planung, die Gemeinde sieht keine besonderen Probleme.",
@@ -1192,6 +1200,14 @@
           "d": "2026-12-31",
           "u": "https://lovecampiglio.eu/de/news/folgarida-e-daolasa-i-due-indirizzi-del-noleggio-promescaiol/",
           "i": "https://lovecampiglio.eu/img/loc-folgarida.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Nordautobahn: Erdarbeiten für dritte Spur haben begonnen",
+          "s": "Auf Teneriffa haben die Erdbewegungen für eine dritte Fahrspur auf der Nordautobahn TF-5 begonnen.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/de/news/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         },
         {
           "p": "loveformentera",
@@ -1227,27 +1243,11 @@
         },
         {
           "p": "lovecapri",
-          "t": "Kino zum Neujahr auf Capri: Martone ehrt Assayas, Mara Venier fehlt",
-          "s": "Mara Venier muss ihre Teilnahme an Capri Hollywood wegen Fieber absagen. Am 1. Januar zeichnet Mario Martone den Regisseur Olivier Assayas aus.",
+          "t": "Capri ehrt Malkovich und Jeon Do-yeon: Talent im Mittelpunkt",
+          "s": "Die Insel würdigt den US-Schauspieler und die südkoreanische Schauspielerin. Riotta betont den Wert menschlichen Talents gegenüber künstlicher Intelligenz.",
           "d": "2026-12-30",
-          "u": "https://lovecapri.eu/de/news/capodanno-di-cinema-a-capri-assayas-premiato-da-martone-venier-assente/",
+          "u": "https://lovecapri.eu/de/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Klänge für den guten Zweck: Kapelle aus Mazzeo spielt in Taormina für Unicef",
-          "s": "Im Kongresspalast von Taormina gibt die Musikkapelle aus Mazzeo ihr Jahresabschlusskonzert zur Unterstützung von Unicef.",
-          "d": "2026-12-30",
-          "u": "https://lovetaormina.eu/de/news/musica-e-solidarieta-a-taormina-la-banda-di-mazzeo-suona-per-l-unicef/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Dreikönig in Porto Cervo: Beatles und Puppenspiel",
-          "s": "Zum Befana-Fest treffen in Porto Cervo der Name der Beatles und die Puppen von Nadia Imperio aufeinander.",
-          "d": "2026-12-30",
-          "u": "https://lovesmeralda.eu/de/news/befana-a-porto-cervo-tra-le-note-dei-beatles-e-i-burattini/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         }
       ],
       "en": [
@@ -1261,11 +1261,11 @@
         },
         {
           "p": "loveiseo",
-          "t": "Cologne and Monte Orfano: history and hiking trails in Franciacorta",
-          "s": "A historic palace, the parish church square and scenic paths on Monte Orfano: what to see in Cologne.",
+          "t": "Iseo school takes home the Mattei Prize",
+          "s": "Istituto Antonietti, a school in the lakeside town of Iseo, has won the Mattei Prize, known in Italian as Premio Mattei.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/en/news/cologne-e-il-monte-orfano-una-gita-tra-storia-e-sentieri-in-franciacor/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "u": "https://loveiseo.eu/en/news/iseo-l-istituto-antonietti-si-aggiudica-il-premio-mattei/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
         },
         {
           "p": "lovecomo",
@@ -1332,6 +1332,14 @@
           "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
         },
         {
+          "p": "lovecapri",
+          "t": "New Year's Eve on Capri: fast boat services come to a halt",
+          "s": "Fast sea links to and from Capri are stopped on 31 December. Anyone who needs to travel should check their crossing before setting out.",
+          "d": "2026-12-31",
+          "u": "https://lovecapri.eu/en/news/san-silvestro-a-capri-si-fermano-i-mezzi-veloci-via-mare/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
           "p": "lovesalento",
           "t": "Trulli and homegrown food: a countryside address in Salento",
           "s": "Nine trulli among the fields and a restaurant cooking what it grows: a different way to experience rural Salento.",
@@ -1341,11 +1349,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "A night of comedy on La Maddalena with “Un 30 da ridere”",
-          "s": "Comedy takes centre stage on La Maddalena with an evening called “Un 30 da ridere”.",
+          "t": "Gallurese memories come alive in Arzachena with the «Chintina»",
+          "s": "In Arzachena, the memory of the local Gallurese language is being revived through the «Chintina».",
           "d": "2026-12-31",
-          "u": "https://lovesmeralda.eu/en/news/risate-a-la-maddalena-con-la-serata-un-30-da-ridere/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+          "u": "https://lovesmeralda.eu/en/news/il-gallurese-e-i-suoi-ricordi-ad-arzachena-c-e-la-chintina/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecortina",
@@ -1389,11 +1397,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Earthworks begin for a third lane on Tenerife's northern motorway",
-          "s": "Ground preparation has started in Tenerife to add a third lane to the northern motorway, the TF-5.",
+          "t": "Strong turnout as \"Reyes del Mundo\" comes to Tenerife",
+          "s": "The visit by \"Reyes del Mundo\" to the island drew a successful level of participation.",
           "d": "2026-12-31",
-          "u": "https://lovetenerife.eu/news/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
-          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/news/tenerife-risponde-numerosa-al-passaggio-di-reyes-del-mundo/",
+          "i": "https://lovetenerife.eu/img/hero-2.jpg"
         },
         {
           "p": "loveformentera",
@@ -1402,14 +1410,6 @@
           "d": "2026-12-31",
           "u": "https://loveformentera.eu/news/sant-ferran-sportello-per-i-cittadini-chiuso-per-problemi-di-umidita/",
           "i": "https://loveformentera.eu/img/loc-francesc.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Capri honours Malkovich and Jeon Do-yeon, with talent in the spotlight",
-          "s": "The island pays tribute to the American actor and the South Korean actress. Riotta stresses the value of human talent in the face of artificial intelligence.",
-          "d": "2026-12-30",
-          "u": "https://lovecapri.eu/en/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovetaormina",
@@ -1445,11 +1445,11 @@
         },
         {
           "p": "loveiseo",
-          "t": "Organ, trumpet and opera voices: a free concert in Bornato",
-          "s": "On Sunday 3 January at 3:30 pm, the church of San Bartolomeo in Bornato hosts a free concert in the Voci dalle Pievi series.",
+          "t": "Stories and hands-on fun for children in Iseo this Christmas",
+          "s": "A Christmas offering for children in Iseo combines readings with a workshop. Here is what to check before you go.",
           "d": "2026-12-31",
-          "u": "https://loveiseo.eu/en/news/bornato-organo-tromba-e-voci-liriche-nel-primo-weekend-del-2027/",
-          "i": "https://loveiseo.eu/img/xp-cantine.jpg"
+          "u": "https://loveiseo.eu/en/news/iseo-storie-e-creativita-per-i-piu-piccoli-nel-segno-del-natale/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
         },
         {
           "p": "lovecomo",
@@ -1500,6 +1500,14 @@
           "i": "https://lovesalento.eu/img/loc-otranto.jpg"
         },
         {
+          "p": "lovesmeralda",
+          "t": "La Maddalena National Park: looking back on the year and ahead to 2027",
+          "s": "In late December, Rosanna Giudice reviews 2026 at La Maddalena National Park and turns her attention to the coming year.",
+          "d": "2026-12-31",
+          "u": "https://lovesmeralda.eu/en/news/parco-di-la-maddalena-tra-il-bilancio-di-un-anno-e-le-attese-per-il-20/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
+        },
+        {
           "p": "lovecortina",
           "t": "Jams and scarce parking: Cortina debates holiday traffic",
           "s": "Roads are crowded over the festive season. The opposition blames poor planning, while the town administration sees no particular problem.",
@@ -1514,6 +1522,14 @@
           "d": "2026-12-31",
           "u": "https://lovecampiglio.eu/en/news/folgarida-e-daolasa-i-due-indirizzi-del-noleggio-promescaiol/",
           "i": "https://lovecampiglio.eu/img/loc-folgarida.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Earthworks begin for a third lane on Tenerife's northern motorway",
+          "s": "Ground preparation has started in Tenerife to add a third lane to the northern motorway, the TF-5.",
+          "d": "2026-12-31",
+          "u": "https://lovetenerife.eu/news/autostrada-del-nord-al-via-gli-scavi-per-la-terza-corsia/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         },
         {
           "p": "loveformentera",
@@ -1549,27 +1565,11 @@
         },
         {
           "p": "lovecapri",
-          "t": "New Year cinema on Capri: Martone to honour Assayas as Venier drops out",
-          "s": "A fever keeps Mara Venier away from Capri Hollywood. On 1 January, Mario Martone will present an award to Olivier Assayas.",
+          "t": "Capri honours Malkovich and Jeon Do-yeon, with talent in the spotlight",
+          "s": "The island pays tribute to the American actor and the South Korean actress. Riotta stresses the value of human talent in the face of artificial intelligence.",
           "d": "2026-12-30",
-          "u": "https://lovecapri.eu/en/news/capodanno-di-cinema-a-capri-assayas-premiato-da-martone-venier-assente/",
+          "u": "https://lovecapri.eu/en/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Music for children: Mazzeo's band plays for Unicef in Taormina",
-          "s": "The band from Mazzeo holds its end-of-year concert at Taormina's Palazzo dei Congressi in support of Unicef.",
-          "d": "2026-12-30",
-          "u": "https://lovetaormina.eu/en/news/musica-e-solidarieta-a-taormina-la-banda-di-mazzeo-suona-per-l-unicef/",
-          "i": "https://lovetaormina.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Epiphany in Porto Cervo: the Beatles meet puppets",
-          "s": "For the Befana holiday, Porto Cervo pairs the name of the Beatles with Nadia Imperio's puppets.",
-          "d": "2026-12-30",
-          "u": "https://lovesmeralda.eu/en/news/befana-a-porto-cervo-tra-le-note-dei-beatles-e-i-burattini/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         }
       ]
     }
