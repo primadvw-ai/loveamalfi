@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:11:52.468Z",
+ "updated": "2027-01-01T16:47:43.225Z",
  "events": [
   {
    "id": "atrani-e-luce-2026-11-21",
@@ -78,6 +78,19 @@
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORktZaTlnbHYtcG5iVmRWYUFlT1hueGpINmZEMThFdklSU3JmSEpSaXVVWm52enY3TWk2QTZrTGVHcklXbklFTHRzMVlEM3BVak1qUk5fTlJGSkN6N3JOcW9YTlNFcTdrSzduemRJSHJweUdBQXh4cFQtTFpMNzg0TWlJNEI5Z0d4eHNQMGg2bG40ZHJGdVo0a3MwWnBySWVOcHpGZm9QS2poWEZ5OEVpUnZuN29KMDJmeWFNMEFDTURLb2MtcHZrdEhMeUNmR2RKclZYNXlsUWc3eTBHVDdneGtGTWM5TUtaNTJjNjBsZng0VTZOVTFWeHY4VFNqeEhkc2Zz0gGIAkFVX3lxTE1vTE1DYmc4UGxqSGMyRGFmcjRkbW0xLUNoSjExSlNPOE43aklKbEkxUUhZVS1uRnV6a2doN3FvVDJIdEhra3l4cWJlaVFfc29PbmJ1WVNVdEtQRTc0WXRpaDloYmZYRkhaYzNEbGsyN3Vkd2NEVDRvSTh3RjhxRjYxQTN0Qy1Ea0NJdUNTWlhaMEhteHJ1NFdhOWhDNmhlWmN5NjNNejNTZEdRenlDN1VLVkM1VUlTZjJidzVDMUlOMDJNcUYzaFQwc09JSEllTUNzVDRUM1ZpUW5Mb09PSzVsaFBtUjV5cFAzTWJrbElMVl9MT09XRXU4RjNITWJXR1Bna0NDazFMVA?oc=5",
    "source": "notizie",
    "sourceName": "Grumo Nevano News"
+  },
+  {
+   "id": "concerto-di-capodanno-a-villa-rufolo-2027-01-01",
+   "category": "cultura",
+   "title": "Concerto di Capodanno a Villa Rufolo",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Ravello",
+   "place": "Villa Rufolo, in serata",
+   "sponda": "ravello",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU3BzUkY3OXRabG44bXlSNkhuM1VnNWRwQVFWSDl4X0thVXRabU5fOTcybHVqNWxLbi1OYkVMOGo1dDBkR2R0RGEyMHlrTHF6aVVNd0VlNnVlaVZ6d2Job0Fwc0VXSFZtd1VPTkZFSDNLaEJrcWtPeUlQbWF2eVNvQ1lwMzUyTUE2ajVwVU5yVW43Q3M4R0NmX3JPQ2toOEMtRGkwenlPQmRWYnFJMzlHUWR5alhoOHV0cV9qcjRPMWlHSFZVODlFcE0wX0p5UllxclFDRUlEU1hNUdIB3wFBVV95cUxOcjZ2TWE1TXRwUVRWdUFjQlJ1eWpEZjFKdHhjcmJ1TldfR2FZZHI5bzhmTG5GNVJKSzBEQmh4dDlPNTRlMDlBVHhmZFc2TUl2MVZUWGxRbjZOcUlEUzZadlJTczZsbXV5eXNLMWNmVkRNY3luMlBEQnZGVWR0Z1J2R2hTVGhkcnRXQU54V3J0dnFGTkphV2FWN29TWHZEWjYtUGV3RzAzMUVfbmtXbEhLTlJvWWNSdkRVUXhmRXA4VjBLOG9FQlgyS045WW5PdnFNQV9nazYzM3ljRy0wVWlv?oc=5",
+   "source": "notizie",
+   "sourceName": "RaiNews"
   },
   {
    "id": "sfilata-di-capodanno-della-banda-citta-di-vico-equense-2027-01-01",
