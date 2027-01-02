@@ -2717,6 +2717,39 @@
    "title": "Ravello, a Villa Rufolo stasera il concerto di Capodanno",
    "day": "2027-01-01",
    "slug": "ravello-apre-il-2027-in-musica-a-villa-rufolo"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzc2S3JWSW9uZ2xjTnIxODlSbHptOVEybzRoZUh0elR2a3l6ZUI1UFY5elBaYlBLY1BmNXBiR2xLZVRWY2thT1UtUzBQdkRZbTltSU14ek9Ed205YzRYRDN3aXgxd252MmI1YmRCQlpvZThJN0pOVkxEazNUWVl2Q2JUZFB2b2tzcy1WMHpn?oc=5",
+   "title": "Confronto: Ferrari Amalfi vs Porsche 911 Turbo Cabriolet S",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWXM5b2hSQnp6bUcxT1FiTE1nd19SMXpkRkJnZUlYYUJGNFo5VFlaUGYyamloNEotclloM3Frb2JaS3FJek0wSktjMnBaSzlLRTBuSDN3R2VMQWpkbzJOVWtnZW5TVlJjZTQwcFk1U3lxbjkteVpiRjBleUxHeTFBQjFtdGtpZk43dmRncDcyNl96S1Q3emwtZWJUWTNkVmxVUmJvZXhZZVA5Uzd2MHBHdk9aUzlMSWdhcDdRMU5wb0JmV1kwZkcxWGZWM0FtdENvNXVYNVRYT1Q?oc=5",
+   "title": "Maiori, il 2027 si apre con una nuova vita: è nato Diego Cappuccio",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObzU5T2s4Q2d1RGdYSnA3d011Z3FyaGJTS2ZjazJ1N2hudGVkOC12M0hzUW96YnFIZ3UtZmxsUWlLY0hsbGt2SjRJTXE3VEdGOC15dFZKT2pGUWV6OW4xd1FTTlNCUVlDQ1lzVExaSDlYTHVVd25NRmtnMTZpQnVMbkk5emk0QXlkUE1GSUN3TXpDRkNXelFxdmR5NnJUWTc2UV9OQ3RtU2Z0bHBpMzB2cEkyQzVVSVdhczNTTmR0a05JUThlT0RHeEdPLWozblNGZ1VNeUFuNnZWOGxwU2xFUURZaXNFUEU?oc=5",
+   "title": "Saldi invernali 2027, in provincia di Salerno attesa una spesa di oltre 100 milioni di euro",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkZhVFR2cXlVUkMwSWpCYTU4S1pMTEdhb1h6WmhjZmRibEFuZlpTeFBIcFZxc3BNMzBoNHBtdkxNSFJqQU9yZ2xNZ3ZFYkg2ekZKWWRDSEdONDdNY3JKcGRsV29FLVAybU4wNk1XYVBUejBWSlpfQVIyUlBlQ1lndnE0MjRWTEh0WkpaaTh6ZzBITTQxeHJwMzIzM0QtZFJHVzFpUnVMM1BDUGUwQzN5RmtQNFlHRGVseHE3QUp6TmsyTEhiZDNldzUxcm81clE?oc=5",
+   "title": "Positano, Piazza Flavio Gioia si accende con il Dauria Live Concert",
+   "day": "2027-01-02",
+   "slug": "musica-dal-vivo-a-positano-dauria-in-concerto-in-piazza-flavio-gioia"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdms3SWZLUUM5c041TDVJUEI1N3VOaVpnbGlodlY0RmI2RTJ0WEltRXlhQUZYTV9BOWNlWWY4enJMWE04N3VfbnpBaVBsTWxRTVlzZWlZUGxIcmw3OTgwSUtsaUIzdFJyaGNlQktSYVJlVGdrMDdXV2RLTjFrWGJ0dXphd3VqeVQzWTM1OWtOWnQ4M1NZRU9z?oc=5",
+   "title": "Ospedale Costa d’Amalfi, ecco il nuovo Atto Aziendale: arrivano l’unità per l’emergenza-urgenza e la Radiologia",
+   "day": "2027-01-02",
+   "slug": "sanita-in-costiera-emergenze-e-radiologia-nel-futuro-dell-ospedale"
   }
  ],
  "events": [
@@ -2732,17 +2765,6 @@
    "sourceName": "Amalfi News"
   },
   {
-   "title": "Capodanno in Piazza Marinella con Radio 105",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Atrani",
-   "place": "Piazza Marinella",
-   "sponda": "amalfi",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORktZaTlnbHYtcG5iVmRWYUFlT1hueGpINmZEMThFdklSU3JmSEpSaXVVWm52enY3TWk2QTZrTGVHcklXbklFTHRzMVlEM3BVak1qUk5fTlJGSkN6N3JOcW9YTlNFcTdrSzduemRJSHJweUdBQXh4cFQtTFpMNzg0TWlJNEI5Z0d4eHNQMGg2bG40ZHJGdVo0a3MwWnBySWVOcHpGZm9QS2poWEZ5OEVpUnZuN29KMDJmeWFNMEFDTURLb2MtcHZrdEhMeUNmR2RKclZYNXlsUWc3eTBHVDdneGtGTWM5TUtaNTJjNjBsZng0VTZOVTFWeHY4VFNqeEhkc2Zz0gGIAkFVX3lxTE1vTE1DYmc4UGxqSGMyRGFmcjRkbW0xLUNoSjExSlNPOE43aklKbEkxUUhZVS1uRnV6a2doN3FvVDJIdEhra3l4cWJlaVFfc29PbmJ1WVNVdEtQRTc0WXRpaDloYmZYRkhaYzNEbGsyN3Vkd2NEVDRvSTh3RjhxRjYxQTN0Qy1Ea0NJdUNTWlhaMEhteHJ1NFdhOWhDNmhlWmN5NjNNejNTZEdRenlDN1VLVkM1VUlTZjJidzVDMUlOMDJNcUYzaFQwc09JSEllTUNzVDRUM1ZpUW5Mb09PSzVsaFBtUjV5cFAzTWJrbElMVl9MT09XRXU4RjNITWJXR1Bna0NDazFMVA?oc=5",
-   "source": "notizie",
-   "sourceName": "Grumo Nevano News"
-  },
-  {
    "title": "Natale a Positano: calendario di eventi",
    "start": "2026-12-25",
    "end": "2027-01-10",
@@ -2754,39 +2776,6 @@
    "sourceName": "Positano Notizie"
   },
   {
-   "title": "Capodanno ad Amalfi con Bianca Atzei e fuochi d'artificio",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Amalfi",
-   "place": "",
-   "sponda": "amalfi",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84ai1rU0JfZzRxMlBYMjNhX3lsY01GTERrREI4aFFDUFNkYVJxSFAybVdtOFF0WVZDX2F1UzdnZ2ZFcTdtMEQ2TGF6cXZrMmZZNWRneTQxdFBxMGNzTy1lSTNPUDktbk5XUlNhSl82Wlo?oc=5",
-   "source": "notizie",
-   "sourceName": "Napoli da Vivere"
-  },
-  {
-   "title": "Capodanno 2027 ad Atrani con Radio 105",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Atrani",
-   "place": "Piazza Marinella",
-   "sponda": "amalfi",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EcWZLN2VSel9fbWxUN2g1M2hyODJ4N0lCaFJrX1FUNE9Wd0oxVno1d1pIRGZjRHlhSWxGcXNvaEtvYjdYalZyQW1hQVJnS3JRU256RA?oc=5",
-   "source": "notizie",
-   "sourceName": "Gazzetta di Salerno"
-  },
-  {
-   "title": "Capodanno a Positano sulla Spiaggia Grande",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Positano",
-   "place": "Spiaggia Grande",
-   "sponda": "positano",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM1c1SlpmYkVDNjcxb3NScEdhTkJQOWFjOElKTDlwMlp4RS10em5MbjE5VUh3aUFMQUx6X21TcXhBMUFqOFFfRG9EaXJUbl9fSTUwRmJqTkRaVUUyRElaU2RHZ0JkamVjMnVxMVBRQzlRQnF3ak5ROVNLN2ZXay13RXR1ZjdhWHRySklDUzA1ZlVZQTdxSkQ3MGVSVXozR0JCbFRFUHdINEg5Z3N0cHAwbW5uNjFxTmhUdHNnNTh3TU9wV1dqNWRPUGpKbFdaOVBKQnpkVWVWeWd6YmZSZ0x5ejIwcDhXcm8?oc=5",
-   "source": "notizie",
-   "sourceName": "Il Vescovado"
-  },
-  {
    "title": "Amalfi ricorda il fotografo Nicola Gambardella",
    "start": "2027-01-04",
    "end": "2027-01-04",
@@ -2796,28 +2785,6 @@
    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQmEwU1hCNmJkc3lQbkVBek1rYjdSOEw0TDk2M2NpSXhib09ubENCRDlVR2x4SGNwS0RkUVhRN1NmWTRHcjJJYkRQcTMzdVlIVWYtLXRiUTRSaDJFTXRhaG9iWWhSZTZCenlhcXVnQllRQ1NpaVdzeGVHYmVoTVRPdmlTQkQtZDdHTFNqX1g3TGJiR0dSYlBPbmxua3RRV3NqeDd3U2R2UEo1eDhnN0FVNXp6STVyZ1dZN2NPRm9QR1dQV05qQ2Q2NnZyZkNNcllwNEkxMjI5ZmN4ZjFxelowY1FoOVh4bXVsU1F4MzJlVmNKc1ppbDhkT3I3c3Z6VURPZXdjV1lueFBzOVU4YnB3MGxFRmllbWlCQUdfYg?oc=5",
    "source": "notizie",
    "sourceName": "Amalfi News"
-  },
-  {
-   "title": "Sfilata di Capodanno della banda Città di Vico Equense",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Positano",
-   "place": "Positano",
-   "sponda": "positano",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQakEzR3dBZFJYTXRWbjV1N3NVVEY0SmVUTGRQR0lQbFp4bS03Z0FSb0dqTEVwbGFBemxEWHpMQkpxWGU1T3ZiMThtNmFFM05OWDRhTU9BX0t6UTZVU1dpSXI1aDlvSjZCYmlBOHdweU5kOUhxSFBwenlyYzRURWNYV2N5eDdCWTRSN2tYUm5CTElORF9aLWVEMzd3RTNUMHh3TU5HeFN1Ynl5MURCbDdyNXRxZV8xSWxkdzlZRjhTYmV2aF83Y1ktYks1ckpuc3pVVXV5c3F4X0owZmVOOFNqMVlhZC04YjJRN0ozelVwN1hmSy1P?oc=5",
-   "source": "notizie",
-   "sourceName": "Positano Notizie"
-  },
-  {
-   "title": "Concerto di Capodanno a Villa Rufolo",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Ravello",
-   "place": "Villa Rufolo, in serata",
-   "sponda": "ravello",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU3BzUkY3OXRabG44bXlSNkhuM1VnNWRwQVFWSDl4X0thVXRabU5fOTcybHVqNWxLbi1OYkVMOGo1dDBkR2R0RGEyMHlrTHF6aVVNd0VlNnVlaVZ6d2Job0Fwc0VXSFZtd1VPTkZFSDNLaEJrcWtPeUlQbWF2eVNvQ1lwMzUyTUE2ajVwVU5yVW43Q3M4R0NmX3JPQ2toOEMtRGkwenlPQmRWYnFJMzlHUWR5alhoOHV0cV9qcjRPMWlHSFZVODlFcE0wX0p5UllxclFDRUlEU1hNUdIB3wFBVV95cUxOcjZ2TWE1TXRwUVRWdUFjQlJ1eWpEZjFKdHhjcmJ1TldfR2FZZHI5bzhmTG5GNVJKSzBEQmh4dDlPNTRlMDlBVHhmZFc2TUl2MVZUWGxRbjZOcUlEUzZadlJTczZsbXV5eXNLMWNmVkRNY3luMlBEQnZGVWR0Z1J2R2hTVGhkcnRXQU54V3J0dnFGTkphV2FWN29TWHZEWjYtUGV3RzAzMUVfbmtXbEhLTlJvWWNSdkRVUXhmRXA4VjBLOG9FQlgyS045WW5PdnFNQV9nazYzM3ljRy0wVWlv?oc=5",
-   "source": "notizie",
-   "sourceName": "RaiNews"
   }
  ],
  "evSeen": [
@@ -3181,6 +3148,11 @@
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU3BzUkY3OXRabG44bXlSNkhuM1VnNWRwQVFWSDl4X0thVXRabU5fOTcybHVqNWxLbi1OYkVMOGo1dDBkR2R0RGEyMHlrTHF6aVVNd0VlNnVlaVZ6d2Job0Fwc0VXSFZtd1VPTkZFSDNLaEJrcWtPeUlQbWF2eVNvQ1lwMzUyTUE2ajVwVU5yVW43Q3M4R0NmX3JPQ2toOEMtRGkwenlPQmRWYnFJMzlHUWR5alhoOHV0cV9qcjRPMWlHSFZVODlFcE0wX0p5UllxclFDRUlEU1hNUdIB3wFBVV95cUxOcjZ2TWE1TXRwUVRWdUFjQlJ1eWpEZjFKdHhjcmJ1TldfR2FZZHI5bzhmTG5GNVJKSzBEQmh4dDlPNTRlMDlBVHhmZFc2TUl2MVZUWGxRbjZOcUlEUzZadlJTczZsbXV5eXNLMWNmVkRNY3luMlBEQnZGVWR0Z1J2R2hTVGhkcnRXQU54V3J0dnFGTkphV2FWN29TWHZEWjYtUGV3RzAzMUVfbmtXbEhLTlJvWWNSdkRVUXhmRXA4VjBLOG9FQlgyS045WW5PdnFNQV9nazYzM3ljRy0wVWlv?oc=5",
   "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeUhseE8wTENITGxJemNqZXV3SHBWeEcxYzZzU0luRWp4Sl9KNm5ZdTdzczdDWFhJS196a2k5ZUp6c203cndhaXBuU3VOM2NwU1BPZktTVS1FcnJvQWJvWm5YQ2cyLUhpOUk5eFpWWGJJTEFhNmtwbldnNGRJaWg4U3NNaEptZEhoTkU3cm5RNmxaRWJvR3ZCRy1TYXk0YnNZOEJyeXFUQ3ZUdWktRGVhcnVWN0ZEbHBxZ0kyek12REM5c2NVX1Q2bk50MFBlOXpSZWlxT2QxQzVPcmdlWXdMc3VPWjZsZEZ3VlFz?oc=5",
   "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYlVCeFRBRnlOM2dKekZkcU1UbF9MZTV5OU5uRUpZWm9rd3pSU2MwOWpwZHJwMTEzTlBMSWtBcXNicEtMWjJNaTJJTW5iQXpHSTBIWWYtMGhiUTNFd2N5NEczZzJIS0cwSHdtMW56cnV4R0F2SERhSmc4VlN6a0NkeGV1bFIteW5RR0NJYllySEJpUEJ5OWlhTUdSX1FSOWcxQ01JSGFYeFVsU2lyQ3hXSi12RnFRV3ZZX2pKb19ONUk1R0tRdVB2azFERUFDVHBNWWdCaEYwMF9la1FXWHQ2aVNFYmRJbWJr?oc=5",
-  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNck9vbHBwNzY2bGZmeDctVTZhM041WF9hOWU3TE5DVlRiTjhMRnhHSEJDS0k3SDJoaXJNdnpxX2llSzNuU25LNjlEVVFzT2Fyc0lsc1pTMnMxY2hjVFpEak5rY1MycUVpbWlBMWwwOTVFRXNIMEN4MTlsanZPckl2Z0RqRVFYLTJFeXhvdmdTbFdnVG83dXY4WHY0NHZrRUtRWFN3NFlsQTZKSVRHUDRXakNiMnB1TlFzWU9DVThYajdKLWkyY3ZmcWhZQUp3LTZZSWF2bHFFRVd0NzlsQ0FlV1ByU0xoT2VQaldiN01ELXV5c0R0aURabXY5RlpDQjFVbUVfUnVlQVpiQnM?oc=5"
+  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNck9vbHBwNzY2bGZmeDctVTZhM041WF9hOWU3TE5DVlRiTjhMRnhHSEJDS0k3SDJoaXJNdnpxX2llSzNuU25LNjlEVVFzT2Fyc0lsc1pTMnMxY2hjVFpEak5rY1MycUVpbWlBMWwwOTVFRXNIMEN4MTlsanZPckl2Z0RqRVFYLTJFeXhvdmdTbFdnVG83dXY4WHY0NHZrRUtRWFN3NFlsQTZKSVRHUDRXakNiMnB1TlFzWU9DVThYajdKLWkyY3ZmcWhZQUp3LTZZSWF2bHFFRVd0NzlsQ0FlV1ByU0xoT2VQaldiN01ELXV5c0R0aURabXY5RlpDQjFVbUVfUnVlQVpiQnM?oc=5",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdms3SWZLUUM5c041TDVJUEI1N3VOaVpnbGlodlY0RmI2RTJ0WEltRXlhQUZYTV9BOWNlWWY4enJMWE04N3VfbnpBaVBsTWxRTVlzZWlZUGxIcmw3OTgwSUtsaUIzdFJyaGNlQktSYVJlVGdrMDdXV2RLTjFrWGJ0dXphd3VqeVQzWTM1OWtOWnQ4M1NZRU9z?oc=5",
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzc2S3JWSW9uZ2xjTnIxODlSbHptOVEybzRoZUh0elR2a3l6ZUI1UFY5elBaYlBLY1BmNXBiR2xLZVRWY2thT1UtUzBQdkRZbTltSU14ek9Ed205YzRYRDN3aXgxd252MmI1YmRCQlpvZThJN0pOVkxEazNUWVl2Q2JUZFB2b2tzcy1WMHpn?oc=5",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWXM5b2hSQnp6bUcxT1FiTE1nd19SMXpkRkJnZUlYYUJGNFo5VFlaUGYyamloNEotclloM3Frb2JaS3FJek0wSktjMnBaSzlLRTBuSDN3R2VMQWpkbzJOVWtnZW5TVlJjZTQwcFk1U3lxbjkteVpiRjBleUxHeTFBQjFtdGtpZk43dmRncDcyNl96S1Q3emwtZWJUWTNkVmxVUmJvZXhZZVA5Uzd2MHBHdk9aUzlMSWdhcDdRMU5wb0JmV1kwZkcxWGZWM0FtdENvNXVYNVRYT1Q?oc=5",
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObzU5T2s4Q2d1RGdYSnA3d011Z3FyaGJTS2ZjazJ1N2hudGVkOC12M0hzUW96YnFIZ3UtZmxsUWlLY0hsbGt2SjRJTXE3VEdGOC15dFZKT2pGUWV6OW4xd1FTTlNCUVlDQ1lzVExaSDlYTHVVd25NRmtnMTZpQnVMbkk5emk0QXlkUE1GSUN3TXpDRkNXelFxdmR5NnJUWTc2UV9OQ3RtU2Z0bHBpMzB2cEkyQzVVSVdhczNTTmR0a05JUThlT0RHeEdPLWozblNGZ1VNeUFuNnZWOGxwU2xFUURZaXNFUEU?oc=5",
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkZhVFR2cXlVUkMwSWpCYTU4S1pMTEdhb1h6WmhjZmRibEFuZlpTeFBIcFZxc3BNMzBoNHBtdkxNSFJqQU9yZ2xNZ3ZFYkg2ekZKWWRDSEdONDdNY3JKcGRsV29FLVAybU4wNk1XYVBUejBWSlpfQVIyUlBlQ1lndnE0MjRWTEh0WkpaaTh6ZzBITTQxeHJwMzIzM0QtZFJHVzFpUnVMM1BDUGUwQzN5RmtQNFlHRGVseHE3QUp6TmsyTEhiZDNldzUxcm81clE?oc=5"
  ]
 }
